@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1: le schede · Best Philosophers</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover"><p class="kicker">Best Philosophers</p><h1>F1: le schede</h1><p class="subtitle">Formato della scheda, cinque filosofi pilota e grafica Tabler.</p><p class="meta">22 dicembre 2026</p></header>
+<div class="summary"><p><strong>In sintesi.</strong> Ogni filosofo ha una scheda con vita, logica, pensiero, opere, estratti, legami ed esercizi. Ogni testo informativo dichiara la fonte: se manca, l'app non parte. Le prime cinque schede servono a decidere il formato prima di scrivere le altre 37.</p></div>
+<nav class="toc"><strong>Indice</strong><ol><li><a href="#agg">Aggiornare l'app</a></li><li><a href="#formato">Com'è fatta una scheda</a></li><li><a href="#file">Il file di una scheda</a></li><li><a href="#regole">Le regole controllate</a></li><li><a href="#db">Database e API</a></li><li><a href="#prove">Che cosa è stato provato</a></li><li><a href="#limiti">Limiti da conoscere</a></li></ol></nav>
+<h2 id="agg">1. Aggiornare l'app</h2>
+<span class="label">PowerShell</span>
+<pre><code><span class="k">cd</span> C:\dev\best-philosophers
+<span class="k">docker</span> compose up <span class="f">-d --build</span></code></pre>
+<p>Il database esistente viene aggiornato da solo: Flyway aggiunge le tabelle nuove e la password resta la stessa. Se vedi ancora la grafica precedente, ricarica con <code>Ctrl+F5</code>.</p>
+<h2 id="formato">2. Com'è fatta una scheda</h2>
+<table><thead><tr><th>Parte</th><th>Contenuto</th></tr></thead><tbody>
+<tr><td>Tesi</td><td>Una frase che dice perché quel filosofo serve a ragionare.</td></tr>
+<tr><td>Vita, logica, pensiero</td><td>Tre testi di circa 120-170 parole, scritti per il progetto.</td></tr>
+<tr><td>Opere</td><td>Tre opere, o parti di opera, con un riassunto di circa 70 parole.</td></tr>
+<tr><td>Estratti</td><td>Testo originale, traduzione del progetto e punto esatto. Assenti per gli autori protetti.</td></tr>
+<tr><td>Legami</td><td>Allievo, critica, ripresa o confronto. Solo legami documentati.</td></tr>
+<tr><td>Allenati</td><td>Tre situazioni concrete con domanda e risposta nascosta.</td></tr></tbody></table>
+<p>La pagina iniziale mostra l'esercizio di oggi e un elenco semplice, filtrabile per epoca. Le schede non pronte sono riassunte in una riga.</p>
+<h2 id="file">3. Il file di una scheda</h2>
+<p>Le schede stanno in <code>backend\src\main\resources\content\filosofi\</code>, una per file. Le fonti sono in <code>content\fonti.yml</code>.</p>
+<span class="label">YAML</span>
+<pre><code><span class="v">excerpts</span>:
+  - <span class="v">locus</span>: <span class="s">La brevità della vita, 1, 3</span>
+    <span class="v">lang</span>: <span class="s">latino</span>
+    <span class="v">original</span>: <span class="s">Non exiguum temporis habemus, sed multum perdidimus.</span>
+    <span class="v">translation</span>: <span class="s">Non abbiamo poco tempo, ma ne abbiamo perduto molto.</span>
+    <span class="v">translator</span>: <span class="s">Traduzione del progetto</span>
+    <span class="v">source</span>: <span class="s">la-brevita</span>          <span class="c"># chiave in fonti.yml</span></code></pre>
+<p>All'avvio l'app confronta l'impronta di ogni file con quella salvata e reimporta solo le schede cambiate.</p>
+<h2 id="regole">4. Le regole controllate</h2>
+<ul><li>Sezioni, opere, estratti e legami hanno almeno una fonte presente in <code>fonti.yml</code>.</li>
+<li>Ci sono tutte e tre le sezioni, vita, logica e pensiero, e almeno tre esercizi.</li>
+<li>Ogni estratto ha punto esatto, originale, traduzione e traduttore.</li>
+<li>Un autore protetto non può avere estratti. Lo impedisce anche il database, con un trigger.</li></ul>
+<div class="warn"><strong>Che cosa non garantiscono.</strong> Il programma verifica che una fonte sia indicata, non che il testo la interpreti bene. Quella parte richiede una lettura umana.</div>
+<h2 id="db">5. Database e API</h2>
+<p><code>V3__schede.sql</code> aggiunge le tabelle <code>source</code>, <code>section</code>, <code>work</code>, <code>excerpt</code>, <code>relation</code> ed <code>exercise</code>.</p>
+<table><thead><tr><th>Indirizzo</th><th>Risposta</th></tr></thead><tbody><tr><td><code>/api/philosophers</code></td><td>I 42 filosofi, con tesi e stato della scheda.</td></tr><tr><td><code>/api/philosophers/kant</code></td><td>La scheda completa e le fonti citate.</td></tr><tr><td><code>/api/exercises/today</code></td><td>L'esercizio di oggi, senza la risposta. Ruota ogni giorno tra quelli delle schede pronte.</td></tr></tbody></table>
+<h2 id="prove">6. Che cosa è stato provato</h2>
+<table><thead><tr><th>Prova</th><th>Esito</th></tr></thead><tbody>
+<tr><td>16 test, compreso l'aggiornamento di un database fermo a F0</td><td>superati</td></tr>
+<tr><td>Confronto automatico degli 8 estratti con i testi originali</td><td>tutti identici</td></tr>
+<tr><td>Le 7 parti delle 5 schede aperte in un browser</td><td>funzionano, anche con schermo stretto</td></tr>
+<tr><td>Costruzione dei contenitori con questi file</td><td><strong>da provare sul PC</strong></td></tr></tbody></table>
+<h2 id="limiti">7. Limiti da conoscere</h2>
+<ul><li>I fatti delle schede vengono quasi tutti da una sola fonte, la Stanford Encyclopedia of Philosophy. È autorevole, ma resta una voce sola.</li>
+<li>Le traduzioni degli estratti e i testi sono scritti con l'aiuto dell'AI e non sono stati rivisti da uno specialista.</li>
+<li>Gli esercizi applicano le idee a casi inventati: non sono citazioni dei filosofi.</li></ul>
+<h2>Prossimo passo</h2><p>F2 applica il formato agli altri 37 filosofi e aggiunge il catalogo delle fallacie.</p>
+</div>
+</body>
+</html>

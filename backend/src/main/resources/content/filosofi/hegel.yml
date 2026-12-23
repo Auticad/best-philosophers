@@ -1,0 +1,112 @@
+slug: hegel
+thesis: Un'idea si capisce davvero vedendo dove porta, dove fallisce e che cosa ne resta.
+born: "1770, Stoccarda"
+died: 14 novembre 1831, Berlino
+places: Stoccarda, Tubinga, Jena, Bamberga, Norimberga, Heidelberg, Berlino
+language: tedesco
+sections:
+  - kind: VITA
+    title: Una lunga gavetta
+    sources: [sep-hegel, iep-hegel]
+    body: |
+      Nasce a Stoccarda e studia a Tubinga, dove stringe amicizia con il poeta Hölderlin e con Schelling. Per anni lavora come precettore. All'università di Jena insegna senza uno stipendio sicuro, mentre l'amico Schelling è già celebre.
+
+      Nel 1806 finisce la *Fenomenologia dello spirito* proprio mentre l'esercito di Napoleone occupa la città. L'università chiude. Hegel fa il direttore di giornale a Bamberga, poi per otto anni il preside di un liceo a Norimberga, dove scrive la *Scienza della logica*.
+
+      La cattedra arriva solo a quarantasei anni, a Heidelberg. Due anni dopo è a Berlino, la più prestigiosa, e diventa il filosofo più influente della Germania.
+
+      Muore nel 1831, a quanto pare di colera. Gli allievi pubblicano le lezioni e si dividono presto in correnti opposte, da cui nascerà anche il pensiero di Marx.
+  - kind: LOGICA
+    title: Superare senza cancellare
+    sources: [sep-hegel, de-fenomenologia]
+    body: |
+      La logica di Hegel non studia la forma dei ragionamenti, come quella di Aristotele. Segue i concetti mentre si sviluppano. Un'idea presa da sola mostra un limite e rimanda alla sua opposta. Le due trovano posto in un'idea più ampia, che le nega come verità isolate e insieme le conserva. Il termine tedesco, *aufheben*, significa entrambe le cose.
+
+      La formula scolastica «tesi, antitesi, sintesi» semplifica troppo. Il passaggio deve nascere dall'interno dell'idea, dai suoi problemi. Mettere d'accordo due opinioni con un compromesso è un'altra cosa.
+
+      Un consiglio pratico viene dalla *Fenomenologia*: ciò che è familiare, proprio perché è familiare, spesso non è conosciuto.
+
+      Il metodo ha critici severi. Se ogni contraddizione si può superare in un'unità più alta, diventa difficile dire quando una teoria è semplicemente sbagliata.
+  - kind: PENSIERO
+    title: Spirito, storia, libertà
+    sources: [sep-hegel, iep-hegel, de-diritto]
+    body: |
+      Il vero è l'intero, scrive Hegel: una parte si capisce solo nel processo a cui appartiene. Lo spirito è questo processo, fatto di pensieri, istituzioni e forme di vita in cui gli esseri umani imparano a conoscersi.
+
+      Celebre è la lotta per il **riconoscimento**. Ognuno ha bisogno che un altro lo riconosca. Il signore domina il servo, ma riceve un riconoscimento che non vale molto. Il servo, lavorando, trasforma le cose e scopre la propria capacità.
+
+      La storia è il cammino della libertà, che si realizza nella famiglia, nella società civile e nello stato, non contro di essi.
+
+      La frase più discussa dice che il razionale è reale e il reale è razionale. Per alcuni giustifica l'esistente. Per altri distingue ciò che semplicemente c'è da ciò che realizza la ragione. La filosofia, aggiunge, arriva tardi, come la civetta al tramonto.
+works:
+  - title: Fenomenologia dello spirito
+    originalTitle: Phänomenologie des Geistes
+    dating: "1807"
+    summary: >-
+      Racconta il viaggio della coscienza dalle certezze più semplici al sapere filosofico. A ogni tappa crede di possedere la verità, la mette alla prova e scopre che non regge, ma l'errore le insegna qualcosa. Lungo la strada si incontrano il signore e il servo, la coscienza infelice, l'Illuminismo, la religione. È tra i libri più difficili della filosofia. Per cominciare bastano la prefazione e le pagine sul riconoscimento, con un buon commento accanto.
+    sources: [sep-hegel, iep-hegel, de-fenomenologia]
+  - title: Scienza della logica
+    originalTitle: Wissenschaft der Logik
+    dating: "1812-1816"
+    summary: >-
+      Il cuore del sistema. Parte dal concetto più vuoto, l'essere, che senza determinazioni non si distingue dal nulla, e da questa tensione ricava il divenire. Procede così fino alle categorie più ricche, passando per qualità, quantità, essenza e concetto. Non contiene regole per ragionare: è una ricostruzione dei concetti con cui pensiamo tutto il resto. Esiste una versione abbreviata nell'*Enciclopedia*, più adatta a un primo contatto.
+    sources: [sep-hegel]
+  - title: Lineamenti di filosofia del diritto
+    originalTitle: Grundlinien der Philosophie des Rechts
+    dating: "1820-1821"
+    summary: >-
+      Che cosa rende libera una vita in comune? Hegel esamina i diritti della persona, la morale della coscienza e poi le istituzioni: famiglia, società civile, stato. Descrive con lucidità il mercato, che crea ricchezza e insieme povertà. La sua preferenza per una monarchia costituzionale e per una rappresentanza per ceti appare lontana. La prefazione, con le frasi sul razionale e sulla civetta di Minerva, è breve, famosissima e spesso citata fuori contesto.
+    sources: [sep-hegel, iep-hegel, de-diritto]
+excerpts:
+  - locus: Fenomenologia dello spirito, prefazione
+    lang: tedesco
+    original: Das Bekannte überhaupt ist darum, weil es bekannt ist, nicht erkannt.
+    translation: Ciò che è familiare, proprio perché è familiare, non è conosciuto.
+    translator: Traduzione del progetto
+    source: de-fenomenologia
+  - locus: Lineamenti di filosofia del diritto, prefazione
+    lang: tedesco
+    original: die Eule der Minerva beginnt erst mit der einbrechenden Dämmerung ihren Flug.
+    translation: la civetta di Minerva comincia il suo volo solo al calare del crepuscolo.
+    translator: Traduzione del progetto
+    source: de-diritto
+relations:
+  - to: kant
+    kind: RIPRESA
+    description: Prosegue la filosofia critica ma ne respinge il limite, l'idea che la ragione non possa conoscere le cose come sono in sé.
+    sources: [sep-hegel]
+  - to: fichte
+    kind: CRITICA
+    description: Ne riprende l'idea di un pensiero che si sviluppa per opposizioni, ma lo considera una tappa di passaggio, troppo chiusa nell'io.
+    sources: [sep-hegel, iep-fichte]
+exercises:
+  - title: Che cosa resta dell'idea scartata?
+    situation: |
+      L'azienda ha provato il lavoro tutto da casa: isolamento. Poi il rientro completo: dimissioni. Qualcuno propone «facciamo metà e metà».
+    question: È un superamento in senso hegeliano o solo un compromesso? Come lo trasformi?
+    answer: |
+      Così com'è, è un **compromesso**: divide a metà senza chiedersi perché le due soluzioni sono fallite.
+
+      Per superarle, cerca la parte vera di ciascuna. Il lavoro da casa dava concentrazione e autonomia. L'ufficio dava scambio e apprendimento. La nuova regola nasce da lì: a casa le attività che chiedono concentrazione, insieme quelle che chiedono confronto.
+
+      Può venirne fuori anche una divisione diversa da metà e metà, e diversa per ogni gruppo. Il criterio è il motivo, non la via di mezzo.
+  - title: Lo conosci davvero?
+    situation: |
+      Da cinque anni compili ogni mese lo stesso report. Un nuovo collega chiede: «A che cosa serve la colonna F?»
+    question: Perché la domanda mette in difficoltà proprio te? Che cosa fai con la risposta?
+    answer: |
+      Perché ciò che è familiare smette di farsi notare. Lo usi senza averlo **capito**.
+
+      Segui la colonna fino in fondo: chi la legge, quale decisione ne dipende, che cosa cambierebbe senza. Se nessuno la usa, si può togliere. Se serve, ora sai spiegarlo.
+
+      Regola utile: i nuovi arrivati hanno un vantaggio che dura poche settimane. Chiedi loro di annotare tutto ciò che non capiscono, prima che diventi normale anche per loro.
+  - title: Ma allora va bene così?
+    situation: |
+      «Se le cose stanno in questo modo, un motivo ci sarà. Quindi è giusto.»
+    question: Separa le due affermazioni. Quale si può accettare, e che cosa manca alla seconda?
+    answer: |
+      «Un motivo ci sarà» è accettabile: ogni situazione ha delle **cause**. «Quindi è giusto» non segue. Una causa spiega, non giustifica.
+
+      Lo stipendio più basso di una collega ha di sicuro una causa, per esempio che nessuno ha controllato. Non per questo è giusto.
+
+      La frase contiene però un buon invito: prima di cambiare qualcosa, capisci perché esiste. Poi valuta se quella ragione regge ancora.

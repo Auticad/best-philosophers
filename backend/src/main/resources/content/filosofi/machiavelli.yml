@@ -1,0 +1,108 @@
+slug: machiavelli
+thesis: Guarda come le cose funzionano davvero, non come vorresti che funzionassero.
+born: 3 maggio 1469, Firenze
+died: 21 giugno 1527, Firenze
+places: Firenze, Sant'Andrea in Percussina
+language: italiano
+sections:
+  - kind: VITA
+    title: Il segretario senza più un ufficio
+    sources: [sep-machiavelli, iep-machiavelli]
+    body: |
+      Nasce a Firenze, figlio di un uomo di legge che spendeva molto in libri. Riceve una buona educazione umanistica. A ventinove anni, senza esperienza politica, è messo a capo della seconda cancelleria della Repubblica.
+
+      Per quattordici anni gira l'Italia e l'Europa come inviato. Osserva da vicino re, papi e condottieri, tra cui Cesare Borgia, e organizza una milizia cittadina al posto dei soldati a pagamento.
+
+      Nel 1512 i Medici riprendono il potere. Machiavelli perde l'incarico, viene sospettato di congiura, imprigionato e torturato. Si ritira nella casa di campagna e comincia a scrivere: *Il Principe* è dell'anno seguente.
+
+      Spera di tornare al servizio della città, ma ottiene solo incarichi minori. Muore nel 1527. *Il Principe* esce a stampa cinque anni dopo, e il suo nome diventa presto sinonimo di cinismo.
+  - kind: LOGICA
+    title: Ragionare per casi e alternative
+    sources: [iep-machiavelli, it-principe]
+    body: |
+      Machiavelli dichiara di voler seguire la «verità effettuale» delle cose e non l'immaginazione. Molti, osserva, hanno descritto stati perfetti mai esistiti. Ma tra come si vive e come si dovrebbe vivere c'è una grande distanza, e chi la ignora si rovina.
+
+      Il suo metodo ha due strumenti. Il primo è l'**alternativa**: gli stati sono repubbliche o principati, i principati sono ereditari o nuovi, e così via, fino al caso che interessa. Il secondo è il **confronto tra esempi**, antichi e recenti, per capire perché la stessa azione riesce a uno e fallisce a un altro.
+
+      È un modo efficace di preparare una decisione, con due rischi. Le alternative possono non essere complete. E gli esempi si scelgono: per ogni caso a favore bisogna cercarne uno contrario.
+
+      Un terzo rischio riguarda chi legge. Descrivere ciò che funziona non equivale a dire che sia giusto.
+  - kind: PENSIERO
+    title: Virtù, fortuna e conflitto
+    sources: [sep-machiavelli, iep-machiavelli, it-principe]
+    body: |
+      Per Machiavelli la **virtù** politica non coincide con la bontà. È la capacità di capire la situazione e di agire di conseguenza, anche contro la morale comune quando lo stato è in pericolo.
+
+      Di fronte c'è la **fortuna**, che paragona a un fiume in piena. Quando straripa nessuno lo ferma, ma nei periodi tranquilli si possono costruire argini. Circa metà delle nostre azioni dipende da lei, il resto da noi.
+
+      Nei *Discorsi* emerge un altro lato. Preferisce le repubbliche, che si adattano meglio ai tempi perché contengono persone diverse. E sostiene una tesi insolita: gli scontri tra nobili e popolo, a Roma, produssero buone leggi e libertà.
+
+      Resta aperta la domanda più discussa: insegnava ai principi a dominare o mostrava ai popoli come vengono dominati? Le due letture convivono da secoli.
+works:
+  - title: Il Principe
+    originalTitle: De principatibus
+    dating: "scritto nel 1513, pubblicato nel 1532"
+    summary: >-
+      Ventisei capitoli brevi su come si conquista e si conserva il potere. Classifica i tipi di principato, tratta le milizie, poi le qualità del principe: se convenga essere amato o temuto, generoso o parsimonioso, fedele alla parola data. Gli ultimi capitoli parlano della fortuna e dell'Italia divisa. Si legge in poche ore. Conviene chiedersi, a ogni consiglio, a quale condizione sia legato, perché quasi nessuno vale sempre, e distinguere ciò che descrive da ciò che approva.
+    sources: [sep-machiavelli, iep-machiavelli, it-principe]
+  - title: Discorsi sopra la prima deca di Tito Livio
+    originalTitle: Discorsi sopra la prima deca di Tito Livio
+    dating: "pubblicati postumi"
+    summary: >-
+      In apparenza è un commento allo storico romano, in realtà è la sua riflessione più ampia sulle repubbliche. I tre libri trattano le istituzioni interne, la politica estera e le azioni dei singoli. Machiavelli elogia i conflitti regolati dalle leggi, la partecipazione popolare e la capacità di rinnovarsi. È più lungo e meno noto del *Principe*, ma indispensabile per non ridurre l'autore a una caricatura. Il quarto capitolo del primo libro è un ottimo inizio.
+    sources: [sep-machiavelli, iep-machiavelli]
+  - title: Dell'arte della guerra
+    originalTitle: Dell'arte della guerra
+    dating: "1521"
+    summary: >-
+      Un dialogo ambientato in un giardino di Firenze, in cui un condottiero esperto risponde alle domande di alcuni giovani. Difende l'esercito di cittadini contro i mercenari, che combattono per denaro e non hanno motivo di rischiare. Descrive addestramento, schieramenti e disciplina prendendo a modello i Romani. Uscì mentre l'autore era in vita, a differenza delle altre due opere. Interessa anche chi non si occupa di guerra, per il legame tra istituzioni solide e partecipazione dei cittadini.
+    sources: [sep-machiavelli, iep-machiavelli]
+excerpts:
+  - locus: Il Principe, XV
+    lang: italiano del Cinquecento
+    original: egli è tanto discosto da come si vive, a come si doveria vivere
+    translation: c'è una grande distanza tra come si vive e come si dovrebbe vivere
+    translator: Resa in italiano di oggi del progetto
+    source: it-principe
+  - locus: Il Principe, XXV
+    lang: italiano del Cinquecento
+    original: la fortuna sia arbitra della metà delle azioni nostre, ma che ancora ella ne lasci governare l’altra metà, o poco meno, a noi.
+    translation: la fortuna decide di metà delle nostre azioni, ma ne lascia governare a noi l'altra metà, o quasi.
+    translator: Resa in italiano di oggi del progetto
+    source: it-principe
+relations:
+  - to: platone
+    kind: CRITICA
+    description: Nel capitolo XV del Principe respinge chi ha immaginato repubbliche mai viste. Non fa nomi, ma la Repubblica di Platone è l'esempio più noto.
+    sources: [it-principe, sep-machiavelli]
+exercises:
+  - title: L'argine prima della piena
+    situation: |
+      Un piccolo negozio online dipende per il 70 per cento delle vendite da una sola piattaforma. Finora è andato tutto bene.
+    question: Che cosa è «fortuna» e che cosa dipende dal negozio? Quale argine costruiresti adesso?
+    answer: |
+      Dipende dalla **fortuna**: cambi di regole, commissioni, sospensione dell'account. Dipende dal **negozio**: quanto quel canale pesa e quanto tempo servirebbe per sostituirlo.
+
+      Argini possibili: raccogliere contatti diretti con il consenso dei clienti, aprire un secondo canale, tenere una riserva per tre mesi di spese.
+
+      «Finora è andato bene» non dimostra che il rischio sia basso. Il momento migliore per costruire l'argine è proprio quando sembra inutile.
+  - title: Descrivere o approvare?
+    situation: |
+      Un collega dice: «In questa azienda chi si prende il merito degli altri fa carriera.» Un altro risponde: «Quindi per te è giusto così!»
+    question: Che errore commette il secondo? Come proseguiresti la discussione?
+    answer: |
+      Confonde un'affermazione **descrittiva** con una **valutativa**. Il primo ha detto che cosa succede, non che sia un bene.
+
+      Vale anche l'errore opposto: concludere che una pratica è giusta perché funziona.
+
+      Per proseguire, separa tre domande. È vero, e in quanti casi? Se è vero, perché succede? Che cosa cambieresti nelle regole? Chi descrive bene un problema sta facendo il primo passo per risolverlo.
+  - title: Il conflitto utile
+    situation: |
+      Produzione e controllo qualità litigano ogni settimana. Il direttore vuole unire i due reparti «per eliminare i contrasti».
+    question: Usa la tesi di Machiavelli su Roma. Quale vantaggio si perderebbe? Quando invece avrebbe ragione il direttore?
+    answer: |
+      Il contrasto può essere un **controllo reciproco**: uno spinge sulla quantità, l'altro ferma i difetti. Unendoli, la pressione più forte rischia di vincere in silenzio.
+
+      A Roma il conflitto fu utile perché sfociava in leggi. Serve quindi una regola: chi decide, entro quanto, con quali dati.
+
+      Il direttore ha ragione se lo scontro è personale, se nessuno decide mai o se i due reparti misurano la qualità in modi diversi. Prima di eliminare un conflitto, chiediti che cosa protegge.

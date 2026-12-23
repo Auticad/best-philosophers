@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F6: il quiz · Best Philosophers</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover"><p class="kicker">Best Philosophers</p><h1>F6: il quiz</h1><p class="subtitle">Cento domande per vedere dove il ragionamento è solido.</p><p class="meta">Aggiornata il 23 dicembre 2026</p></header>
+<div class="summary"><p><strong>In sintesi.</strong> Il quiz ha 40 domande sulle fallacie, 25 di logica, 20 su decisioni e 15 sui filosofi. Ognuna ha spiegazione, fonte e collegamento per approfondire.</p></div>
+<h2>1. Come si usa</h2><ol><li>Scegli argomento e numero di domande. Prima arrivano quelle mai viste.</li><li>La risposta giusta e la spiegazione compaiono dopo la tua scelta.</li><li>Alla fine rivedi gli errori, li stampi o li ripassi.</li></ol><p>I progressi contano l'ultima risposta a ogni domanda: è una fotografia di oggi, non un voto.</p><h2>2. Come sono state scritte</h2><ul><li>Gli esempi sulle fallacie sono diversi da quelli del catalogo.</li><li>Le risposte sbagliate sono plausibili e hanno una lunghezza simile a quella giusta, altrimenti la più lunga si indovinerebbe.</li><li>L'ordine cambia ogni volta.</li></ul><h2>3. Aggiungere una domanda</h2><p>Si scrive in <code>content/quiz.yml</code>. La prima opzione è quella giusta. Senza fonte o con due risposte uguali l'app non si avvia e dice quale domanda correggere.</p><div class="warn"><strong>Limiti.</strong> Le domande sono state riviste una per una durante la scrittura, non da uno specialista. Se una non ti convince, segnala il suo testo.</div>
+</div>
+</body>
+</html>

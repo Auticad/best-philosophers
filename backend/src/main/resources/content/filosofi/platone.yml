@@ -1,0 +1,109 @@
+slug: platone
+thesis: Un'opinione giusta vale poco finché non sai spiegare perché è giusta.
+born: 428-427 a.C. circa, Atene
+died: 348-347 a.C. circa, Atene
+places: Atene, Siracusa
+language: greco
+sections:
+  - kind: VITA
+    title: Filosofia e politica, un rapporto difficile
+    sources: [iep-platone, sep-platone]
+    body: |
+      Nasce ad Atene in una famiglia nobile e diventa allievo di Socrate. Dopo la condanna del maestro, nel 399 a.C., lascia la città e viaggia. Ad Atene fonda poi l'Accademia, dove studierà anche Aristotele.
+
+      Va tre volte in Sicilia. Nel primo viaggio, a circa quarant'anni, diventa maestro di Dione, cognato del tiranno di Siracusa. Più tardi spera di formare come filosofo il giovane Dionisio II, ma si ritrova trattenuto a corte. Il progetto fallisce.
+
+      Molti dettagli vengono dalla *Settima lettera*, la cui autenticità è discussa. Anche le date esatte di nascita e morte variano a seconda delle fonti antiche.
+
+      Quasi tutto ciò che scrisse ci è arrivato, un caso raro per un autore antico. Gli studiosi dividono di solito i dialoghi in tre periodi: nei primi domina la figura di Socrate, in quelli centrali compaiono le grandi teorie, negli ultimi le idee vengono riviste. L'ordine preciso resta incerto.
+  - kind: LOGICA
+    title: Legare le opinioni con le ragioni
+    sources: [gr-menone, sep-platone, iep-platone]
+    body: |
+      Nel *Menone* Platone distingue l'opinione vera dalla conoscenza. Chi indovina la strada giusta arriva a destinazione come chi la conosce. La differenza si vede dopo: le opinioni vere sfuggono, finché non le si lega con un ragionamento sulla causa.
+
+      Per questo scrive dialoghi e non trattati. Le tesi sono messe alla prova da persone diverse, con obiezioni e passi falsi. Platone non parla mai in prima persona, e capire che cosa pensi lui è parte del lavoro del lettore.
+
+      Nel *Parmenide* sottopone a critica anche la propria teoria più famosa. È un esempio raro di un autore che costruisce le obiezioni contro se stesso.
+
+      Nel *Gorgia* fissa anche una regola per discutere bene. Socrate dice di essere tra quelli che si lasciano confutare con piacere, perché essere liberati da un errore è un bene maggiore che liberarne un altro. Con chi non condivide questo spirito, aggiunge, è meglio lasciar perdere la discussione.
+  - kind: PENSIERO
+    title: Le molte cose e l'idea
+    sources: [sep-platone, iep-platone]
+    body: |
+      Vediamo molte cose belle, giuste o uguali, e tutte in modo imperfetto. Platone le distingue da ciò che la bellezza, la giustizia o l'uguaglianza *sono*. Chiama queste realtà *forme* o *idee*: si colgono con il pensiero, non con i sensi.
+
+      Il mito della caverna racconta la fatica di arrivarci. Dei prigionieri scambiano ombre per realtà, e chi esce alla luce fatica prima a vedere e poi a farsi credere.
+
+      Nella *Repubblica* anche l'anima ha parti diverse: ragione, impulso combattivo e desideri. La giustizia è l'ordine in cui ciascuna fa il proprio compito. Questo spiega come si possa sapere che cosa è meglio e fare altro.
+
+      La teoria ha una forza e un costo. Spiega perché usiamo la stessa parola per cose diverse e perché possiamo criticare le leggi esistenti in nome di una giustizia migliore. Ma deve chiarire come un'idea separata dalle cose possa spiegarle. Aristotele, che era stato suo allievo, insisterà proprio su questo punto.
+works:
+  - title: Repubblica
+    originalTitle: Politeia
+    summary: >-
+      Parte da una domanda: conviene essere giusti anche se nessuno ci vede? Per rispondere, Socrate costruisce a parole una città ideale e la usa come modello ingrandito dell'anima. La giustizia risulta l'ordine tra parti che svolgono ciascuna il proprio compito. L'opera propone filosofi al governo, contiene il mito della caverna e critica la poesia. Va letta con attenzione critica: la città descritta affida il potere a pochi e controlla molto la vita dei cittadini.
+    sources: [sep-platone, iep-platone]
+  - title: Menone
+    originalTitle: Meno
+    summary: >-
+      Si può insegnare la virtù? Menone prova a definirla e fallisce, poi obietta che cercare è impossibile: se sai, non serve; se non sai, non riconosceresti la risposta. Socrate replica guidando con domande uno schiavo a risolvere un problema di geometria, e propone che imparare sia ricordare. Il dialogo si chiude con la differenza tra opinione vera e conoscenza, utile in ogni discussione su che cosa significhi sapere davvero.
+    sources: [gr-menone, iep-platone]
+  - title: Parmenide
+    originalTitle: Parmenides
+    summary: >-
+      Il giovane Socrate espone la teoria delle idee e l'anziano Parmenide la mette in difficoltà. Come fanno molte cose a partecipare di un'unica idea? Esistono idee anche delle cose banali? Le obiezioni non ricevono una risposta definitiva, e gli studiosi discutono se Platone le ritenesse decisive. La seconda parte è un lungo esercizio di deduzioni su ipotesi opposte. È il testo da leggere per vedere come si critica seriamente una propria idea.
+    sources: [iep-platone, sep-parmenide]
+excerpts:
+  - locus: Menone, 98a
+    lang: greco
+    original: οὐ πολλοῦ ἄξιαί εἰσιν, ἕως ἄν τις αὐτὰς δήσῃ αἰτίας λογισμῷ
+    translation: Le opinioni vere non valgono molto, finché qualcuno non le lega con un ragionamento sulla causa.
+    translator: Traduzione del progetto (il soggetto è ricavato dal contesto)
+    source: gr-menone
+  - locus: Gorgia, 458a
+    lang: greco
+    original: τῶν ἡδέως μὲν ἂν ἐλεγχθέντων εἴ τι μὴ ἀληθὲς λέγω, ἡδέως δʼ ἂν ἐλεγξάντων εἴ τίς τι μὴ ἀληθὲς λέγοι
+    translation: Sono tra quelli che si fanno confutare con piacere se dico qualcosa di non vero, e che con piacere confutano se altri dicono qualcosa di non vero.
+    translator: Traduzione del progetto
+    source: gr-gorgia
+relations:
+  - to: socrate
+    kind: ALLIEVO
+    description: È il suo allievo più celebre e lo rende protagonista di quasi tutti i dialoghi, compresi quelli in cui espone idee probabilmente proprie.
+    sources: [iep-platone, sep-platone]
+  - to: parmenide
+    kind: RIPRESA
+    description: Tra gli autori che lo influenzano c'è Parmenide, a cui dedica un dialogo e da cui riprende il contrasto tra ciò che è stabile e ciò che cambia.
+    sources: [iep-platone]
+  - to: eraclito
+    kind: RIPRESA
+    description: Conosce le idee di Eraclito sul mutamento, che riassume nell'immagine del fiume e tiene presenti nel pensare il mondo sensibile.
+    sources: [iep-platone, sep-eraclito]
+exercises:
+  - title: Ha indovinato, quindi sa
+    situation: |
+      Un analista ha previsto il calo delle vendite. Il calo c'è stato. La direzione gli affida tutte le previsioni future.
+    question: Che cosa manca, secondo la distinzione del Menone?
+    answer: |
+      Aveva un'opinione vera, non sappiamo se avesse una **ragione**. Tra molti analisti che fanno previsioni, qualcuno indovina sempre.
+
+      Chiedi su quali dati si basava, se il calo è avvenuto **per il motivo** che aveva indicato e quante volte ha sbagliato. Se il motivo era diverso, ha avuto fortuna. Affidargli tutto sarebbe **giudicare il metodo dal risultato**.
+  - title: Le ombre sullo schermo
+    situation: |
+      Il cruscotto segna un indice di soddisfazione dei clienti di 9 su 10. Intanto gli abbonamenti disdetti aumentano.
+    question: Che cosa stai guardando, la realtà o una sua ombra? Che cosa fai?
+    answer: |
+      L'indice misura le risposte di chi risponde, non la soddisfazione di tutti. Chi se ne va spesso non compila il questionario: è un **errore di selezione**.
+
+      Torna alla domanda che il numero doveva rappresentare. Confrontalo con un dato che non dipende dalla volontà di rispondere, come le disdette, e parla con chi ha lasciato. Il numero serve, purché tu ricordi che cosa proietta.
+  - title: L'avvocato contro se stesso
+    situation: |
+      Sei convinto che il lavoro da remoto renda i gruppi più produttivi. Domani devi sostenerlo in un dibattito.
+    question: Fai come Platone nel Parmenide. Scrivi la migliore obiezione contro di te e decidi che cosa cambia.
+    answer: |
+      **Obiezione forte:** molti dati favorevoli vengono da persone che hanno scelto il lavoro da remoto. Potrebbero essere produttive per altre ragioni, e il vantaggio potrebbe sparire per chi è appena arrivato e deve imparare dagli altri.
+
+      **Che cosa cambia:** la tesi va ristretta, per esempio ai gruppi esperti con compiti autonomi. È meno ampia, ma più difficile da abbattere.
+
+      Se non trovi nessuna obiezione seria, di solito non significa che hai ragione: significa che non hai cercato abbastanza.

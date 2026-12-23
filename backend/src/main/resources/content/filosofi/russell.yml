@@ -1,0 +1,99 @@
+slug: russell
+thesis: Proporziona ciò che credi alle prove che hai, né di più né di meno.
+born: 18 maggio 1872, Trelleck
+died: 2 febbraio 1970, Penrhyndeudraeth
+places: Trelleck, Londra, Cambridge, New York, Galles
+language: inglese
+sections:
+  - kind: VITA
+    title: Quasi un secolo di battaglie
+    sources: [sep-russell, mt-russell]
+    body: |
+      Nasce in una famiglia aristocratica del Galles e perde i genitori prima dei quattro anni. Lo crescono i nonni: il nonno era stato primo ministro. A Cambridge studia matematica e poi filosofia.
+
+      Nel 1901 scopre un paradosso che mette in crisi i fondamenti della matematica. Per rispondere scrive con Whitehead i tre volumi dei *Principia Mathematica*, un lavoro durato circa dieci anni.
+
+      Nella Prima guerra mondiale si oppone al conflitto, perde il posto a Cambridge e nel 1918 finisce in carcere. Negli Stati Uniti gli viene tolto un incarico a New York per le sue idee su religione e matrimonio.
+
+      Riceve il Nobel per la letteratura nel 1950. A più di ottant'anni guida le proteste contro le armi nucleari, con un manifesto firmato anche da Einstein. A ottantanove è di nuovo in carcere, per una settimana. Muore a novantasette anni.
+  - kind: LOGICA
+    title: Paradossi e descrizioni
+    sources: [sep-russell, iep-russell]
+    body: |
+      Alcune classi non contengono se stesse: la classe dei gatti non è un gatto. Prendiamo ora la classe di **tutte** le classi che non contengono se stesse. Contiene se stessa? Se sì, allora no. Se no, allora sì. Il paradosso mostra che non ogni descrizione definisce qualcosa.
+
+      Una seconda scoperta riguarda il linguaggio. «L'attuale re di Francia è calvo» sembra parlare di qualcuno. Per Russell contiene tre affermazioni: esiste un re di Francia, ce n'è uno solo, ed è calvo. La prima è falsa, quindi è falso il tutto. La forma grammaticale nascondeva la forma logica.
+
+      Il metodo si chiama **analisi**: scomporre una frase per vedere che cosa afferma davvero.
+
+      Un limite, discusso già dai suoi critici: chi usa quella frase forse non afferma che il re esiste, lo dà per scontato. E dare per scontato non è la stessa cosa che affermare.
+  - kind: PENSIERO
+    title: Dubitare senza paralizzarsi
+    sources: [sep-russell, iep-russell]
+    body: |
+      Dopo una giovinezza idealista, Russell difende il realismo: il mondo esiste indipendentemente dalla mente, ed è fatto di molte cose distinte. Conosciamo alcune per contatto diretto, come i dati dei sensi, e altre per descrizione.
+
+      Applica a sé e agli altri una regola semplice: la fiducia in un'idea deve essere proporzionata alle prove. L'esempio celebre è la **teiera**. Se affermo che una teiera invisibile ai telescopi orbita attorno al Sole, nessuno può smentirmi. Non per questo gli altri devono credermi. L'onere della prova è di chi afferma.
+
+      La filosofia, per lui, vale anche quando non dà risposte certe: libera dalle abitudini e allarga ciò che riteniamo possibile.
+
+      In politica e in morale si espose molto e cambiò opinione più volte. Riteneva che i valori ultimi non si possano dimostrare, eppure li difese con passione: una tensione che riconobbe lui stesso.
+works:
+  - title: Principia Mathematica
+    originalTitle: Principia Mathematica
+    dating: "1910-1913"
+    summary: >-
+      Tre volumi scritti con Alfred North Whitehead per derivare la matematica da principi logici. Per evitare il paradosso delle classi introducono la teoria dei tipi, che vieta a una totalità di parlare di se stessa. L'opera è quasi tutta in simboli, e occorrono centinaia di pagine per arrivare all'aritmetica elementare. Pochi l'hanno letta per intero, ma ha reso popolare la logica moderna. Oggi si studia per la sua importanza storica più che per usarla.
+    sources: [sep-russell]
+  - title: Sulla denotazione
+    originalTitle: On Denoting
+    dating: "1905"
+    summary: >-
+      Un articolo breve e celebre. Chiede come possa avere senso una frase su qualcosa che non esiste. Russell propone di riscriverla: le espressioni come «il re di Francia» non sono nomi, e nella forma logica corretta scompaiono, sostituite da affermazioni di esistenza e unicità. L'articolo è diventato un modello di analisi filosofica. Alcuni passaggi sono tecnici e perfino gli specialisti litigano sul loro significato. L'idea centrale però si coglie bene dagli esempi.
+    sources: [sep-russell, iep-russell]
+  - title: I problemi della filosofia
+    originalTitle: The Problems of Philosophy
+    dating: "1912"
+    summary: >-
+      Un'introduzione pensata per chi non ha studi alle spalle. Parte da un tavolo: ciò che vediamo cambia con la luce e il punto di vista, quindi che cosa conosciamo davvero? Da lì passa alla materia, all'induzione, alla verità, ai limiti del sapere. L'ultimo capitolo, sul valore della filosofia, si può leggere da solo. Chiaro, breve, onesto sulle incertezze: è uno dei migliori libri per iniziare, anche se alcune tesi l'autore le abbandonò.
+    sources: [sep-russell]
+relations:
+  - to: leibniz
+    kind: RIPRESA
+    description: Lo studia a fondo da giovane. Ne discute il modo di intendere le relazioni, che per Leibniz sarebbero interne alle cose e per lui no.
+    sources: [sep-russell]
+  - to: wittgenstein
+    kind: CONFRONTO
+    description: Lo accoglie a Cambridge nel 1911 e ne riconosce il talento. Le critiche dell'allievo cambiano il suo modo di vedere la logica.
+    sources: [sep-russell, sep-wittgenstein]
+exercises:
+  - title: La teiera in riunione
+    situation: |
+      «Il nostro calo è dovuto a una campagna segreta dei concorrenti. Dimostrami che non è così.»
+    question: Che mossa è stata fatta? Rispondi senza cadere nel tranello.
+    answer: |
+      Ha spostato l'**onere della prova**: chiede a te di smentire ciò che lui dovrebbe sostenere.
+
+      Non provare a dimostrare che la campagna non esiste, di solito è impossibile. Rispondi: «Non posso escluderlo. Quali elementi te lo fanno pensare?»
+
+      Se ne porta, esaminateli. Se non ne porta, l'ipotesi resta possibile quanto molte altre e non merita più attenzione delle spiegazioni ordinarie: prezzi, stagione, servizio.
+  - title: Quante cose dice questa frase?
+    situation: |
+      «Il responsabile dell'errore di ieri deve scusarsi.»
+    question: Scomponila come farebbe Russell. Quale parte rischia di passare inosservata?
+    answer: |
+      Contiene almeno tre affermazioni: ieri c'è stato un errore, esiste **un solo** responsabile, quella persona deve scusarsi.
+
+      Discutendo dell'ultima si accettano senza accorgersene le prime due. Forse non c'è stato un errore, o i responsabili sono tre, o la causa è una procedura.
+
+      È il meccanismo della **domanda carica**: «Hai smesso di arrivare in ritardo?» Rimedio: prima di rispondere, nomina ciò che la frase dà per scontato.
+  - title: Quanto ci credi, e perché
+    situation: |
+      Tre affermazioni. 1: «Il fumo aumenta il rischio di tumore.» 2: «Questa crema toglie dieci anni.» 3: «Il mio collega mi evita.»
+    question: Dai a ciascuna un grado di fiducia da 0 a 100 e indica le prove. Quale numero ti sorprende?
+    answer: |
+      La **1** merita una fiducia molto alta: moltissimi studi indipendenti, stesso risultato, meccanismo noto. La **2** molto bassa: chi lo dice vende la crema, e «dieci anni» non è misurabile. La **3** è incerta: di solito abbiamo due o tre episodi e molta interpretazione.
+
+      La sorpresa tipica è la terza: ci crediamo quasi quanto alla prima, con prove molto più deboli.
+
+      Il numero serve a questo: rende visibile la distanza tra quanto **sentiamo** e quanto **sappiamo**.

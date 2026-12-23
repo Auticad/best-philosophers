@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F10: verifica e pubblicazione · Best Philosophers</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover"><p class="kicker">Best Philosophers</p><h1>F10: verifica e pubblicazione</h1><p class="subtitle">Che cosa è stato provato e che cosa tocca a te.</p><p class="meta">Aggiornata il 23 dicembre 2026</p></header>
+<div class="summary"><p><strong>In sintesi.</strong> L'app è completa e provata senza chiavi vere. Restano a te l'avvio, le tre prove di qualità e la pubblicazione su GitHub.</p></div>
+<h2>1. Prove fatte</h2><table><thead><tr><th>Prova</th><th>Esito</th></tr></thead><tbody><tr><td>Test automatici del backend</td><td>37 superati</td></tr><tr><td>Percorso nel browser su tutte le pagine</td><td>nessun errore, a 1280 e 390 pixel</td></tr><tr><td>Schede aperte, ogni parte</td><td>294 su 294</td></tr><tr><td>Estratti uguali agli originali</td><td>66 su 66</td></tr><tr><td>Dimostrazione statica</td><td>nessun errore e nessuna chiamata fallita</td></tr></tbody></table><h2>2. Avvio e prove con le tue chiavi</h2><ol><li>Doppio clic su <code>Best-Philosophers.bat</code>.</li><li>Apri Stato, l'ingranaggio in alto. Le due chiavi devono essere presenti e i brani tutti pronti.</li><li>Esegui le tre prove di qualità.</li><li>Fai una domanda, allega un file, prova il microfono.</li><li>Chiedi «Chi era Ipazia?» per verificare la ricerca esterna.</li></ol><h2>3. Pubblicazione</h2><p>Crea su GitHub un repository pubblico vuoto di nome <code>best-philosophers</code>. Poi:</p><span class="label">PowerShell</span><pre><code><span class="k">cd</span> C:\dev\best-philosophers
+<span class="k">New-Item</span> <span class="f">-ItemType</span> Directory <span class="f">-Force</span> .github\workflows | <span class="k">Out-Null</span>
+<span class="k">Copy-Item</span> docs\workflows\*.yml .github\workflows\
+<span class="k">git</span> init <span class="f">-b</span> main
+<span class="k">git</span> add .
+<span class="k">git</span> status <span class="f">--short</span> | <span class="k">Select-String</span> <span class="s">"secrets/|\.env$"</span>   <span class="c"># non deve comparire nulla</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"Best Philosophers"</span>
+<span class="k">git</span> remote add origin https://github.com/Auticad/best-philosophers.git
+<span class="k">git</span> push <span class="f">-u</span> origin main</code></pre><p>In GitHub: Settings, Pages, Source, <strong>GitHub Actions</strong>. Poi Actions, Pages, Run workflow. La dimostrazione sarà su <code>https://auticad.github.io/best-philosophers/</code>.</p><h2>4. Che cosa va online</h2><p>Nel sito dimostrativo: schede, fallacie, quiz e mappa dei legami storici. Non ci sono chat, chiavi, appunti o modifiche personali. Per aggiornare i dati, anche con la mappa della somiglianza:</p><span class="label">PowerShell</span><pre><code><span class="k">pip</span> install pyyaml
+<span class="k">python</span> scripts\esporta-demo.py</code></pre><div class="warn"><strong>Limiti.</strong> La costruzione delle immagini Docker non è stata eseguita da chi ha scritto il codice: il backend e il frontend sono stati compilati e avviati fuori da Docker.</div>
+</div>
+</body>
+</html>

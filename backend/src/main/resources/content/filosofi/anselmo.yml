@@ -1,0 +1,108 @@
+slug: anselmo
+thesis: Quello che credi merita di essere anche capito, con argomenti che reggano da soli.
+born: 1033, Aosta
+died: 21 aprile 1109
+places: Aosta, Bec, Canterbury
+language: latino
+sections:
+  - kind: VITA
+    title: Monaco, abate, arcivescovo
+    sources: [sep-anselmo, iep-anselmo]
+    body: |
+      Nasce ad Aosta nel 1033. Vorrebbe farsi monaco da ragazzo, ma l'abate del luogo rifiuta. Lascia la casa a ventitré anni e viaggia tra Borgogna e Francia, finché arriva all'abbazia normanna di Bec, attirato dalla scuola di Lanfranco.
+
+      Entra in monastero nel 1060. Tre anni dopo è priore, poi abate. Sono gli anni più fecondi: insegna ai monaci e scrive su loro richiesta, per rispondere a domande nate nelle conversazioni.
+
+      Nel 1093 diventa arcivescovo di Canterbury. Accetta malvolentieri, e il timore era fondato. Con i re inglesi lo scontro sui poteri della Chiesa è continuo e gli costa due esili.
+
+      Anche in esilio continua a scrivere. Muore nel 1109. Più volte si lamenta che i suoi testi vengano copiati e fatti circolare prima che li abbia finiti, segno di quanto fossero richiesti.
+  - kind: LOGICA
+    title: Un solo argomento
+    sources: [sep-anselmo, iep-anselmo, la-proslogion]
+    body: |
+      Anselmo cerca un unico argomento per dimostrare che Dio esiste. Parte da una definizione: Dio è ciò di cui non si può pensare nulla di più grande. Anche chi nega Dio capisce queste parole, quindi l'idea esiste almeno nella sua mente.
+
+      Ma se esistesse solo nella mente, si potrebbe pensare qualcosa di più grande, cioè la stessa cosa esistente anche nella realtà. Sarebbe una contraddizione. Dunque deve esistere davvero.
+
+      Il monaco Gaunilone risponde con un **controesempio**: con lo stesso schema si dimostrerebbe l'esistenza dell'isola più grande che si possa pensare. Se lo schema prova l'assurdo, qualcosa non va.
+
+      Anselmo replicò per iscritto, sostenendo che il ragionamento vale solo per ciò di cui non si può pensare nulla di più grande, non per un'isola. L'argomento ha avuto grandi difensori e grandi avversari. Molti concordano che è più facile sentirne la debolezza che indicarne il punto preciso.
+  - kind: PENSIERO
+    title: La fede che cerca di capire
+    sources: [sep-anselmo, iep-anselmo, la-proslogion]
+    body: |
+      Il motto di Anselmo è la fede che cerca l'intelligenza. Non si parte da zero: chi crede vuole capire ciò che crede. Però gli argomenti devono valere anche per chi non condivide il punto di partenza. Nel *Monologion* promette di procedere senza appoggiarsi all'autorità della Scrittura.
+
+      Per lui la verità è rettitudine. Una frase è vera quando fa ciò per cui è fatta, cioè dire che le cose stanno come stanno. Lo stesso criterio vale per la volontà e per le azioni.
+
+      Anche la libertà viene ridefinita. Non è il potere di scegliere tra bene e male: è la capacità di conservare la volontà retta per se stessa, e non per un premio.
+
+      La definizione ha un vantaggio e un prezzo. Spiega perché chi non cede a un ricatto ci appare più libero, ma si allontana dall'uso comune della parola.
+works:
+  - title: Proslogion
+    originalTitle: Proslogion
+    dating: "1077-1078"
+    summary: >-
+      Un'opera breve, scritta come una meditazione rivolta a Dio. Dopo un capitolo di preghiera arriva l'argomento più famoso, nei capitoli dal secondo al quarto. I successivi ricavano dalla stessa definizione gli attributi divini: giustizia, eternità, onnipotenza. Anselmo racconta di aver cercato a lungo un solo argomento che bastasse a se stesso. Si legge in poco tempo e conviene farlo con accanto la critica di Gaunilone e la replica, che ne sono il completamento naturale.
+    sources: [sep-anselmo, iep-anselmo, la-proslogion]
+  - title: Monologion
+    originalTitle: Monologion
+    dating: "1075-1076"
+    summary: >-
+      È nato dalla richiesta dei confratelli di mettere per iscritto le sue lezioni, senza ricorrere all'autorità dei testi sacri. Parte dalle cose buone che incontriamo: se sono buone in gradi diversi, deve esserci qualcosa per cui lo sono tutte. Da qui risale a una natura suprema e ne esamina le proprietà. Il procedimento è una lunga catena di passaggi, e proprio questo spinse l'autore a cercare poi un argomento unico. Utile per seguire un ragionamento per gradi.
+    sources: [sep-anselmo, iep-anselmo]
+  - title: Perché un Dio uomo
+    originalTitle: Cur Deus homo
+    dating: "1095-1098"
+    summary: >-
+      Un dialogo tra Anselmo e l'allievo Bosone, che parla a nome di chi non crede. La domanda è perché Dio si sia fatto uomo, se poteva perdonare con un solo atto di volontà. La risposta ruota attorno all'idea di un debito che l'umanità deve ma non può pagare. È un testo teologico, interessante anche per il metodo: l'allievo ha il compito di sollevare le obiezioni più scomode, e nessun passaggio viene dato per scontato.
+    sources: [sep-anselmo, iep-anselmo]
+excerpts:
+  - locus: Proslogion, 1
+    lang: latino
+    original: Neque enim quaero intelligere ut credam, sed credo ut intelligam.
+    translation: Non cerco di capire per credere, ma credo per capire.
+    translator: Traduzione del progetto
+    source: la-proslogion
+  - locus: Proslogion, 2
+    lang: latino
+    original: Et certe id quo maius cogitari nequit, non potest esse in solo intellectu.
+    translation: E certamente ciò di cui non si può pensare nulla di più grande non può esistere soltanto nell'intelletto.
+    translator: Traduzione del progetto
+    source: la-proslogion
+relations:
+  - to: agostino
+    kind: RIPRESA
+    description: È la sua fonte dichiarata. Nel Monologion afferma di non aver scritto nulla in contrasto con gli scritti di Agostino.
+    sources: [iep-anselmo]
+exercises:
+  - title: L'isola perfetta
+    situation: |
+      Un venditore dice: «Il nostro prodotto è, per definizione, la soluzione migliore. Quindi risolverà il tuo problema.»
+    question: Usa la mossa di Gaunilone e costruisci un caso parallelo che mostri il difetto.
+    answer: |
+      Caso parallelo: «Il mio cavallo è, per definizione, il più veloce del mondo. Quindi vincerà la corsa.» Lo schema è identico e la conclusione è chiaramente ingiustificata.
+
+      Una **definizione** stabilisce come usiamo una parola. Da sola non garantisce che nel mondo ci sia qualcosa che le corrisponde.
+
+      Il controesempio parallelo è potente perché non richiede di sapere subito dove stia l'errore: dimostra che c'è. Poi va cercato il passaggio difettoso.
+  - title: Pubblica la critica
+    situation: |
+      Hai scritto una proposta. Un collega ti manda una critica seria, che ti mette in difficoltà. La riunione è domani.
+    question: Anselmo rispose per iscritto alla critica di Gaunilone. Che cosa ci guadagni a fare lo stesso?
+    answer: |
+      Allega la critica e la tua risposta.
+
+      Ci guadagni in tre modi: chi decide vede che hai considerato il punto debole, la risposta ti obbliga a precisare la proposta, e il critico diventa un alleato del processo.
+
+      Se non sai rispondere, scrivilo: «Su questo punto non ho ancora una soluzione.» È un'informazione utile per decidere, e molto meglio che venga da te che da altri durante la riunione.
+  - title: Liberi di fare che cosa?
+    situation: |
+      Marco dice: «Sono libero, posso accettare la bustarella o rifiutarla.» Lucia risponde: «È più libero chi non riesce nemmeno a considerarla.»
+    question: Quale idea di libertà usa ciascuno? Quale delle due serve, e quando?
+    answer: |
+      Marco intende la libertà come **possibilità di scegliere** tra alternative. Lucia, come Anselmo, come **capacità di restare fedeli** a ciò che si ritiene giusto.
+
+      Per stabilire una responsabilità serve soprattutto la prima: senza alternative non ha senso rimproverare. Per descrivere il carattere di una persona serve la seconda.
+
+      Molte discussioni si sciolgono qui. Prima di dire «hai torto» chiediti se state usando la stessa parola per due cose diverse.

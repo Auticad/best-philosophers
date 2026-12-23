@@ -1,0 +1,112 @@
+slug: nietzsche
+thesis: Sospetta delle tue convinzioni più comode. Chiediti a chi servono.
+born: 15 ottobre 1844, Röcken
+died: 25 agosto 1900, Weimar
+places: Röcken, Basilea, Sils-Maria, Torino, Weimar
+language: tedesco
+sections:
+  - kind: VITA
+    title: Professore a ventiquattro anni
+    sources: [sep-nietzsche-vita, iep-nietzsche]
+    body: |
+      Figlio di un pastore protestante morto presto, cresce in una casa di sole donne. È così bravo in filologia classica che a ventiquattro anni ottiene una cattedra a Basilea. Legge Schopenhauer con passione e diventa amico di Richard Wagner.
+
+      L'amicizia si rompe, anche per l'antisemitismo e il nazionalismo del musicista. Nel 1879 lascia l'insegnamento per ragioni di salute. Per dieci anni vive tra pensioni in Svizzera e in Italia, quasi sempre solo, e scrive i suoi libri più noti.
+
+      Nel gennaio 1889 crolla a Torino e non si riprende più. Muore nel 1900.
+
+      La sorella Elisabeth prende il controllo dei suoi scritti e pubblica una scelta di appunti con il titolo *La volontà di potenza*. Più tardi il nazismo si appropriò del suo nome, forzando i testi: lui aveva condannato più volte l'antisemitismo.
+  - kind: LOGICA
+    title: Cercare l'origine di un'idea
+    sources: [sep-nietzsche, iep-nietzsche, de-umano]
+    body: |
+      Di fronte a un valore che sembra ovvio, Nietzsche non chiede subito se sia vero. Chiede da dove venga, chi lo abbia affermato, quale bisogno soddisfi. Questo metodo si chiama **genealogia**.
+
+      È prezioso contro le convinzioni che non esaminiamo mai. Le convinzioni, scrive, sono nemiche della verità più pericolose delle bugie: chi mente sa come stanno le cose, chi è convinto ha smesso di cercare.
+
+      Un'altra idea è il **prospettivismo**. Si conosce sempre da un punto di vista. Non è un motivo per arrendersi: più occhi usiamo per guardare una cosa, più completo è il concetto che ne abbiamo.
+
+      Il metodo ha un limite preciso. Scoprire che un'idea ha un'origine sospetta non dimostra che sia falsa. Se la genealogia serve a respingere una tesi senza esaminarla, diventa un errore di ragionamento.
+  - kind: PENSIERO
+    title: Oltre la morale ereditata
+    sources: [sep-nietzsche, sep-nietzsche-vita, iep-nietzsche]
+    body: |
+      «Dio è morto» non è un grido di vittoria. È una diagnosi: la fede che reggeva i nostri valori ha perso forza, e non abbiamo ancora capito le conseguenze. Il rischio è il nichilismo, cioè pensare che niente valga.
+
+      Nella *Genealogia della morale* distingue due modi di valutare. I nobili chiamano buono se stessi e cattivo ciò che è basso. I deboli, mossi dal **risentimento**, rovesciano tutto: malvagi sono i forti, buoni sono loro.
+
+      Propone una prova di vita: vorresti rivivere ogni istante, identico, all'infinito? Chi sa rispondere di sì ha imparato ad amare la propria esistenza.
+
+      Ci sono pagine dure contro l'uguaglianza e la compassione. Non vanno nascoste né scusate. Si può usare il suo sospetto senza adottarne tutte le conclusioni, e si può rivolgerlo contro di lui.
+works:
+  - title: Umano, troppo umano
+    originalTitle: Menschliches, Allzumenschliches
+    dating: "1878"
+    summary: >-
+      Il primo libro di aforismi, nato quando si allontana da Wagner e dalla metafisica. Era dedicato a Voltaire. Con uno sguardo da psicologo Nietzsche smonta gli ideali, mostrando quanto di ordinario ci sia dietro l'arte, la religione, l'amicizia, il genio. Il tono è più freddo e misurato rispetto alle opere successive. È un ottimo punto di partenza, perché si apre a caso e ogni frammento invita a discutere. Il nono capitolo riguarda le convinzioni e il pensare da soli.
+    sources: [sep-nietzsche-vita, iep-nietzsche, de-umano]
+  - title: Al di là del bene e del male
+    originalTitle: Jenseits von Gut und Böse
+    dating: "1886"
+    summary: >-
+      Un attacco ai pregiudizi dei filosofi, a partire dal più nascosto, la volontà di verità: perché la verità e non piuttosto l'incertezza? Nietzsche sostiene che ogni grande filosofia sia una confessione del suo autore. Seguono pagine sullo spirito libero, sulla religione, sulla morale, sui popoli. Il quarto capitolo contiene aforismi brevissimi, tra cui quello sui mostri e l'abisso. Più impegnativo del precedente, ma ordinato per temi.
+    sources: [sep-nietzsche, sep-nietzsche-vita, de-al-di-la]
+  - title: Genealogia della morale
+    originalTitle: Zur Genealogie der Moral
+    dating: "1887"
+    summary: >-
+      Tre saggi, la sua opera più vicina a un trattato. Il primo spiega la nascita di «buono» e «malvagio» dal risentimento. Il secondo la colpa e la cattiva coscienza, a partire dal debito e dalla punizione. Il terzo gli ideali ascetici, dal prete allo scienziato. Le ricostruzioni storiche sono spesso congetture, e l'autore ne è consapevole. Va letto come modello di domande: a che cosa serve questo valore, e a vantaggio di chi?
+    sources: [sep-nietzsche, sep-nietzsche-vita]
+excerpts:
+  - locus: Umano, troppo umano, 483
+    lang: tedesco
+    original: Ueberzeugungen sind gefährlichere Feinde der Wahrheit, als Lügen.
+    translation: Le convinzioni sono nemiche della verità più pericolose delle bugie.
+    translator: Traduzione del progetto
+    source: de-umano
+  - locus: Al di là del bene e del male, 146
+    lang: tedesco
+    original: Wer mit Ungeheuern kämpft, mag zusehn, dass er nicht dabei zum Ungeheuer wird.
+    translation: Chi lotta con i mostri stia attento a non diventare un mostro anche lui.
+    translator: Traduzione del progetto
+    source: de-al-di-la
+relations:
+  - to: schopenhauer
+    kind: CRITICA
+    description: Da giovane è il suo maestro ideale. Poi respinge la rinuncia alla vita e la morale della compassione.
+    sources: [sep-nietzsche, sep-nietzsche-vita]
+  - to: platone
+    kind: CRITICA
+    description: Rifiuta l'idea, dominante da Platone in poi, di una conoscenza che superi ogni punto di vista.
+    sources: [sep-nietzsche]
+exercises:
+  - title: A chi serve questa regola?
+    situation: |
+      In ufficio si ripete: «Chi va via alle sei non è motivato.»
+    question: Fai una genealogia della frase. Poi indica che cosa la genealogia non può dimostrare.
+    answer: |
+      Chi la dice, e da quando? Chi ne ha un vantaggio? Forse chi non ha impegni a casa, o chi misura il lavoro a ore perché non sa misurarne i risultati.
+
+      Ora il limite. Aver trovato un'origine interessata non prova che la frase sia **falsa**. Sarebbe la fallacia genetica.
+
+      Per quello servono i fatti: chi esce alle sei ottiene risultati peggiori? La genealogia ti ha dato il coraggio di fare la domanda, non la risposta.
+  - title: Combattere come loro
+    situation: |
+      Un gruppo diffonde notizie false sulla tua associazione. Un socio propone: «Inventiamo qualcosa anche noi su di loro.»
+    question: Che cosa si perde, anche se funzionasse? Che cosa proponi?
+    answer: |
+      Si perde proprio ciò che si difende: la **credibilità**. Se scoperti, nessuno distinguerebbe più le due parti. E si allena il gruppo a mentire.
+
+      Proposta: raccogliere le affermazioni false, rispondere una volta sola con documenti, chiedere la rettifica, valutare vie legali.
+
+      Una domanda da tenere pronta in ogni conflitto: se usassi per un anno i metodi del mio avversario, in che cosa sarei ancora diverso da lui?
+  - title: Il sospetto rivolto a me
+    situation: |
+      Scegli una tua convinzione a cui tieni molto. Per esempio: «Il merito viene sempre riconosciuto», oppure «Non serve a niente impegnarsi».
+    question: Quale vantaggio ti dà crederci? Come sarebbe la giornata se fosse falsa?
+    answer: |
+      La prima convinzione può proteggere chi ha avuto successo dal pensare alla fortuna. La seconda può proteggere chi ha paura di provare e fallire.
+
+      Un vantaggio non rende falsa l'idea. Ti dice però che hai un **motivo in più** per non esaminarla, quindi che va controllata con più cura.
+
+      Cerca un caso che la contraddica tra le persone che conosci. Se ne trovi, riscrivila con «spesso» o «a volte», e nota se la nuova versione ti dà fastidio.

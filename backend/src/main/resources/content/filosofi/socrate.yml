@@ -1,0 +1,101 @@
+slug: socrate
+thesis: Meglio riconoscere di non sapere che difendere una certezza mai esaminata.
+born: 469 a.C., Atene
+died: 399 a.C., Atene
+places: Atene
+language: greco (non ha lasciato scritti)
+sections:
+  - kind: VITA
+    title: Un uomo scomodo
+    sources: [sep-socrate, iep-socrate]
+    body: |
+      Nasce ad Atene, figlio di uno scalpellino e di una levatrice. Combatte nella guerra del Peloponneso. Le fonti lo descrivono brutto, trasandato e difficile da ignorare: passava le giornate a interrogare politici, poeti e artigiani.
+
+      Non scrive nulla. Lo conosciamo attraverso Platone, Senofonte, il comico Aristofane e poi Aristotele, che ne danno ritratti diversi. Capire quale sia il Socrate storico è un problema ancora aperto, la *questione socratica*.
+
+      Nel 399 a.C. è accusato di non riconoscere gli dèi della città, di introdurne di nuovi e di corrompere i giovani. Pesano anche i suoi legami con persone ostili alla democrazia. Viene condannato a morte.
+
+      Le accuse religiose nascondevano forse un motivo politico. Dopo la fine della guerra un'amnistia impediva di perseguire apertamente i fatti legati alla caduta della democrazia. Alcuni frequentatori di Socrate erano stati tra i responsabili. Quanto questo abbia pesato sulla sentenza resta oggetto di discussione tra gli storici.
+  - kind: LOGICA
+    title: L'arte di fare domande
+    sources: [iep-socrate, sep-socrate]
+    body: |
+      Il suo metodo tipico è l'*elenchos*, cioè la confutazione. L'interlocutore afferma qualcosa, per esempio che cosa sia il coraggio. Socrate ottiene il consenso su altre affermazioni, poi mostra che non stanno insieme alla prima.
+
+      Attenzione a che cosa dimostra. La confutazione rivela che **l'insieme** delle convinzioni è incoerente, non quale sia quella sbagliata. Gli studiosi discutono ancora se il metodo possa provare una tesi o solo smontarla.
+
+      Spesso la domanda iniziale è «che cos'è?». Un elenco di esempi non basta: Socrate cerca ciò che li rende esempi della stessa cosa.
+
+      Usa anche un'altra immagine, quella della levatrice, il mestiere della madre: dice di non avere idee proprie, ma di aiutare gli altri a far nascere le loro e a esaminarle. Le due immagini si completano. Confutare libera da un errore, interrogare con pazienza permette a chi risponde di arrivare da solo a una posizione migliore.
+  - kind: PENSIERO
+    title: Sapere di non sapere
+    sources: [iep-socrate, sep-socrate]
+    body: |
+      L'oracolo di Delfi aveva detto che nessuno era più sapiente di lui. Socrate, incredulo, cerca chi lo smentisca. Trova persone che credono di sapere ciò che non sanno, e conclude di avere un solo vantaggio: non si illude.
+
+      Non è una rinuncia. Una vita senza esame, dice nel processo, non è degna di essere vissuta. L'ignoranza riconosciuta è il punto da cui si comincia a cercare.
+
+      Sostiene anche una tesi difficile: è peggio commettere un'ingiustizia che subirla. Paragona se stesso a un tafano che tiene sveglio un cavallo pigro, la città.
+
+      Gli viene attribuita anche l'idea che nessuno faccia il male sapendo che è male: chi sbaglia scambia un male per un bene. Se è così, educare conta più che punire. L'obiezione è immediata, e la conosciamo tutti: capita di sapere che cosa è meglio e di fare altro. Platone stesso la affronterà.
+works:
+  - title: Apologia (scritta da Platone)
+    originalTitle: Apologia Socratis
+    summary: >-
+      Presenta il discorso con cui Socrate si difende in tribunale. Racconta l'oracolo e la ricerca di qualcuno più sapiente, interroga l'accusatore Meleto e ne mostra le contraddizioni, poi spiega perché non smetterà di filosofare nemmeno per salvarsi. Dopo la condanna riflette sulla morte. Non è un verbale: è la versione di un allievo. Resta il testo migliore per capire come Socrate unisca coerenza personale e argomentazione.
+    sources: [iep-socrate, gr-apologia]
+  - title: Eutifrone (scritto da Platone)
+    originalTitle: Euthyphro
+    summary: >-
+      Poco prima del processo Socrate incontra Eutifrone, convinto di sapere che cosa sia la devozione religiosa. Le definizioni proposte cadono una dopo l'altra: un esempio non è una definizione, e «ciò che piace agli dèi» non spiega perché piaccia. Qui nasce una domanda ancora attuale: una cosa è giusta perché un'autorità la approva, o l'autorità la approva perché è giusta? Il dialogo si chiude senza risposta.
+    sources: [iep-socrate]
+  - title: Gorgia (scritto da Platone)
+    originalTitle: Gorgias
+    summary: >-
+      Un confronto con chi insegna a persuadere. Socrate chiede se la retorica produca conoscenza o soltanto convinzione, e distingue tra discutere per vincere e discutere per capire. Contro Polo sostiene che commettere ingiustizia sia peggio che subirla. Lo scontro si fa duro con Callicle, per il quale le regole servono ai deboli per frenare i forti. È il dialogo più utile per chi vuole allenarsi al dibattito.
+    sources: [iep-socrate, gr-gorgia]
+excerpts:
+  - locus: Platone, Apologia, 21d
+    lang: greco
+    original: ἃ μὴ οἶδα οὐδὲ οἴομαι εἰδέναι
+    translation: Ciò che non so, nemmeno credo di saperlo.
+    translator: Traduzione del progetto
+    source: gr-apologia
+  - locus: Platone, Apologia, 38a
+    lang: greco
+    original: ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ
+    translation: Una vita senza esame non è degna di essere vissuta da un essere umano.
+    translator: Traduzione del progetto
+    source: gr-apologia
+relations:
+  - to: platone
+    kind: CONFRONTO
+    description: Gran parte di ciò che sappiamo di Socrate passa dai dialoghi di Platone. Distinguere le idee del maestro da quelle dell'allievo è il cuore della questione socratica.
+    sources: [sep-socrate, iep-socrate]
+exercises:
+  - title: Un vero professionista
+    situation: |
+      «Un vero professionista è chi non sbaglia mai.» «Conosco bravi chirurghi che hanno sbagliato.» «Allora non erano veri professionisti.»
+    question: Che cosa è successo alla definizione? Continua tu con una domanda socratica.
+    answer: |
+      Davanti a un controesempio la definizione è stata protetta escludendo il caso. È la fallacia del **vero scozzese**: così nessun fatto potrà mai smentirla, ma non dice più nulla.
+
+      Domanda possibile: «Che cosa rende professionista chi sbaglia, se ammettiamo che capiti?» Porta a criteri migliori: riconoscere l'errore, correggerlo, evitare che si ripeta.
+  - title: Lo spieghi in due minuti?
+    situation: |
+      In riunione tutti approvano di «migliorare l'esperienza del cliente». Nessuno obietta.
+    question: Quali tre domande faresti prima di stanziare il budget?
+    answer: |
+      1. **Che cos'è** per noi una buona esperienza? Un esempio non basta.
+      2. **Da che cosa** capiremmo che è migliorata?
+      3. **Che cosa smetteremmo di fare** per ottenerla?
+
+      Quando tutti sono d'accordo su una frase vaga, spesso ciascuno intende una cosa diversa. Scoprirlo prima costa due minuti, scoprirlo dopo costa il progetto.
+  - title: Confutare senza vincere
+    situation: |
+      In un dibattito dimostri che due affermazioni del tuo avversario sono incompatibili. Il pubblico applaude e tu concludi: «Quindi ho ragione io.»
+    question: La conclusione è legittima? Come riconosceresti il limite della tua vittoria?
+    answer: |
+      No. Hai mostrato che **almeno una** delle sue affermazioni è falsa. Non hai mostrato quale, né che la tua tesi sia vera: potreste avere torto entrambi.
+
+      Una chiusura onesta: «Le due cose non stanno insieme: a quale rinunci? E ora porto le ragioni della mia posizione.» Così l'altro può correggersi senza perdere la faccia, e tu devi argomentare davvero.

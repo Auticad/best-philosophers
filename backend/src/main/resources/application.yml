@@ -1,0 +1,75 @@
+spring:
+  application:
+    name: best-philosophers
+  config:
+    # Segreti di Docker: ogni file in /run/secrets/ diventa una proprieta' (nome file = nome proprieta').
+    import: "optional:configtree:/run/secrets/"
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/bestphilosophers}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  mvc:
+    async:
+      request-timeout: 5m
+
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 8h
+      cookie:
+        http-only: true
+        same-site: lax
+        secure: ${COOKIE_SECURE:false}
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+app:
+  ai:
+    # chi risponde in chat: anthropic (fino all'8 gennaio 2027) oppure openai.
+    # Gli embedding sono sempre OpenAI: Anthropic non offre un modello di embedding.
+    chat-provider: ${CHAT_PROVIDER:anthropic}
+    anthropic-api-key: ${ANTHROPIC_API_KEY:}
+    openai-api-key: ${OPENAI_API_KEY:}
+    anthropic-model: ${ANTHROPIC_CHAT_MODEL:claude-haiku-5-5}
+    openai-model: ${OPENAI_CHAT_MODEL:gpt-6-luna}
+    embedding-model: text-embedding-3-small
+    anthropic-base-url: ${ANTHROPIC_BASE_URL:https://api.anthropic.com}
+    openai-base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+    # Entrambi i modelli ragionano in modo predefinito e quel ragionamento si paga come testo prodotto:
+    # qui e' spento, cosi' il costo massimo di ogni risposta e' certo. Vuoto = impostazione del fornitore.
+    anthropic-thinking: ${ANTHROPIC_THINKING:disabled}
+    openai-reasoning-effort: ${OPENAI_REASONING_EFFORT:none}
+    # Dollari per milione di token, listini ufficiali letti il 23 dicembre 2026. Un modello assente non viene chiamato.
+    prices:
+      "[claude-haiku-5-5]": { input: 0.10, output: 0.50 }
+      "[gpt-6-luna]": { input: 0.10, output: 0.50 }
+      "[text-embedding-3-small]": { input: 0.02, output: 0 }
+    # Un dollaro conta come un euro: il cambio reale e' piu' favorevole, quindi il tetto scatta un po' prima.
+    eur-per-usd: 1.0
+  external:
+    enabled: ${EXTERNAL_SEARCH:true}
+    # Unici siti interrogabili. L'elenco si applica anche ai reindirizzamenti.
+    allowed-hosts: [it.wikipedia.org, en.wikipedia.org, plato.stanford.edu, iep.utm.edu]
+  limits:
+    weekly-max-eur: ${WEEKLY_MAX_EUR:3}
+    daily-max-requests: ${DAILY_MAX_REQUESTS:20}
+  bootstrap:
+    admin-username: admin
+    admin-password: ${APP_ADMIN_PASSWORD:}
+  security:
+    login-max-attempts: 5
+    login-window-minutes: 10

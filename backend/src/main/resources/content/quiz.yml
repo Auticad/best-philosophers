@@ -1,0 +1,1254 @@
+# Quiz di autovalutazione: 100 domande. La PRIMA opzione e' quella giusta; l'app le mescola a ogni partita.
+questions:
+- id: f-attacco-personale
+  area: FALLACIE
+  question: '«Non ascoltate la sua proposta sul traffico: è una persona insopportabile.»'
+  options:
+  - Attacco personale
+  - Uomo di paglia
+  - Accusa di interesse
+  - Falsa pista
+  explanation: Il carattere non dice nulla sulla proposta. È un attacco alla persona. Sarebbe accusa di interesse se si parlasse di un guadagno.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/attacco-personale
+- id: f-interesse-personale
+  area: FALLACIE
+  question: «Il dentista consiglia controlli regolari. Certo, ci guadagna!» E la discussione finisce lì.
+  options:
+  - Accusa di interesse
+  - Attacco personale
+  - Falsa autorità
+  - Colpa per associazione
+  explanation: L'interesse invita a cercare conferme indipendenti. Da solo non dimostra che il consiglio sia sbagliato.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/interesse-personale
+- id: f-anche-tu
+  area: FALLACIE
+  question: «Mi rimproveri il disordine? Guarda la tua scrivania!»
+  options:
+  - Anche tu lo fai
+  - Due pesi e due misure
+  - Attacco personale
+  - Falsa pista
+  explanation: Si risponde alla critica con la stessa critica. Il disordine di chi parla non cancella il mio.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/anche-tu
+- id: f-avvelenare-il-pozzo
+  area: FALLACIE
+  question: «Prima che parli l'avvocato, ricordate che gli avvocati sono pagati per confondervi.»
+  options:
+  - Avvelenare il pozzo
+  - Accusa di interesse
+  - Argomento del bastone
+  - Appello alla paura
+  explanation: Il discredito arriva prima degli argomenti e fa da filtro a tutto ciò che verrà detto.
+  sources:
+  - iep-fallacie
+  link: /fallacie/avvelenare-il-pozzo
+- id: f-colpa-per-associazione
+  area: FALLACIE
+  question: «Sei vegetariano? Lo era anche quel dittatore.»
+  options:
+  - Colpa per associazione
+  - Falsa analogia
+  - Attacco personale
+  - Generalizzazione affrettata
+  explanation: Condividere un'abitudine con una persona terribile non dice nulla su quell'abitudine.
+  sources:
+  - iep-fallacie
+  link: /fallacie/colpa-per-associazione
+- id: f-appello-all-autorita
+  area: FALLACIE
+  question: «Un famoso attore dice che questa cura funziona. Mi basta.»
+  options:
+  - Falsa autorità
+  - Lo pensano tutti
+  - Accusa di interesse
+  - Generalizzazione affrettata
+  explanation: La fama dell'attore non è competenza medica. Contano gli esperti del campo e le loro prove.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/appello-all-autorita
+- id: f-appello-alla-maggioranza
+  area: FALLACIE
+  question: «È il libro più venduto dell'anno, quindi quello che sostiene è vero.»
+  options:
+  - Lo pensano tutti
+  - Falsa autorità
+  - Campione distorto
+  - È nuovo, quindi è meglio
+  explanation: Le vendite misurano il successo, non la verità di ciò che c'è scritto.
+  sources:
+  - iep-fallacie
+  link: /fallacie/appello-alla-maggioranza
+- id: f-appello-alla-tradizione
+  area: FALLACIE
+  question: «I colloqui li abbiamo sempre fatti così. Perché cambiare?»
+  options:
+  - Si è sempre fatto così
+  - Lo pensano tutti
+  - Costi irrecuperabili
+  - Ragionamento circolare
+  explanation: La durata di una pratica non dimostra che sia la migliore. Bisogna chiedere se il suo scopo vale ancora.
+  sources:
+  - iep-fallacie
+  link: /fallacie/appello-alla-tradizione
+- id: f-appello-alla-novita
+  area: FALLACIE
+  question: «Questo metodo è del 2026, l'altro è del 1990. Non c'è confronto.»
+  options:
+  - È nuovo, quindi è meglio
+  - Falsa analogia
+  - Lo pensano tutti
+  - Falso dilemma
+  explanation: La data non misura la qualità. Il confronto va fatto sui risultati.
+  sources:
+  - iep-fallacie
+  - wp-novita
+  link: /fallacie/appello-alla-novita
+- id: f-appello-alla-paura
+  area: FALLACIE
+  question: «Se cambi fornitore, rischi di perdere tutto.» Nessun dato, nessun caso, nessuna probabilità.
+  options:
+  - Appello alla paura
+  - Argomento del bastone
+  - Pendio scivoloso
+  - Pio desiderio
+  explanation: Si evoca un danno grave senza dire quanto è probabile. Non è una minaccia, perché chi parla non dice che lo causerà lui.
+  sources:
+  - iep-fallacie
+  link: /fallacie/appello-alla-paura
+- id: f-appello-alla-pieta
+  area: FALLACIE
+  question: '«Non può essere stato lui a sbagliare il conto: ha tre figli e lavora tanto.»'
+  options:
+  - Appello alla pietà
+  - Falsa pista
+  - Pio desiderio
+  - Si è sempre fatto così
+  explanation: La situazione familiare può contare nel decidere come trattarlo. Non dice nulla su chi ha sbagliato il conto.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/appello-alla-pieta
+- id: f-minaccia
+  area: FALLACIE
+  question: «Puoi anche non essere d'accordo. Poi però non lamentarti se ti tolgo i turni migliori.»
+  options:
+  - Argomento del bastone
+  - Appello alla paura
+  - Avvelenare il pozzo
+  - Falso dilemma
+  explanation: Chi parla ha il potere di causare il danno e lo usa per ottenere un sì. È una pressione, non una ragione.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/minaccia
+- id: f-pio-desiderio
+  area: FALLACIE
+  question: '«Non può essere una truffa: ho davvero bisogno che questo investimento vada bene.»'
+  options:
+  - Pio desiderio
+  - Appello alla pietà
+  - Costi irrecuperabili
+  - Ragionamento circolare
+  explanation: Il bisogno di chi investe non cambia la probabilità che sia una truffa. Semmai lo rende meno prudente.
+  sources:
+  - iep-fallacie
+  link: /fallacie/pio-desiderio
+- id: f-uomo-di-paglia
+  area: FALLACIE
+  question: «Vorrei più verde in città.» «Ah, quindi vuoi vietare le automobili e tornare ai cavalli!»
+  options:
+  - Uomo di paglia
+  - Pendio scivoloso
+  - Falso dilemma
+  - Falsa pista
+  explanation: La tesi è stata sostituita con una versione ridicola. Nessuno aveva parlato di vietare le automobili.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/uomo-di-paglia
+- id: f-falsa-pista
+  area: FALLACIE
+  question: «Perché il bilancio non è stato pubblicato?» «Piuttosto parliamo di quanto si impegnano i nostri volontari.»
+  options:
+  - Falsa pista
+  - Uomo di paglia
+  - Appello alla pietà
+  - Anche tu lo fai
+  explanation: L'impegno dei volontari può essere vero, ma non spiega il bilancio mancante. L'attenzione viene spostata.
+  sources:
+  - iep-fallacie
+  link: /fallacie/falsa-pista
+- id: f-appello-all-ignoranza
+  area: FALLACIE
+  question: «Nessuno si è mai lamentato del servizio. Quindi tutti sono soddisfatti.»
+  options:
+  - Appello all'ignoranza
+  - Campione distorto
+  - Generalizzazione affrettata
+  - Lo pensano tutti
+  explanation: Il silenzio non prova la soddisfazione. Forse nessuno ha chiesto, o chi era scontento se n'è andato.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/appello-all-ignoranza
+- id: f-onere-della-prova
+  area: FALLACIE
+  question: «Ho visto un'astronave sopra il lago. Dimostrami che non c'era.»
+  options:
+  - Onere della prova rovesciato
+  - Appello all'ignoranza
+  - Domanda trabocchetto
+  - Falsa pista
+  explanation: Chi afferma un fatto insolito deve portare le prove. Qui il compito viene scaricato su chi dubita.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/onere-della-prova
+- id: f-domanda-trabocchetto
+  area: FALLACIE
+  question: «Perché avete nascosto il problema ai clienti?» Nessuno ha ancora stabilito che sia stato nascosto.
+  options:
+  - Domanda trabocchetto
+  - Onere della prova rovesciato
+  - Avvelenare il pozzo
+  - Falso dilemma
+  explanation: La domanda dà per certa l'accusa. Prima di rispondere bisogna contestare il presupposto.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/domanda-trabocchetto
+- id: f-vero-scozzese
+  area: FALLACIE
+  question: «I programmatori amano i videogiochi.» «Io programmo e non gioco.» «Allora non sei un vero programmatore.»
+  options:
+  - Nessun vero scozzese
+  - Equivoco
+  - Generalizzazione affrettata
+  - Attacco personale
+  explanation: La definizione cambia per escludere il controesempio. La regola è diventata impossibile da smentire.
+  sources:
+  - iep-fallacie
+  link: /fallacie/vero-scozzese
+- id: f-due-pesi
+  area: FALLACIE
+  question: «Se il nostro candidato cambia idea è maturo. Se la cambia l'avversario è un voltagabbana.»
+  options:
+  - Due pesi e due misure
+  - Anche tu lo fai
+  - Equivoco
+  - Colpa per associazione
+  explanation: Lo stesso comportamento riceve giudizi opposti a seconda di chi lo compie.
+  sources:
+  - iep-fallacie
+  link: /fallacie/due-pesi
+- id: f-citazione-fuori-contesto
+  area: FALLACIE
+  question: 'Il rapporto dice: «Il farmaco è efficace solo nei topi». L''articolo titola: «Il rapporto: farmaco efficace».'
+  options:
+  - Citazione fuori contesto
+  - Prove scelte su misura
+  - Uomo di paglia
+  - Causa unica
+  explanation: La frase è tagliata nel punto che ne cambia il senso. Le parole citate esistono, il significato è un altro.
+  sources:
+  - iep-fallacie
+  link: /fallacie/citazione-fuori-contesto
+- id: f-dopo-quindi-a-causa
+  area: FALLACIE
+  question: «Da quando c'è il nuovo sindaco piove di più.»
+  options:
+  - Dopo, quindi a causa di
+  - Causa unica
+  - Generalizzazione affrettata
+  - Ritorno alla media frainteso
+  explanation: La pioggia è venuta dopo l'elezione, non a causa dell'elezione. L'ordine nel tempo non basta.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/dopo-quindi-a-causa
+- id: f-correlazione-e-causa
+  area: FALLACIE
+  question: «I bambini con i piedi più grandi leggono meglio. I piedi grandi aiutano la lettura.»
+  options:
+  - Correlazione scambiata per causa
+  - Dopo, quindi a causa di
+  - Falsa analogia
+  - Campione distorto
+  explanation: C'è un terzo fattore, l'età. I bambini più grandi hanno piedi più lunghi e leggono meglio.
+  sources:
+  - iep-fallacie
+  link: /fallacie/correlazione-e-causa
+- id: f-generalizzazione-affrettata
+  area: FALLACIE
+  question: «Ho incontrato due persone di quella città, entrambe scortesi. Lì sono tutti scortesi.»
+  options:
+  - Generalizzazione affrettata
+  - Campione distorto
+  - Dal singolo al tutto
+  - Colpa per associazione
+  explanation: Due incontri sono troppo pochi per parlare di un'intera città.
+  sources:
+  - iep-fallacie
+  link: /fallacie/generalizzazione-affrettata
+- id: f-campione-distorto
+  area: FALLACIE
+  question: Per sapere se gli italiani usano internet si pubblica un questionario online. Rispondono in centomila.
+  options:
+  - Campione distorto
+  - Generalizzazione affrettata
+  - Prove scelte su misura
+  - Lo pensano tutti
+  explanation: Il numero è alto, ma chi non usa internet non può rispondere. Il gruppo è distorto in partenza.
+  sources:
+  - iep-fallacie
+  - wp-sopravvissuti
+  link: /fallacie/campione-distorto
+- id: f-prove-selezionate
+  area: FALLACIE
+  question: Un'azienda ha condotto dieci studi. Ne pubblica solo due, quelli con esito positivo.
+  options:
+  - Prove scelte su misura
+  - Campione distorto
+  - Citazione fuori contesto
+  - Generalizzazione affrettata
+  explanation: I due studi possono essere corretti. L'inganno è tacere gli altri otto.
+  sources:
+  - iep-fallacie
+  link: /fallacie/prove-selezionate
+- id: f-fallacia-del-giocatore
+  area: FALLACIE
+  question: «La moneta è uscita testa cinque volte. Adesso è più probabile croce.»
+  options:
+  - Fallacia del giocatore
+  - Ritorno alla media frainteso
+  - Frequenza di base ignorata
+  - Pio desiderio
+  explanation: Con una moneta regolare ogni lancio è indipendente. La probabilità di croce resta una su due.
+  sources:
+  - iep-fallacie
+  link: /fallacie/fallacia-del-giocatore
+- id: f-regressione-verso-la-media
+  area: FALLACIE
+  question: Dopo una partita straordinaria finisce sulla copertina, poi gioca in modo normale. «La copertina porta sfortuna.»
+  options:
+  - Ritorno alla media frainteso
+  - Fallacia del giocatore
+  - Dopo, quindi a causa di
+  - Causa unica
+  explanation: Dopo una prestazione eccezionale, una normale è attesa. È anche un «dopo, quindi a causa di», ma la spiegazione precisa è il ritorno alla media.
+  sources:
+  - iep-fallacie
+  link: /fallacie/regressione-verso-la-media
+- id: f-probabilita-di-base
+  area: FALLACIE
+  question: 'Una malattia colpisce una persona su 10.000. Il test sbaglia una volta su 100. Sei positivo: «Sono malato al 99%.»'
+  options:
+  - Frequenza di base ignorata
+  - Generalizzazione affrettata
+  - Fallacia del giocatore
+  - Affermare il conseguente
+  explanation: Su 10.000 persone ci sono circa 100 falsi positivi e un solo malato. Un positivo, senza altri segnali, è malato circa una volta su 100. Serve un secondo esame.
+  sources:
+  - wp-base
+  - sep-razionalita
+  link: /fallacie/probabilita-di-base
+- id: f-falsa-analogia
+  area: FALLACIE
+  question: «Le aziende sono come eserciti. Ai soldati non si chiede il parere, quindi nemmeno ai dipendenti.»
+  options:
+  - Falsa analogia
+  - Dal singolo al tutto
+  - Equivoco
+  - Colpa per associazione
+  explanation: La somiglianza è solo parziale. Scopi, rischi e contratto sono diversi proprio nel punto che conta.
+  sources:
+  - iep-fallacie
+  link: /fallacie/falsa-analogia
+- id: f-pendio-scivoloso
+  area: FALLACIE
+  question: «Se oggi lasciamo scegliere la felpa, domani verranno in pigiama e dopodomani non verranno più.»
+  options:
+  - Pendio scivoloso
+  - Falso dilemma
+  - Appello alla paura
+  - Generalizzazione affrettata
+  explanation: Nessun passaggio della catena è giustificato, e ognuno si può fermare.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/pendio-scivoloso
+- id: f-causa-unica
+  area: FALLACIE
+  question: «I ragazzi leggono meno per colpa del telefono. Fine.»
+  options:
+  - Causa unica
+  - Correlazione scambiata per causa
+  - Dopo, quindi a causa di
+  - Falso dilemma
+  explanation: Il telefono può avere un peso. Presentarlo come unica spiegazione esclude scuola, famiglia, prezzi e tempo libero.
+  sources:
+  - iep-fallacie
+  link: /fallacie/causa-unica
+- id: f-equivoco
+  area: FALLACIE
+  question: «Niente è meglio della felicità. Un panino è meglio di niente. Quindi un panino è meglio della felicità.»
+  options:
+  - Equivoco
+  - Falsa analogia
+  - Ragionamento circolare
+  - Dal singolo al tutto
+  explanation: «Niente» significa prima «nessuna cosa» e poi «il non avere nulla». La parola cambia senso a metà.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/equivoco
+- id: f-composizione
+  area: FALLACIE
+  question: «Ogni ingrediente è squisito, quindi il piatto sarà squisito.»
+  options:
+  - Dal singolo al tutto
+  - Generalizzazione affrettata
+  - Falsa analogia
+  - Correlazione scambiata per causa
+  explanation: Il risultato dipende da come gli ingredienti stanno insieme, non solo da come sono presi uno alla volta.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/composizione
+- id: f-petizione-di-principio
+  area: FALLACIE
+  question: «Puoi fidarti di me, perché sono una persona affidabile.»
+  options:
+  - Ragionamento circolare
+  - Falsa autorità
+  - Equivoco
+  - Onere della prova rovesciato
+  explanation: La ragione ripete la conclusione. Chi dubita non riceve nessun motivo nuovo.
+  sources:
+  - iep-fallacie
+  - sep-fallacie
+  link: /fallacie/petizione-di-principio
+- id: f-falso-dilemma
+  area: FALLACIE
+  question: «O tagliamo il personale o falliamo.»
+  options:
+  - Falso dilemma
+  - Appello alla paura
+  - Pendio scivoloso
+  - Soluzione perfetta
+  explanation: 'Mancano altre strade: rinegoziare i costi, cambiare prezzi, cercare fondi. Le due opzioni non coprono tutti i casi.'
+  sources:
+  - iep-fallacie
+  link: /fallacie/falso-dilemma
+- id: f-affermare-il-conseguente
+  area: FALLACIE
+  question: «Se piove la strada è bagnata. La strada è bagnata. Quindi ha piovuto.»
+  options:
+  - Affermare il conseguente
+  - Negare l'antecedente
+  - Dopo, quindi a causa di
+  - Correlazione scambiata per causa
+  explanation: Potrebbe essere passata la macchina che lava le strade. La regola va dalla pioggia al bagnato, non al contrario.
+  sources:
+  - iep-fallacie
+  - iep-proposizionale
+  link: /fallacie/affermare-il-conseguente
+- id: f-negare-l-antecedente
+  area: FALLACIE
+  question: «Se è un cane è un animale. Micio non è un cane. Quindi non è un animale.»
+  options:
+  - Negare l'antecedente
+  - Affermare il conseguente
+  - Equivoco
+  - Falso dilemma
+  explanation: La regola parla solo dei cani. Un gatto è un animale per altre ragioni.
+  sources:
+  - iep-fallacie
+  - iep-proposizionale
+  link: /fallacie/negare-l-antecedente
+- id: f-soluzione-perfetta
+  area: FALLACIE
+  question: «I controlli non fermano tutte le frodi. Tanto vale abolirli.»
+  options:
+  - Soluzione perfetta
+  - Falso dilemma
+  - Pendio scivoloso
+  - Generalizzazione affrettata
+  explanation: Il confronto corretto è tra le frodi con i controlli e quelle senza, non con zero frodi.
+  sources:
+  - iep-fallacie
+  link: /fallacie/soluzione-perfetta
+- id: f-costi-irrecuperabili
+  area: FALLACIE
+  question: «Abbiamo già investito due anni in questo programma. Non possiamo fermarci adesso.»
+  options:
+  - Costi irrecuperabili
+  - Si è sempre fatto così
+  - Pio desiderio
+  - Ragionamento circolare
+  explanation: I due anni non tornano in nessun caso. Conta solo se i prossimi mesi varranno ciò che costano.
+  sources:
+  - wp-sommersi
+  link: /fallacie/costi-irrecuperabili
+- id: l-01
+  area: LOGICA
+  question: Quando un argomento deduttivo è valido?
+  options:
+  - Quando è impossibile che le premesse siano vere e la conclusione falsa
+  - Quando le premesse e la conclusione sono tutte vere
+  - Quando la conclusione convince la maggior parte di chi ascolta
+  - Quando le premesse rendono la conclusione molto probabile
+  explanation: La validità riguarda la forma. Un argomento valido può avere premesse false.
+  sources:
+  - iep-deduttivo
+  link: null
+- id: l-02
+  area: LOGICA
+  question: «Tutti i pesci volano. Il tonno è un pesce. Quindi il tonno vola.» Come giudichi l'argomento?
+  options:
+  - Valido, ma non corretto, perché una premessa è falsa
+  - Non valido, perché la conclusione è falsa
+  - Valido e corretto, perché la forma è giusta
+  - Non valido, perché una premessa è falsa
+  explanation: 'La forma regge: se le premesse fossero vere lo sarebbe anche la conclusione. In inglese si dice valid, but not sound.'
+  sources:
+  - iep-deduttivo
+  link: /filosofi/aristotele
+- id: l-03
+  area: LOGICA
+  question: «Se il treno è in ritardo perdo la coincidenza. Il treno è in ritardo.» Che cosa segue?
+  options:
+  - Perdo la coincidenza
+  - Il treno è sempre in ritardo
+  - Non segue nulla di certo
+  - Se perdo la coincidenza il treno era in ritardo
+  explanation: 'È il modus ponens: da «se A allora B» e da A segue B.'
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-04
+  area: LOGICA
+  question: «Se il treno è in ritardo perdo la coincidenza. Non ho perso la coincidenza.» Che cosa segue?
+  options:
+  - Il treno non era in ritardo
+  - Il treno era in ritardo
+  - Non segue nulla di certo
+  - La coincidenza era in ritardo
+  explanation: 'È il modus tollens: se B è falso, A non può essere vero.'
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-05
+  area: LOGICA
+  question: «Se il treno è in ritardo perdo la coincidenza. Ho perso la coincidenza.» Che cosa segue?
+  options:
+  - Non segue nulla di certo sul treno
+  - Il treno era in ritardo
+  - Il treno non era in ritardo
+  - La coincidenza era in anticipo
+  explanation: Posso averla persa per altri motivi. Concludere che il treno era in ritardo sarebbe affermare il conseguente.
+  sources:
+  - iep-proposizionale
+  - iep-fallacie
+  link: /fallacie/affermare-il-conseguente
+- id: l-06
+  area: LOGICA
+  question: Quale frase dice la stessa cosa di «Se è un gatto, allora è un mammifero»?
+  options:
+  - Se non è un mammifero, allora non è un gatto
+  - Se è un mammifero, allora è un gatto
+  - Se non è un gatto, allora non è un mammifero
+  - È un gatto oppure non è un mammifero
+  explanation: 'È la contrapposizione: si invertono e si negano le due parti. Le altre versioni dicono altro.'
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-07
+  area: LOGICA
+  question: Qual è la negazione di «Tutti i cigni sono bianchi»?
+  options:
+  - Almeno un cigno non è bianco
+  - Nessun cigno è bianco
+  - Tutti i cigni sono neri
+  - La maggior parte dei cigni non è bianca
+  explanation: Per rendere falso un «tutti» basta un solo controesempio.
+  sources:
+  - sep-logica
+  - sep-aristotele-logica
+  link: null
+- id: l-08
+  area: LOGICA
+  question: Qual è la negazione di «Qualche studente ha consegnato»?
+  options:
+  - Nessuno studente ha consegnato
+  - Qualche studente non ha consegnato
+  - Tutti gli studenti hanno consegnato
+  - Un solo studente ha consegnato
+  explanation: «Qualche» è vero se ce n'è almeno uno. È falso solo se non ce n'è nessuno.
+  sources:
+  - sep-logica
+  - sep-aristotele-logica
+  link: null
+- id: l-09
+  area: LOGICA
+  question: Quando è falsa la frase «Piove e fa freddo»?
+  options:
+  - Quando almeno una delle due parti è falsa
+  - Solo quando sono false entrambe le parti
+  - Solo quando non piove
+  - Quando le due parti non hanno legami
+  explanation: Una congiunzione è vera solo se lo sono tutte e due le parti.
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-10
+  area: LOGICA
+  question: In logica classica, quando è falsa «A oppure B» in senso inclusivo?
+  options:
+  - Solo quando A e B sono entrambe false
+  - Quando A e B sono entrambe vere
+  - Quando una sola delle due è vera
+  - Quando A è falsa
+  explanation: L'«oppure» inclusivo ammette che siano vere entrambe.
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-11
+  area: LOGICA
+  question: «Le chiavi sono in borsa o in auto. In borsa non ci sono.» Che cosa segue?
+  options:
+  - Le chiavi sono in auto
+  - Le chiavi sono state rubate
+  - Non segue nulla di certo
+  - Le chiavi non sono in auto
+  explanation: 'È il sillogismo disgiuntivo. Attenzione però alla prima premessa: se le possibilità fossero di più, sarebbe un falso dilemma.'
+  sources:
+  - iep-proposizionale
+  link: /fallacie/falso-dilemma
+- id: l-12
+  area: LOGICA
+  question: Per la logica classica, quando è falso «Se A allora B»?
+  options:
+  - Solo quando A è vera e B è falsa
+  - Quando A è falsa
+  - Quando B è falsa
+  - Quando A e B non hanno alcun legame
+  explanation: 'Una promessa del tipo «se piove ti accompagno» è violata in un caso solo: piove e non ti accompagno.'
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-13
+  area: LOGICA
+  question: Avere la patente è, per guidare legalmente un'auto, una condizione…
+  options:
+  - Necessaria, ma non sufficiente
+  - Sufficiente, ma non necessaria
+  - Necessaria e sufficiente
+  - Né necessaria né sufficiente
+  explanation: Senza patente non si può guidare. Con la patente servono anche l'assicurazione, un'auto in regola e la sobrietà.
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-14
+  area: LOGICA
+  question: Tagliare un foglio in due è, per rovinarlo, una condizione…
+  options:
+  - Sufficiente, ma non necessaria
+  - Necessaria, ma non sufficiente
+  - Necessaria e sufficiente
+  - Né necessaria né sufficiente
+  explanation: Tagliarlo basta. Si può però rovinarlo anche in altri modi, per esempio bagnandolo.
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-15
+  area: LOGICA
+  question: «Nessun rettile ha le piume. Il pappagallo ha le piume.» Che cosa segue?
+  options:
+  - Il pappagallo non è un rettile
+  - Tutti gli animali con le piume volano
+  - Qualche rettile è un pappagallo
+  - Non segue nulla di certo
+  explanation: Se fosse un rettile non avrebbe le piume. È un sillogismo valido.
+  sources:
+  - sep-aristotele-logica
+  link: /filosofi/aristotele
+- id: l-16
+  area: LOGICA
+  question: «Tutti i medici sono laureati. Anna è laureata.» Che cosa segue?
+  options:
+  - Non segue che Anna sia un medico
+  - Anna è un medico
+  - Anna non è un medico
+  - Tutti i laureati sono medici
+  explanation: Tutti i medici stanno tra i laureati, ma tra i laureati ci sono anche altri. Anna può essere qualunque cosa.
+  sources:
+  - sep-aristotele-logica
+  - iep-fallacie
+  link: null
+- id: l-17
+  area: LOGICA
+  question: «Il sole è sorto ogni giorno finora, quindi sorgerà domani.» Che tipo di ragionamento è?
+  options:
+  - Induttivo, molto forte ma non garantito dalla forma
+  - Deduttivo e valido
+  - Deduttivo e non corretto
+  - Circolare, perché dà per vero ciò che deve provare
+  explanation: Un'induzione rende la conclusione probabile. Nessun numero di casi passati la rende logicamente certa.
+  sources:
+  - iep-deduttivo
+  link: null
+- id: l-18
+  area: LOGICA
+  question: 'Trovi impronte sulla neve e pensi: «È passato qualcuno». Come si chiama questo passaggio?'
+  options:
+  - Inferenza alla spiegazione migliore
+  - Deduzione con modus ponens
+  - Sillogismo disgiuntivo
+  - Dimostrazione per assurdo
+  explanation: Si parte da un effetto e si sceglie l'ipotesi che lo spiega meglio. È utile, ma resta correggibile.
+  sources:
+  - iep-deduttivo
+  link: null
+- id: l-19
+  area: LOGICA
+  question: In che cosa consiste una dimostrazione per assurdo?
+  options:
+  - Si suppone il contrario della tesi e se ne ricava una contraddizione
+  - Si mostra che la tesi avversaria è ridicola
+  - Si esaminano tutti i casi possibili uno per uno
+  - Si parte dalla conclusione e si torna alle premesse
+  explanation: Se il contrario porta a una contraddizione, la tesi deve essere vera. Il ridicolo invece non dimostra nulla.
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-20
+  area: LOGICA
+  question: Che cosa viola chi afferma «Marco è a Roma e Marco non è a Roma», nello stesso momento e nello stesso senso?
+  options:
+  - Il principio di non contraddizione
+  - Il principio di ragion sufficiente
+  - Il principio di economia
+  - Il principio di induzione
+  explanation: Una frase e la sua negazione non possono essere vere insieme, nello stesso senso e nello stesso momento.
+  sources:
+  - sep-aristotele
+  - sep-logica
+  link: /filosofi/aristotele
+- id: l-21
+  area: LOGICA
+  question: Un barbiere rade tutti e soli quelli che non si radono da soli. Chi rade il barbiere?
+  options:
+  - Un barbiere così non può esistere
+  - Si rade da solo
+  - Lo rade un altro barbiere
+  - Non si rade mai nessuno
+  explanation: Se si rade, non dovrebbe radersi. Se non si rade, dovrebbe farlo. La descrizione si contraddice, come nel paradosso degli insiemi scoperto da Russell.
+  sources:
+  - sep-russell
+  - iep-russell
+  link: /filosofi/russell
+- id: l-22
+  area: LOGICA
+  question: Che cosa dice, in breve, il primo teorema di incompletezza di Gödel?
+  options:
+  - Un sistema coerente capace di esprimere l'aritmetica contiene enunciati che non può né provare né confutare
+  - Nessuna verità matematica può essere dimostrata in modo definitivo, nemmeno le più semplici
+  - Ogni sistema matematico, se è abbastanza ampio, contiene almeno una contraddizione nascosta
+  - La mente umana è superiore a qualunque macchina, perché vede verità che il calcolo ignora
+  explanation: Il risultato riguarda sistemi formali con regole precise. Usarlo per parlare di tutto, dall'amore alla politica, è un abuso.
+  sources:
+  - sep-goedel
+  link: /filosofi/godel
+- id: l-23
+  area: LOGICA
+  question: «Alcuni politici sono onesti. Alcuni onesti sono poveri.» Segue che alcuni politici sono poveri?
+  options:
+  - No, gli onesti di cui si parla possono essere persone diverse
+  - Sì, perché gli onesti sono il termine in comune
+  - Sì, ma solo se i politici onesti sono la maggioranza
+  - No, perché i politici non possono essere poveri
+  explanation: Il termine in comune non è preso in tutta la sua estensione. Da due «alcuni» non si ricava nulla.
+  sources:
+  - sep-aristotele-logica
+  - iep-fallacie
+  link: null
+- id: l-24
+  area: LOGICA
+  question: «Entri soltanto se hai il biglietto.» Hai il biglietto. Che cosa segue?
+  options:
+  - Non segue con certezza che entrerai
+  - Segue con certezza che entrerai
+  - Segue con certezza che non entrerai
+  - Segue che il biglietto non era necessario
+  explanation: «Soltanto se» indica una condizione necessaria. Potrebbero mancare altri requisiti, per esempio l'orario.
+  sources:
+  - iep-proposizionale
+  link: null
+- id: l-25
+  area: LOGICA
+  question: Un argomento non è valido. Che cosa sai della sua conclusione?
+  options:
+  - Che quelle premesse non bastano a garantirla
+  - Che è falsa, perché il ragionamento non regge
+  - Che è vera, ma per altri motivi
+  - Che è probabilmente falsa, salvo eccezioni
+  explanation: Una conclusione vera può essere difesa male. Chi la respinge solo per questo commette a sua volta un errore.
+  sources:
+  - iep-deduttivo
+  - iep-fallacie
+  link: null
+- id: d-01
+  area: DECISIONI
+  question: Hai speso 300 euro per riparare un'auto che vale poco. Ora ne servono altri 400. Quale domanda conta?
+  options:
+  - Con 400 euro oggi, questa è la scelta migliore?
+  - Come posso non sprecare i 300 euro già spesi?
+  - Chi ha sbagliato la prima riparazione?
+  - Quanto ho speso in tutto da quando ce l'ho?
+  explanation: I 300 euro non tornano in nessun caso. Si confrontano solo costi e benefici futuri.
+  sources:
+  - wp-sommersi
+  link: /fallacie/costi-irrecuperabili
+- id: d-02
+  area: DECISIONI
+  question: Che cosa si fa in un «pre-mortem»?
+  options:
+  - Si immagina che il progetto sia già fallito e si cercano le cause
+  - Si analizza un progetto dopo il suo fallimento
+  - Si stima il costo di chiudere il progetto
+  - Si sceglie chi sarà responsabile in caso di errore
+  explanation: Immaginare il fallimento come già avvenuto rende più facile dire ad alta voce i dubbi, prima che sia tardi.
+  sources:
+  - wp-premortem
+  link: null
+- id: d-03
+  area: DECISIONI
+  question: Devi stimare quanto durerà un trasloco. Qual è il punto di partenza più affidabile?
+  options:
+  - Quanto sono durati traslochi simili
+  - La somma dei tempi se tutto va bene
+  - Il tempo che hai a disposizione
+  - La tua sensazione dopo aver fatto un piano
+  explanation: Le stime fatte immaginando il proprio piano sono in genere troppo ottimiste. I casi simili tengono conto degli imprevisti.
+  sources:
+  - wp-pianificazione
+  link: null
+- id: d-04
+  area: DECISIONI
+  question: «Il 90% sopravvive» e «Il 10% muore» descrivono la stessa operazione. Perché le reazioni cambiano?
+  options:
+  - 'Per l''effetto cornice: conta come viene presentato il dato'
+  - Perché le due frasi danno informazioni diverse
+  - Perché le persone non conoscono le percentuali
+  - Perché la seconda frase è più precisa
+  explanation: Il contenuto è identico. Un buon controllo è riscrivere il dato nell'altra forma prima di decidere.
+  sources:
+  - wp-cornice
+  link: null
+- id: d-05
+  area: DECISIONI
+  question: 'Il venditore dice: «Costava 900, oggi 450». Che cosa conviene chiedersi?'
+  options:
+  - Quanto sarei disposto a pagare se non avessi visto il 900?
+  - Quanto risparmio in percentuale rispetto al prezzo di partenza?
+  - Quanto tempo mi resta prima che l'offerta finisca?
+  - Quanto lo hanno pagato gli altri clienti prima dello sconto?
+  explanation: Il primo numero fa da ancora e sposta il giudizio, anche quando non significa nulla.
+  sources:
+  - wp-ancora
+  link: null
+- id: d-06
+  area: DECISIONI
+  question: Pensi che un collega sia inaffidabile. Quale ricerca mette davvero alla prova la tua idea?
+  options:
+  - Cercare le volte in cui ha rispettato gli impegni
+  - Annotare ogni suo ritardo
+  - Chiedere a chi si lamenta di lui
+  - Ripensare agli episodi che ti hanno convinto
+  explanation: Chi cerca solo conferme le trova quasi sempre. La prova utile è quella che potrebbe smentirti.
+  sources:
+  - wp-conferma
+  - sep-popper
+  link: /filosofi/popper
+- id: d-07
+  area: DECISIONI
+  question: La regola è nascosta. «2, 4, 6» la rispetta. Pensi sia «numeri pari consecutivi». Quale terna conviene provare?
+  options:
+  - 3, 8, 11
+  - 8, 10, 12
+  - 20, 22, 24
+  - 100, 102, 104
+  explanation: 'Le altre confermano soltanto. Se «3, 8, 11» va bene, la tua ipotesi cade. Nell''esperimento di Wason la regola era: numeri crescenti.'
+  sources:
+  - wp-conferma
+  - sep-popper
+  link: /filosofi/popper
+- id: d-08
+  area: DECISIONI
+  question: 'Si studiano gli aerei tornati dalla guerra: i fori sono sulle ali. Dove conviene rinforzare?'
+  options:
+  - Dove i fori mancano, perché gli aerei colpiti lì non sono tornati
+  - Sulle ali, perché i dati mostrano che è la parte più colpita
+  - Ovunque in modo uniforme, perché i colpi arrivano a caso
+  - Da nessuna parte, perché questi aerei sono riusciti a tornare
+  explanation: Si vedono solo i sopravvissuti. Il dato che manca è quello più importante.
+  sources:
+  - wp-sopravvissuti
+  link: /fallacie/campione-distorto
+- id: d-09
+  area: DECISIONI
+  question: Il call center premia chi chiude più telefonate. Dopo un mese le chiamate sono brevissime e i clienti richiamano. Che cosa è successo?
+  options:
+  - La misura è diventata un obiettivo e ha smesso di misurare la qualità
+  - Gli operatori sono diventati più efficienti e i clienti più impazienti
+  - Il premio era troppo basso per ottenere un vero impegno
+  - I clienti hanno imparato a fare domande più brevi e frequenti
+  explanation: È la legge di Goodhart. Una misura usata come traguardo spinge a migliorare il numero, non la cosa.
+  sources:
+  - wp-goodhart
+  link: null
+- id: d-10
+  area: DECISIONI
+  question: 'Scommessa A: 50 euro sicuri. Scommessa B: 60% di vincere 100 euro, altrimenti nulla. Qual è il valore atteso di B?'
+  options:
+  - 60 euro
+  - 50 euro
+  - 100 euro
+  - 40 euro
+  explanation: '0,6 × 100 = 60. Il valore atteso non obbliga a scegliere B: contano anche il rischio e quante volte si può giocare.'
+  sources:
+  - sep-decisione
+  link: null
+- id: d-11
+  area: DECISIONI
+  question: Un'opzione è almeno pari all'altra in ogni situazione possibile, e migliore in qualcuna. Che cosa conviene fare?
+  options:
+  - Sceglierla, perché domina l'altra
+  - Calcolare prima tutte le probabilità
+  - Scegliere a caso, perché sono equivalenti
+  - Rimandare finché la situazione non è chiara
+  explanation: È il principio di dominanza. In questo caso le probabilità non servono, purché la scelta non influenzi le situazioni.
+  sources:
+  - sep-decisione
+  link: null
+- id: d-12
+  area: DECISIONI
+  question: Cerchi casa. Fissi tre requisiti e prendi la prima che li soddisfa. Che strategia è, secondo Herbert Simon?
+  options:
+  - Accontentarsi di una soluzione abbastanza buona
+  - Massimizzare l'utilità attesa di ogni casa
+  - Evitare di decidere fino all'ultimo
+  - Seguire la scelta della maggioranza
+  explanation: Simon la chiama satisficing. Se cercare ancora costa tempo, può essere più sensato che inseguire l'ottimo.
+  sources:
+  - sep-razionalita
+  link: null
+- id: d-13
+  area: DECISIONI
+  question: Linda è impegnata nel sociale. Che cosa è più probabile?
+  options:
+  - Che lavori in banca
+  - Che lavori in banca e sia attivista
+  - Le due cose sono ugualmente probabili
+  - Dipende da quanto è credibile la descrizione
+  explanation: Chi lavora in banca ed è attivista lavora in banca. Un'unione di condizioni non può essere più probabile di una sola.
+  sources:
+  - sep-razionalita
+  link: null
+- id: d-14
+  area: DECISIONI
+  question: Una decisione è facile da annullare e costa poco. Come conviene trattarla?
+  options:
+  - Provare presto e correggere in base ai risultati
+  - Analizzarla come una decisione irreversibile
+  - Aspettare che tutti siano d'accordo
+  - Affidarla sempre al caso
+  explanation: Il tempo di analisi va proporzionato a ciò che si rischia. L'attesa ha un costo anche quando non si vede.
+  sources:
+  - sep-razionalita
+  - sep-decisione
+  link: null
+- id: d-15
+  area: DECISIONI
+  question: In riunione tutti approvano in due minuti una scelta importante. Qual è la mossa più utile?
+  options:
+  - Chiedere a qualcuno di esporre le obiezioni migliori
+  - Approvare, visto che tutti sono d'accordo
+  - Votare di nuovo per sicurezza
+  - Rimandare senza dire perché
+  explanation: Un accordo rapido può nascere dalla pressione del gruppo. Tommaso d'Aquino apriva ogni questione dalle obiezioni.
+  sources:
+  - sep-critico
+  - sep-tommaso
+  link: /filosofi/tommaso-d-aquino
+- id: d-16
+  area: DECISIONI
+  question: La decisione è andata male. Che cosa bisogna guardare per capire se era sbagliata?
+  options:
+  - Le informazioni disponibili e il ragionamento fatto in quel momento
+  - Il risultato ottenuto, perché è l'unico dato oggettivo
+  - L'opinione di chi era contrario fin dall'inizio
+  - Quanto è costata in tutto, compresi gli imprevisti
+  explanation: Con l'incertezza, buone decisioni possono finire male e cattive decisioni finire bene. Il risultato è un indizio, non il giudizio.
+  sources:
+  - sep-decisione
+  link: null
+- id: d-17
+  area: DECISIONI
+  question: Due soluzioni spiegano tutti i fatti allo stesso modo. Una richiede tre ipotesi in più. Da quale parti?
+  options:
+  - Da quella con meno ipotesi
+  - Da quella più originale
+  - Da quella più complessa, perché è più completa
+  - Da nessuna, finché non arriva una prova certa
+  explanation: È il principio di economia associato a Ockham. Indica da dove iniziare, non dimostra che la più semplice sia vera.
+  sources:
+  - sep-ockham
+  - iep-ockham
+  link: /filosofi/ockham
+- id: d-18
+  area: DECISIONI
+  question: Un amico è sicuro al 100% che il concorrente fallirà. Quale domanda è più utile?
+  options:
+  - Che cosa dovrebbe succedere per farti cambiare idea?
+  - Da quanto tempo hai questa convinzione?
+  - Quante altre persone la pensano come te?
+  - Perché non ne hai mai parlato prima d'ora?
+  explanation: Se nessun fatto potrebbe cambiare l'opinione, non è una previsione controllabile.
+  sources:
+  - sep-popper
+  - sep-critico
+  link: /filosofi/popper
+- id: d-19
+  area: DECISIONI
+  question: Che cosa distingue ciò che dipende da te da ciò che non dipende da te, prima di un colloquio?
+  options:
+  - La preparazione dipende da te, la decisione di chi seleziona no
+  - La decisione dipende da te, se sei abbastanza preparato
+  - Nulla dipende davvero da te, perché decidono altri
+  - Tutto dipende da te, purché ti impegni fino in fondo
+  explanation: Gli stoici consigliano di mettere l'energia sulla prima parte e di accettare la seconda.
+  sources:
+  - sep-seneca
+  - iep-seneca
+  link: /filosofi/seneca
+- id: d-20
+  area: DECISIONI
+  question: 'Il direttore chiede: «Assumiamo Rossi o Bianchi?» Qual è la prima domanda da fare?'
+  options:
+  - Esistono altre possibilità, compresa quella di non assumere?
+  - Chi dei due costa meno, a parità di esperienza?
+  - Chi dei due piace di più alle persone della squadra?
+  - Chi dei due può iniziare prima a lavorare con noi?
+  explanation: Le decisioni peggiorano quando si parte da un sì o no tra due opzioni. Allargare la scelta costa poco.
+  sources:
+  - sep-critico
+  - iep-fallacie
+  link: /fallacie/falso-dilemma
+- id: p-01
+  area: FILOSOFI
+  question: Che cosa intende Socrate quando dice di sapere di non sapere?
+  options:
+  - Riconoscere i limiti delle proprie certezze è il primo passo per cercare
+  - Nessuno può conoscere nulla, quindi cercare è tempo perso
+  - La conoscenza non serve a vivere bene, basta il buon senso
+  - Solo gli dei possono sapere, agli uomini resta la fede
+  explanation: Socrate non rinuncia a cercare. Esamina chi crede di sapere e scopre che la certezza non regge.
+  sources:
+  - sep-socrate
+  - iep-socrate
+  - gr-apologia
+  link: /filosofi/socrate
+- id: p-02
+  area: FILOSOFI
+  question: Per Aristotele, dove si trova di solito la virtù?
+  options:
+  - Nel giusto mezzo tra un eccesso e un difetto
+  - Nella rinuncia a ogni piacere
+  - Nell'obbedienza alla legge
+  - Nel punto a metà esatta, uguale per tutti
+  explanation: Il coraggio sta tra viltà e temerarietà. Il mezzo dipende dalla persona e dalla situazione, non è una media aritmetica.
+  sources:
+  - sep-aristotele
+  - gr-etica
+  link: /filosofi/aristotele
+- id: p-03
+  area: FILOSOFI
+  question: Che cosa rimane se dubiti di tutto, secondo Agostino?
+  options:
+  - La certezza di esistere, perché anche per sbagliare bisogna esserci
+  - Soltanto ciò che vedono i sensi, perché non ingannano mai
+  - Nulla di certo, e quindi conviene sospendere ogni giudizio
+  - Le opinioni della maggioranza, perché tanti non possono sbagliare
+  explanation: L'argomento compare nella Città di Dio, molti secoli prima di Cartesio.
+  sources:
+  - sep-agostino
+  - la-citta-di-dio
+  link: /filosofi/agostino
+- id: p-04
+  area: FILOSOFI
+  question: Che cosa chiede l'imperativo categorico di Kant?
+  options:
+  - Agire solo secondo regole che potresti volere valide per tutti
+  - Fare ciò che produce più felicità per il maggior numero di persone
+  - Seguire le proprie inclinazioni, purché siano sincere
+  - Obbedire all'autorità dello Stato in ogni circostanza
+  explanation: La prova è immaginare la propria regola come universale. Chi mente per comodità vuole un'eccezione solo per sé.
+  sources:
+  - sep-kant
+  - iep-kant
+  link: /filosofi/kant
+- id: p-05
+  area: FILOSOFI
+  question: Che cosa rende scientifica una teoria, secondo Popper?
+  options:
+  - Il fatto che indichi quali osservazioni potrebbero smentirla
+  - Il numero di conferme raccolte in molti anni di ricerca
+  - Il consenso degli scienziati più autorevoli del campo
+  - La certezza che nessuno riuscirà mai a smentirla
+  explanation: Una teoria che spiega qualunque cosa accada non corre rischi, e quindi non dice nulla di preciso.
+  sources:
+  - sep-popper
+  - iep-popper
+  link: /filosofi/popper
+- id: p-06
+  area: FILOSOFI
+  question: Che cos'è la scienza normale per Kuhn?
+  options:
+  - La soluzione di rompicapi dentro un quadro condiviso
+  - La scienza priva di errori
+  - La ricerca che abbatte le teorie precedenti
+  - La divulgazione per i non esperti
+  explanation: Per la maggior parte del tempo il quadro non viene messo in discussione. Le rivoluzioni sono rare.
+  sources:
+  - sep-kuhn
+  - iep-kuhn
+  link: /filosofi/kuhn
+- id: p-07
+  area: FILOSOFI
+  question: Quale filosofo sostiene che, per l'essere umano, l'esistenza precede l'essenza?
+  options:
+  - Sartre
+  - Platone
+  - Leibniz
+  - Tommaso d'Aquino
+  explanation: Per Sartre prima esistiamo e poi, con le scelte, diventiamo qualcosa. Non c'è una natura già scritta.
+  sources:
+  - sep-sartre
+  - iep-sartre
+  link: /filosofi/sartre
+- id: p-08
+  area: FILOSOFI
+  question: Secondo gli epicurei, perché non bisogna temere la morte?
+  options:
+  - Perché quando c'è la morte noi non ci siamo più
+  - Perché l'anima vive in eterno in un mondo migliore
+  - Perché è un evento naturale e quindi piacevole
+  - Perché gli dei proteggono chi vive con saggezza
+  explanation: Senza sensazione non c'è dolore. L'argomento esamina che cosa si teme davvero.
+  sources:
+  - sep-epicuro
+  - iep-epicuro
+  link: /filosofi/epicuro
+- id: p-09
+  area: FILOSOFI
+  question: Che cosa mostra la scommessa di Pascal, nel suo punto più utile?
+  options:
+  - Che si può ragionare su come decidere quando non si ha certezza
+  - Che l'esistenza di Dio si può dimostrare con il calcolo
+  - Che conviene sempre rischiare tutto quando il premio è alto
+  - Che la ragione, da sola, può risolvere ogni dubbio
+  explanation: Pascal non offre una prova. Ragiona su guadagni e perdite in condizioni di incertezza, e le obiezioni sono molte.
+  sources:
+  - sep-pascal
+  - iep-pascal
+  link: /filosofi/pascal
+- id: p-10
+  area: FILOSOFI
+  question: A che cosa servono i 38 stratagemmi raccolti da Schopenhauer?
+  options:
+  - A riconoscere le mosse di chi vuole vincere e non capire
+  - A dimostrare teoremi partendo da pochi principi
+  - A scrivere discorsi eleganti per il parlamento
+  - A trovare la verità attraverso il dialogo sincero
+  explanation: Il manoscritto descrive i trucchi della disputa. Conoscerli aiuta a difendersi.
+  sources:
+  - sep-schopenhauer
+  - de-eristica
+  link: /filosofi/schopenhauer
+- id: p-11
+  area: FILOSOFI
+  question: Che cosa intende il secondo Wittgenstein quando invita a guardare all'uso?
+  options:
+  - Il significato di molte parole si capisce da come vengono impiegate
+  - Ogni parola ha un significato solo, che indica un oggetto preciso
+  - Le parole difficili vanno evitate, perché confondono chi ascolta
+  - Solo le frasi della scienza hanno un vero significato
+  explanation: Prima di chiedere «che cos'è il tempo?» conviene guardare come usiamo la parola. Molte confusioni si sciolgono lì.
+  sources:
+  - sep-wittgenstein
+  - iep-wittgenstein
+  link: /filosofi/wittgenstein
+- id: p-12
+  area: FILOSOFI
+  question: Che cosa rimprovera Simone Weil all'abitudine di chiedere «sei pro o contro»?
+  options:
+  - Lo schierarsi prende il posto del pensare
+  - Impedisce di votare
+  - Rende le discussioni troppo lunghe
+  - Favorisce chi non ha opinioni
+  explanation: Chi sceglie una parte cerca poi solo argomenti a favore. Weil propone di guardare prima il problema.
+  sources:
+  - sep-weil
+  - fr-partiti
+  link: /filosofi/simone-weil
+- id: p-13
+  area: FILOSOFI
+  question: Qual è il consiglio del Buddha nel discorso ai Kalama?
+  options:
+  - Non credere solo per tradizione, scritture o autorità di un maestro
+  - Non fidarsi mai dei propri sensi, nemmeno per le cose semplici
+  - Seguire sempre il maestro più anziano della comunità
+  - Rifiutare ogni insegnamento che viene da altri
+  explanation: Il discorso invita a esaminare gli effetti di un insegnamento. Non è un invito a credere a ciò che si vuole.
+  sources:
+  - sep-buddha
+  - pi-kalama
+  link: /filosofi/buddha
+- id: p-14
+  area: FILOSOFI
+  question: Che cosa mostra Foucault con l'esempio del panottico?
+  options:
+  - Chi sa di poter essere osservato finisce per controllarsi da solo
+  - Le prigioni antiche erano più umane di quelle moderne
+  - Il potere agisce soltanto quando può usare la forza
+  - Un controllo funziona solo se è continuo e visibile
+  explanation: Il controllo più efficace non ha bisogno di essere continuo. Basta che sia sempre possibile.
+  sources:
+  - sep-foucault
+  - iep-foucault
+  link: /filosofi/foucault
+- id: p-15
+  area: FILOSOFI
+  question: Come procede Tommaso d'Aquino in ogni articolo della Somma?
+  options:
+  - Espone le obiezioni, poi la sua risposta, poi replica a ciascuna
+  - Espone la sua tesi, poi respinge chi non è d'accordo
+  - Racconta la storia del problema, poi sceglie l'opinione più antica
+  - Espone tutte le opinioni e lascia la questione aperta
+  explanation: 'È un metodo ancora ottimo: prima di rispondere bisogna saper esporre bene le ragioni contrarie.'
+  sources:
+  - sep-tommaso
+  - la-somma
+  link: /filosofi/tommaso-d-aquino

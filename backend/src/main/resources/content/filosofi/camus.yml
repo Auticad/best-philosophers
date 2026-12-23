@@ -1,0 +1,99 @@
+slug: camus
+thesis: Il mondo non ci deve un senso. Possiamo essere lucidi e restare solidali.
+born: "1913, Mondovi (Algeria)"
+died: gennaio 1960, Villeblevin
+places: Algeri, Parigi
+language: francese
+sections:
+  - kind: VITA
+    title: Un ragazzo di Algeri
+    sources: [sep-camus, iep-camus]
+    body: |
+      Nasce in Algeria, allora francese. Il padre muore in guerra quando lui ha un anno, e cresce in un quartiere povero di Algeri con la madre, la nonna e uno zio. La tubercolosi gli impedisce di fare carriera nell'insegnamento.
+
+      Fa l'attore, il regista, il giornalista. Le sue inchieste sulla miseria in Cabilia danno fastidio alle autorità. Durante l'occupazione dirige *Combat*, giornale clandestino della Resistenza.
+
+      *Lo straniero* e *Il mito di Sisifo* lo rendono famoso. Nel 1951 *L'uomo in rivolta* condanna la violenza rivoluzionaria e provoca la rottura con Sartre. Sulla guerra d'Algeria cerca una via che risparmi i civili di entrambe le parti, e resta isolato.
+
+      Riceve il Nobel nel 1957. Muore in un incidente d'auto nel gennaio 1960, a quarantasei anni. Non amava essere chiamato esistenzialista, e nemmeno filosofo.
+  - kind: LOGICA
+    title: Ragionare senza consolazioni
+    sources: [sep-camus, iep-camus]
+    body: |
+      Camus chiama **assurdo** uno scontro. Da una parte c'è il nostro bisogno di chiarezza e di senso, dall'altra il silenzio del mondo. L'assurdo non sta in uno dei due: nasce dal confronto.
+
+      La sua regola di metodo è non barare. Se il ragionamento porta a riconoscere che non vediamo un senso ultimo, non si può risolvere il problema **saltando** verso una speranza che non abbiamo giustificato. Rimprovera proprio questo ad altri pensatori: descrivono bene la difficoltà, poi scelgono la conclusione che consola.
+
+      Il controllo è utile a tutti: sto accettando questa idea perché è fondata o perché mi farebbe stare meglio?
+
+      C'è un'obiezione. Dire che il mondo non ha senso è diverso dal dire che non riusciamo a vederlo. Camus stesso oscilla tra le due formulazioni, e la seconda è molto più facile da difendere.
+  - kind: PENSIERO
+    title: Rivolta e misura
+    sources: [sep-camus, iep-camus]
+    body: |
+      Sisifo spinge un masso in cima al monte, lo vede rotolare giù e ricomincia per sempre. Camus lo sceglie come immagine della nostra condizione e conclude che dobbiamo immaginarlo felice: il suo destino gli appartiene, e la fatica verso la cima basta a riempire un cuore. Lucidità, libertà e passione sono la risposta all'assurdo.
+
+      Il passo successivo è la **rivolta**. Chi dice no a un'ingiustizia afferma, nello stesso momento, che esiste qualcosa da difendere, e che vale per tutti. Dalla solitudine si passa al «noi».
+
+      Ma la rivolta tradisce se stessa quando accetta qualsiasi mezzo. Nessun futuro radioso giustifica di sacrificare persone vive oggi. Contro le ideologie Camus propone la **misura**: agire sapendo di poter sbagliare.
+
+      I critici gli obiettano di essere più chiaro sui limiti da non superare che su come cambiare le cose.
+works:
+  - title: Il mito di Sisifo
+    originalTitle: Le Mythe de Sisyphe
+    dating: "1942"
+    summary: >-
+      Un saggio breve che chiede se la vita, priva di un senso garantito, meriti di essere vissuta, e risponde di sì. Camus descrive il momento in cui la routine si incrina e nasce la domanda. Poi esamina e respinge le soluzioni che evitano il problema. Presenta alcune figure di vita lucida, come l'attore e il creatore, e chiude con le pagine celebri su Sisifo. È una lettura intensa, che conviene affrontare quando si è sereni.
+    sources: [sep-camus, iep-camus]
+  - title: L'uomo in rivolta
+    originalTitle: L'Homme révolté
+    dating: "1951"
+    summary: >-
+      Parte da una scena semplice: uno schiavo che per la prima volta dice no. Da qui segue due secoli di rivolte, nella filosofia, nella letteratura e nella politica, e chiede come il desiderio di giustizia abbia potuto produrre terrore. La risposta è l'idea che il fine giustifichi i mezzi e che la storia assolva. Il libro gli costò l'amicizia di Sartre. Alcune ricostruzioni sono sommarie, ma la domanda centrale resta aperta.
+    sources: [sep-camus, iep-camus]
+  - title: La peste
+    originalTitle: La Peste
+    dating: "1947"
+    summary: >-
+      Un romanzo. Una città algerina viene isolata per un'epidemia, e ognuno reagisce a modo suo: chi scappa, chi specula, chi prega, chi cura. Il dottor Rieux non cerca eroismi e non trova spiegazioni: fa il suo mestiere, che considera semplice onestà. È anche un'immagine della Resistenza. Tra le opere di Camus è forse la migliore per iniziare, perché mette in scena le idee sulla solidarietà senza bisogno di teoria.
+    sources: [sep-camus, iep-camus]
+relations:
+  - to: sartre
+    kind: CONFRONTO
+    description: Amici e poi avversari. Camus rifiuta di giustificare la violenza in nome del futuro, Sartre lo accusa di chiamarsi fuori dalla storia.
+    sources: [sep-camus, iep-camus]
+  - to: nietzsche
+    kind: RIPRESA
+    description: Ne riprende la domanda su come vivere dopo la fine delle certezze religiose, e ne critica gli esiti.
+    sources: [sep-camus]
+exercises:
+  - title: Mi consola o è fondato?
+    situation: |
+      Dopo una delusione qualcuno ti dice: «Vedrai, il tempo aggiusta tutto.»
+    question: L'affermazione è vera? È utile? Trova una versione che non bari.
+    answer: |
+      Presa alla lettera è falsa: alcune cose non si aggiustano. Può essere però un modo gentile di dire «ti sono vicino», e allora va accolta per quello.
+
+      Versione che non bara: «Non so come andrà. Molte persone, dopo qualche tempo, stanno meglio. Intanto ci sono io.»
+
+      È più debole come promessa e più forte come **sostegno**, perché non può essere smentita dai fatti e non chiede all'altro di fingere.
+  - title: Il fine e i mezzi
+    situation: |
+      Un'associazione gonfia i dati di un problema reale: «Così la gente finalmente si muove. È per una buona causa.»
+    question: Applica il criterio della rivolta che tradisce se stessa.
+    answer: |
+      L'associazione chiede verità e giustizia, e per ottenerle usa la **menzogna**. Se la causa ha successo così, ha indebolito proprio ciò che difendeva.
+
+      C'è anche un danno pratico: quando il dato falso viene scoperto, chi negava il problema avrà un argomento in più.
+
+      Alternativa: usare i dati veri, anche se meno impressionanti, e una storia concreta. Se con la verità nessuno si muove, il problema è trovare un modo migliore di comunicarla.
+  - title: Dire no, e a nome di chi?
+    situation: |
+      Il responsabile umilia un collega davanti a tutti. Tu non sei coinvolto.
+    question: Che cosa afferma chi interviene? Qual è un modo misurato di farlo?
+    answer: |
+      Chi dice no afferma un limite che vale per **tutti**, anche per sé: «Qui le persone non si trattano così.» Per questo riguarda anche te.
+
+      Misurato non significa timido. Per esempio: «Il punto sul ritardo è giusto. Parliamone senza offese.» Oppure, se il momento è rischioso, parlare subito dopo con il collega e poi con il responsabile in privato.
+
+      Umiliare a tua volta il responsabile sarebbe la rivolta che copia ciò che combatte.

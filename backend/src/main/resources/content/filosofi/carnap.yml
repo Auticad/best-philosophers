@@ -1,0 +1,97 @@
+slug: carnap
+thesis: Prima di discutere se una cosa esiste, chiariamo con quali regole ne parliamo.
+born: 18 maggio 1891, Ronsdorf
+died: 14 settembre 1970, Santa Monica
+places: Ronsdorf, Jena, Vienna, Praga, Chicago, Los Angeles
+language: tedesco e inglese
+sections:
+  - kind: VITA
+    title: Da Jena all'America
+    sources: [sep-carnap, iep-carnap]
+    body: |
+      Nasce in Germania, in una famiglia religiosa e colta. A Jena studia filosofia, fisica e matematica, e segue i corsi di Frege quando quasi nessuno ne capiva l'importanza. La guerra e il pacifismo orientano le sue idee politiche, socialiste e internazionaliste.
+
+      Nel 1926 si trasferisce a Vienna ed entra nel **Circolo di Vienna**, un gruppo di filosofi e scienziati che vuole una filosofia chiara come la scienza. Ne diventa una delle voci principali. Poi insegna a Praga.
+
+      Con l'avanzare del nazismo emigra negli Stati Uniti, dove insegna a Chicago e in seguito a Los Angeles. Prende la cittadinanza americana nel 1941.
+
+      Rispondeva con calma anche alle recensioni più dure, e cambiò idea più volte quando un argomento lo convinceva. Lavorava ancora sulla logica della probabilità quando morì, nel 1970.
+  - kind: LOGICA
+    title: Tolleranza e precisione
+    sources: [sep-carnap, iep-carnap]
+    body: |
+      Esiste una sola logica corretta? All'inizio Carnap cercava un linguaggio unico per tutta la scienza. Nel 1932 cambia posizione e formula il **principio di tolleranza**: ognuno è libero di costruire il proprio linguaggio, purché ne dichiari le regole. Poi si valuta quale funzioni meglio per lo scopo.
+
+      Il lavoro del filosofo diventa simile a quello di un ingegnere. Il suo strumento è l'**esplicazione**: si prende un concetto vago dell'uso comune e lo si sostituisce con uno più preciso, adatto a un compito. Al posto di «caldo», la temperatura in gradi. Il nuovo concetto deve essere simile al vecchio, esatto e utile.
+
+      Un'esplicazione, quindi, non è vera o falsa. È migliore o peggiore di un'altra.
+
+      Il rischio è perdere per strada proprio ciò che interessava. Un indice misurabile può sostituire il concetto e farlo dimenticare.
+  - kind: PENSIERO
+    title: Domande interne e domande esterne
+    sources: [sep-carnap, iep-carnap]
+    body: |
+      Negli anni di Vienna il Circolo lega il significato alla verifica: una frase sul mondo ha senso se si può dire quali esperienze la confermerebbero. Molte questioni metafisiche appaiono allora pseudoproblemi. In seguito Carnap attenua il criterio, perché nemmeno le leggi scientifiche si verificano del tutto. Parla di **conferma**, che ammette gradi.
+
+      Nel 1950 propone una distinzione molto utile. «Esiste un numero primo tra 10 e 12?» è una domanda **interna**: accettato il linguaggio dei numeri, si risponde con un calcolo. «Ma i numeri esistono davvero?» è **esterna**: non chiede un fatto, chiede se convenga adottare quel linguaggio. È una decisione pratica.
+
+      Il filosofo Quine obiettò che il confine tra questioni di linguaggio e questioni di fatto non è netto come Carnap credeva. Il dibattito ha segnato la filosofia del Novecento.
+works:
+  - title: La costruzione logica del mondo
+    originalTitle: Der logische Aufbau der Welt
+    dating: "1928"
+    summary: >-
+      Un progetto ambizioso: mostrare come tutti i concetti della conoscenza si possano costruire, passo dopo passo, da una base minima, le esperienze di una persona e una relazione di somiglianza tra esse. Dalle qualità sensibili si passa agli oggetti fisici, alle altre menti, alla cultura. Carnap ne realizza solo una parte e considera il resto uno schizzo. È un libro impegnativo. L'idea che il sapere si possa ordinare come un edificio ha influenzato generazioni di filosofi.
+    sources: [sep-carnap]
+  - title: La sintassi logica del linguaggio
+    originalTitle: Logische Syntax der Sprache
+    dating: "1934"
+    summary: >-
+      Studia le regole con cui un linguaggio formale costruisce e trasforma le frasi, senza occuparsi del loro significato. Contiene il principio di tolleranza e due linguaggi costruiti come esempio, uno più prudente e uno più ricco. Tiene conto dei risultati appena ottenuti da Gödel. Una tesi centrale è che molte dispute filosofiche riguardino, senza dirlo, la scelta di un linguaggio. È molto tecnico: le pagine sulla tolleranza si possono leggere separatamente.
+    sources: [sep-carnap]
+  - title: Empirismo, semantica e ontologia
+    originalTitle: Empiricism, Semantics, and Ontology
+    dating: "1950"
+    summary: >-
+      Un articolo di una ventina di pagine, il miglior ingresso al suo pensiero. Risponde a chi gli rimproverava di parlare di numeri e proprietà pur dicendosi empirista. La soluzione è la differenza tra domande interne a un quadro linguistico e domande sul quadro stesso. Le seconde non hanno una risposta vera o falsa: si valuta se il quadro sia utile, semplice, fecondo. Chiude con un invito alla tolleranza che vale anche fuori dalla filosofia.
+    sources: [sep-carnap]
+relations:
+  - to: russell
+    kind: RIPRESA
+    description: Prende dalla sua logica gli strumenti per costruire concetti complessi a partire da pochi elementi.
+    sources: [sep-carnap]
+  - to: wittgenstein
+    kind: RIPRESA
+    description: A Vienna il Tractatus viene letto e discusso a lungo. Carnap ne accoglie l'idea che le verità logiche non parlino del mondo.
+    sources: [sep-carnap, sep-wittgenstein]
+exercises:
+  - title: Interna o esterna?
+    situation: |
+      Due domande. 1: «Quanti clienti attivi abbiamo?» 2: «Ma ha senso parlare di clienti attivi?»
+    question: Classificale. Che cosa serve per rispondere a ciascuna?
+    answer: |
+      La **1** è interna: data una definizione, per esempio «almeno un acquisto negli ultimi 12 mesi», si conta.
+
+      La **2** è esterna: non la risolvi contando. Chiede se quella categoria sia utile per decidere, e la risposta è una scelta.
+
+      Molte riunioni si bloccano perché qualcuno risponde alla prima e qualcun altro alla seconda. Fatele una alla volta: prima l'esterna, scegliendo la definizione, poi l'interna, con i dati.
+  - title: Costruisci un concetto migliore
+    situation: |
+      Il direttore vuole premiare i dipendenti «più collaborativi».
+    question: Proponi un'esplicazione e controllala con tre criteri, simile, precisa, utile. Che cosa si perde?
+    answer: |
+      Proposta: «numero di colleghi di altri reparti che, in forma anonima, indicano quella persona come di aiuto nel trimestre».
+
+      **Simile:** abbastanza vicina all'idea comune. **Precisa:** sì, dà un numero. **Utile:** permette un confronto.
+
+      Si perde l'aiuto silenzioso, quello che nessuno nota, e chi lavora con pochi reparti parte svantaggiato. Una volta premiato, inoltre, il numero può essere **inseguito** al posto della collaborazione. Va quindi affiancato a un giudizio e rivisto dopo qualche mese.
+  - title: Dichiarare le regole
+    situation: |
+      Due reparti presentano «il margine» dello stesso prodotto: 32 per cento e 18 per cento. Ognuno accusa l'altro di sbagliare.
+    question: Applica il principio di tolleranza. Come procedi?
+    answer: |
+      Nessuno dei due ha per forza torto. Forse uno esclude i costi di spedizione e l'altro li include: due **linguaggi**, entrambi legittimi.
+
+      Procedi così: ognuno scrive la propria formula, si verifica che i calcoli siano corretti secondo quella formula, poi si sceglie quale usare per **questa** decisione.
+
+      Tolleranza non significa che tutto vada bene. Chi non dichiara le regole, o le cambia a metà discorso, non può pretendere che il suo numero venga accettato.

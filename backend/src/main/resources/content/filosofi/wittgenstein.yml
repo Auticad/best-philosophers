@@ -1,0 +1,112 @@
+slug: wittgenstein
+thesis: Molti problemi si sciolgono quando guardi come una parola viene usata davvero.
+born: 26 aprile 1889, Vienna
+died: "1951, Cambridge"
+places: Vienna, Manchester, Cambridge, Norvegia, Irlanda
+language: tedesco
+sections:
+  - kind: VITA
+    title: Due filosofie in una vita
+    sources: [sep-wittgenstein, iep-wittgenstein]
+    body: |
+      Nasce a Vienna in una delle famiglie più ricche dell'impero. Studia ingegneria aeronautica a Manchester, si appassiona ai fondamenti della matematica e nel 1911 si presenta a Cambridge da Russell, che in pochi mesi lo considera un genio.
+
+      Alla morte del padre eredita una fortuna e la regala. Combatte come volontario nella Prima guerra mondiale e scrive in trincea gli appunti del *Tractatus*. Convinto di aver risolto i problemi della filosofia, smette di occuparsene. Fa il maestro elementare in paesi di montagna, il giardiniere, progetta una casa per la sorella.
+
+      Nel 1929 torna a Cambridge: ha capito che c'era ancora da lavorare. Insegna, mette in discussione le proprie tesi e pubblica quasi nulla.
+
+      Durante la Seconda guerra mondiale lavora in un ospedale di Londra. Muore nel 1951. Le ultime parole, secondo il racconto noto: dite loro che ho avuto una vita meravigliosa.
+  - kind: LOGICA
+    title: Che cosa può dire una frase
+    sources: [sep-wittgenstein, iep-wittgenstein, de-tractatus]
+    body: |
+      Nel *Tractatus* la frase è un'**immagine**: rappresenta un modo in cui le cose potrebbero stare. Per questo può essere vera o falsa. Capirla significa sapere come sarebbe il mondo se fosse vera.
+
+      Le frasi della logica sono diverse. «Piove o non piove» è vera sempre, quindi non dice niente sul tempo. È una **tautologia**. Una contraddizione è falsa sempre. Nessuna delle due informa sui fatti, ma mostrano come funziona il linguaggio.
+
+      Ne ricava un confine: ciò che si può dire, si può dire con chiarezza. Etica, senso della vita e misticismo restano fuori. Non perché siano senza valore: per lui sono le cose più importanti, ma si mostrano, non si enunciano.
+
+      Il libro finisce togliendosi il terreno da sotto i piedi. Anche le sue frasi superano quel confine: sono una scala da gettare dopo esserci saliti.
+  - kind: PENSIERO
+    title: Il significato è nell'uso
+    sources: [sep-wittgenstein, iep-wittgenstein]
+    body: |
+      Il secondo Wittgenstein critica il primo. Il linguaggio non fa una cosa sola, rappresentare i fatti. Con le parole si ordina, si scherza, si ringrazia, si prega. Sono tanti **giochi linguistici**, ognuno con le sue regole. In molti casi il significato di una parola è il suo uso.
+
+      Che cosa hanno in comune tutti i giochi? Niente che valga per ognuno. Si somigliano come i membri di una famiglia: alcuni per il naso, altri per il modo di camminare. Non sempre serve una definizione per capirsi.
+
+      I problemi filosofici nascono spesso quando una parola viene portata fuori dal contesto in cui funziona. La cura è riportarla a casa.
+
+      Per questo la filosofia non propone teorie: è un'attività, quasi una terapia. L'obiezione è seria: alcuni problemi sembrano restare anche dopo aver chiarito tutte le parole.
+works:
+  - title: Tractatus logico-philosophicus
+    originalTitle: Logisch-philosophische Abhandlung
+    dating: "1921"
+    summary: >-
+      Meno di cento pagine, con frasi numerate secondo l'importanza. Sette affermazioni principali, dal mondo come insieme dei fatti fino al silenzio finale. In mezzo: la frase come immagine, le tavole di verità, la natura della logica, il senso della scienza. L'autore diceva che lo scopo era etico. Lo stile è secco e affascinante, ma gli argomenti sono quasi sempre taciuti. Conviene leggere prima solo le frasi con i numeri interi, poi scendere nei dettagli.
+    sources: [sep-wittgenstein, iep-wittgenstein, de-tractatus]
+  - title: Ricerche filosofiche
+    originalTitle: Philosophische Untersuchungen
+    dating: "1953, postumo"
+    summary: >-
+      Il libro della maturità, fatto di osservazioni brevi, domande e dialoghi con un interlocutore senza nome. Smonta l'idea che le parole siano etichette delle cose e introduce i giochi linguistici, le somiglianze di famiglia, il problema del seguire una regola, l'impossibilità di un linguaggio privato. Non offre una dottrina: vuole insegnare a guardare. Si può iniziare dai primi ottanta paragrafi, che non presuppongono altre letture.
+    sources: [sep-wittgenstein, iep-wittgenstein]
+  - title: Della certezza
+    originalTitle: Über Gewissheit
+    dating: "1949-1951, postumo"
+    summary: >-
+      Appunti degli ultimi mesi, non rivisti dall'autore. Il tema è che cosa significhi essere certi. Alcune convinzioni, come che la Terra esisteva prima di noi, non sono conclusioni di un ragionamento: sono i cardini attorno a cui girano le domande e i dubbi. Anche il dubbio ha bisogno di qualcosa che resti fermo. È una lettura preziosa per chi si occupa di pensiero critico, perché mostra che dubitare di tutto non è rigore, è un dubbio che non funziona.
+    sources: [sep-wittgenstein, iep-wittgenstein]
+excerpts:
+  - locus: Tractatus logico-philosophicus, 5.6
+    lang: tedesco
+    original: Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.
+    translation: I confini del mio linguaggio significano i confini del mio mondo.
+    translator: Traduzione del progetto
+    source: de-tractatus
+  - locus: Tractatus logico-philosophicus, 4.112
+    lang: tedesco
+    original: Die Philosophie ist keine Lehre, sondern eine Tätigkeit.
+    translation: La filosofia non è una dottrina, è un'attività.
+    translator: Traduzione del progetto
+    source: de-tractatus
+relations:
+  - to: russell
+    kind: ALLIEVO
+    description: Studia con lui a Cambridge dal 1911. Parte dai suoi problemi sulla logica e arriva a conclusioni che il maestro non condivide.
+    sources: [sep-wittgenstein, iep-wittgenstein]
+  - to: schopenhauer
+    kind: RIPRESA
+    description: Nel Tractatus si riconoscono tracce della sua lettura, soprattutto nelle pagine sul soggetto e sul mondo.
+    sources: [sep-wittgenstein]
+exercises:
+  - title: Che gioco stiamo giocando?
+    situation: |
+      Paola torna a casa e dice: «È stata una giornata tremenda.» Luca risponde con tre consigli per organizzare meglio l'agenda. Paola si irrita.
+    question: Descrivi il malinteso in termini di giochi linguistici.
+    answer: |
+      Paola stava giocando a **raccontare per essere ascoltata**, Luca a **risolvere un problema**. Le parole erano chiare, il gioco no.
+
+      Nessuno dei due ha sbagliato una definizione. È una differenza di uso.
+
+      Una domanda risolve quasi sempre: «Vuoi che ti ascolti o cerchiamo una soluzione?» Funziona anche al lavoro: «Mi stai informando, mi chiedi un parere o serve una decisione?»
+  - title: Definisci «lavoro»
+    situation: |
+      In un gruppo si discute: crescere i figli è un lavoro? E il volontariato? Allenarsi per una gara?
+    question: Esiste una caratteristica comune a tutti i casi? Che cosa conviene fare?
+    answer: |
+      Prova: pagato? Il volontariato no. Faticoso? Anche lo sport. Obbligatorio? Non sempre. Probabilmente trovi una **somiglianza di famiglia**, non un tratto unico.
+
+      Invece di cercare l'essenza, chiedi a che cosa serve la parola qui. Se si parla di pensioni, contano i contributi. Se si parla di riconoscimento, contano tempo e responsabilità.
+
+      In alcuni contesti serve comunque un confine netto, per esempio in una legge. Allora lo si **decide**, sapendo che è una scelta.
+  - title: Una frase che non dice niente
+    situation: |
+      «O il progetto avrà successo, o impareremo qualcosa.» «Le vendite cresceranno, salvo imprevisti.»
+    question: Quale informazione danno? Trasformane una in un'affermazione vera e propria.
+    answer: |
+      Quasi nessuna: sono costruite per non poter essere false. Somigliano a «piove o non piove».
+
+      Danno sicurezza a chi le pronuncia, ma non aiutano a decidere.
+
+      Trasformazione: «Le vendite cresceranno almeno del 4 per cento entro giugno. Se il fornitore principale si ferma, la previsione non vale.» Ora esiste un modo in cui può risultare **falsa**, e proprio per questo dice qualcosa.

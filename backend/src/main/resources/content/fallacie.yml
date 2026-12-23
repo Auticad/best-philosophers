@@ -1,0 +1,448 @@
+# Catalogo delle fallacie. Ogni voce dice anche quando il ragionamento e' legittimo:
+# riconoscere una fallacia non basta a dire che la conclusione e' falsa.
+fallacies:
+  # --- Persone e autorità
+  - slug: attacco-personale
+    name: Attacco personale
+    aka: Ad hominem
+    family: Persone e autorità
+    definition: Si colpisce chi parla al posto di rispondere a ciò che dice.
+    example: |
+      «Le tue osservazioni sul bilancio? Senti chi parla, uno che non ha mai finito l'università.»
+    why: Il titolo di studio non dice se l'osservazione sul bilancio è giusta. La critica al numero resta senza risposta.
+    reply: «Può darsi. Ma il totale della terza riga è corretto o no?»
+    legitimate: Le informazioni sulla persona contano quando dobbiamo fidarci della sua parola, per esempio con un testimone che ha già mentito.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: interesse-personale
+    name: Accusa di interesse
+    aka: Ad hominem circostanziale
+    family: Persone e autorità
+    definition: Si respinge una tesi solo perché chi la sostiene ci guadagna qualcosa.
+    example: |
+      «Dici che la palestra fa bene perché ne possiedi una.»
+    why: L'interesse è un motivo per controllare meglio, non una prova che la tesi sia falsa. I benefici dell'attività fisica si verificano altrove.
+    reply: «È vero, ho un interesse. Guardiamo allora gli studi che non ho pagato io.»
+    legitimate: È corretto chiedere di dichiarare i conflitti di interesse e, quando ci sono, pretendere conferme indipendenti.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: anche-tu
+    name: Anche tu lo fai
+    aka: Tu quoque
+    family: Persone e autorità
+    definition: Si risponde a una critica accusando chi la fa di comportarsi allo stesso modo.
+    example: |
+      «Mi dici di smettere di fumare? Ma se fumi anche tu!»
+    why: L'incoerenza di chi consiglia non rende sbagliato il consiglio. Il fumo fa male a entrambi.
+    reply: «Hai ragione, dovrei smettere anch'io. E tu che cosa pensi di fare?»
+    legitimate: L'incoerenza è pertinente se si discute proprio della credibilità o dell'equità, per esempio di una regola che vale solo per gli altri.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: avvelenare-il-pozzo
+    name: Avvelenare il pozzo
+    aka: Poisoning the well
+    family: Persone e autorità
+    definition: Si scredita qualcuno prima che parli, così che tutto ciò che dirà suoni sospetto.
+    example: |
+      «Ora ascolterete la collega, che come sapete si oppone sempre a tutto.»
+    why: Chi ascolta riceve un filtro prima degli argomenti. Qualunque obiezione sembrerà la conferma dell'etichetta.
+    reply: «Vi chiedo di giudicare questa proposta per quello che contiene. Sono tre punti.»
+    legitimate: Avvisare di un fatto verificabile e pertinente, come un rapporto di lavoro con una delle parti, aiuta chi ascolta.
+    sources: [iep-fallacie]
+  - slug: colpa-per-associazione
+    name: Colpa per associazione
+    aka: Guilt by association
+    family: Persone e autorità
+    definition: Si rifiuta un'idea perché la condivide anche qualcuno di sgradito.
+    example: |
+      «Questa riforma piace anche a quel partito estremista. Non serve aggiungere altro.»
+    why: Persone pessime possono sostenere cose vere, per ragioni proprie. Che due soggetti concordino su un punto non li rende uguali.
+    reply: «Che cosa c'è di sbagliato nella riforma, chiunque la proponga?»
+    legitimate: La vicinanza è un indizio quando è stretta, documentata e riguarda proprio il tema, per esempio i finanziatori di uno studio.
+    sources: [iep-fallacie]
+  - slug: appello-all-autorita
+    name: Falsa autorità
+    aka: Ad verecundiam
+    family: Persone e autorità
+    definition: Si usa come prova il parere di qualcuno che non è competente, non è affidabile o su cui gli esperti sono divisi.
+    example: |
+      «Questo integratore funziona: lo consiglia un campione olimpico.»
+    why: Un campione sa allenarsi. Non per questo sa valutare gli effetti di un prodotto, e potrebbe essere pagato per la pubblicità.
+    reply: «Che cosa dicono gli esperti di nutrizione, e in base a quali prove?»
+    legitimate: Fidarsi di chi è competente nel campo giusto è ragionevole, soprattutto se gli esperti concordano. Quasi tutto ciò che sappiamo lo abbiamo imparato così.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: appello-alla-maggioranza
+    name: Lo pensano tutti
+    aka: Ad populum
+    family: Persone e autorità
+    definition: Si presenta un'idea come vera o giusta perché molti la condividono.
+    example: |
+      «Milioni di persone credono nell'oroscopo. Qualcosa di vero ci sarà.»
+    why: Il numero misura la diffusione di una credenza, non la sua verità. In passato quasi tutti credevano che la Terra fosse ferma.
+    reply: «Perché ci credono? Se la ragione è buona, basta quella.»
+    legitimate: La maggioranza decide in modo legittimo quando si tratta di scegliere insieme, per esempio dove andare a cena o chi eleggere.
+    sources: [iep-fallacie]
+  - slug: appello-alla-tradizione
+    name: Si è sempre fatto così
+    aka: Appello alla tradizione
+    family: Persone e autorità
+    definition: Si difende una pratica solo perché esiste da molto tempo.
+    example: |
+      «Il modulo si compila in tre copie. Lo facciamo da vent'anni.»
+    why: La durata dimostra che la pratica è sopravvissuta. Non dimostra che serva ancora, né che non ci sia di meglio.
+    reply: «A che cosa servivano le tre copie? Quel motivo vale ancora oggi?»
+    legitimate: Una lunga esperienza è un indizio utile. Prima di togliere una regola conviene capire quale problema risolveva.
+    sources: [iep-fallacie]
+  - slug: appello-alla-novita
+    name: È nuovo, quindi è meglio
+    aka: Ad novitatem
+    family: Persone e autorità
+    definition: Si dà per scontato che una cosa sia migliore perché è più recente.
+    example: |
+      «Passiamo alla nuova versione: è uscita ieri, sarà sicuramente migliore.»
+    why: Nuovo significa anche meno collaudato. La data di uscita non dice se risolve il nostro problema.
+    reply: «Che cosa fa meglio di quella che abbiamo, e chi l'ha provata?»
+    legitimate: La data conta quando le informazioni invecchiano in fretta, come per una mappa, una legge o un aggiornamento di sicurezza.
+    sources: [iep-fallacie, wp-novita]
+  # --- Emozioni e pressione
+  - slug: appello-alla-paura
+    name: Appello alla paura
+    aka: Scare tactic
+    family: Emozioni e pressione
+    definition: Si spaventa chi ascolta per ottenere un sì, senza mostrare che il pericolo è reale o probabile.
+    example: |
+      «Se non installi questo allarme oggi, stanotte potresti trovarti un ladro in camera.»
+    why: La paura spinge a decidere in fretta e a saltare la domanda principale, cioè quanto è probabile il danno.
+    reply: «Quanti furti ci sono stati in questa zona nell'ultimo anno?»
+    legitimate: Avvertire di un rischio vero, spiegando quanto è probabile e che cosa si può fare, è un buon argomento e spesso un dovere.
+    sources: [iep-fallacie]
+  - slug: appello-alla-pieta
+    name: Appello alla pietà
+    aka: Ad misericordiam
+    family: Emozioni e pressione
+    definition: Si usa la compassione al posto delle ragioni pertinenti.
+    example: |
+      «Il mio compito merita la sufficienza: ho passato una settimana terribile.»
+    why: La settimana difficile può giustificare un rinvio o un aiuto. Non cambia ciò che è scritto nel compito.
+    reply: «Mi dispiace. Vediamo insieme se puoi rifarlo con più tempo.»
+    legitimate: Le circostanze contano quando si decide come trattare una persona, per esempio nel concedere una proroga o nel valutare una pena.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: minaccia
+    name: Argomento del bastone
+    aka: Ad baculum
+    family: Emozioni e pressione
+    definition: Si fa accettare una tesi con una minaccia, anche velata.
+    example: |
+      «Sono certo che troverai la mia relazione convincente. A proposito, il tuo contratto scade a giugno, vero?»
+    why: La minaccia dà un motivo per tacere, non un motivo per credere. Ottiene obbedienza, non accordo.
+    reply: «Parliamo della relazione. Se invece stiamo parlando del contratto, preferisco farlo per iscritto.»
+    legitimate: Indicare una conseguenza reale non è una minaccia, per esempio ricordare la multa prevista per chi parcheggia lì.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: pio-desiderio
+    name: Pio desiderio
+    aka: Wishful thinking
+    family: Emozioni e pressione
+    definition: Si considera vero o probabile ciò che si vorrebbe fosse vero.
+    example: |
+      «Il progetto finirà in tempo. Deve finire in tempo, abbiamo già invitato tutti.»
+    why: Gli inviti spediti aumentano il bisogno di finire, non la probabilità di riuscirci.
+    reply: «Se non lo volessimo così tanto, quale data diremmo?»
+    legitimate: La fiducia aiuta a impegnarsi in ciò che dipende da noi. Resta un atteggiamento, non una previsione.
+    sources: [iep-fallacie]
+  # --- Trucchi nel dialogo
+  - slug: uomo-di-paglia
+    name: Uomo di paglia
+    aka: Straw man
+    family: Trucchi nel dialogo
+    definition: Si deforma la tesi dell'altro in una versione più debole e si confuta quella.
+    example: |
+      «Propongo di ridurre le riunioni.» «Quindi vuoi che nessuno parli più con nessuno?»
+    why: La proposta era ridurre, non eliminare. Chi risponde vince contro una posizione che nessuno ha difeso.
+    reply: «Non ho detto questo. Ho detto di passare da cinque a tre. Che cosa pensi di tre?»
+    legitimate: Mostrare le conseguenze estreme di una tesi è corretto se derivano davvero da ciò che l'altro ha detto.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: falsa-pista
+    name: Falsa pista
+    aka: Red herring
+    family: Trucchi nel dialogo
+    definition: Si introduce un tema diverso per allontanare l'attenzione da quello scomodo.
+    example: |
+      «Perché le consegne sono in ritardo?» «Avete visto quanto è migliorata la grafica del sito?»
+    why: La grafica può essere migliorata davvero, ma non risponde alla domanda. Dopo due minuti tutti parlano d'altro.
+    reply: "«Bello il sito. Torniamo alle consegne: da quando sono in ritardo?»"
+    legitimate: Cambiare argomento è onesto se si dice perché il nuovo tema viene prima, o se il collegamento è reale e spiegato.
+    sources: [iep-fallacie]
+  - slug: appello-all-ignoranza
+    name: Appello all'ignoranza
+    aka: Ad ignorantiam
+    family: Trucchi nel dialogo
+    definition: Si conclude che una tesi è vera perché nessuno l'ha smentita, o falsa perché nessuno l'ha provata.
+    example: |
+      «Nessuno ha dimostrato che i fantasmi non esistono. Quindi esistono.»
+    why: Non sapere è diverso da sapere che non è così. Con lo stesso schema si potrebbe provare anche il contrario.
+    reply: «Che cosa dovremmo osservare, se la tesi fosse vera? Qualcuno ha guardato?»
+    legitimate: L'assenza di prove conta quando si è cercato bene e le prove si sarebbero dovute trovare, per esempio un gas non rilevato da un rilevatore funzionante.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: onere-della-prova
+    name: Onere della prova rovesciato
+    aka: Misplaced burden of proof
+    family: Trucchi nel dialogo
+    definition: Chi afferma qualcosa di insolito pretende che siano gli altri a dimostrare il contrario.
+    example: |
+      «Il mio metodo raddoppia le vendite. Se non ci credi, dimostrami che non è vero.»
+    why: Chi propone una tesi deve portarne le ragioni. Altrimenti ogni invenzione resterebbe in piedi finché qualcuno non trova il tempo di smontarla.
+    reply: «Sei tu a proporlo. Quali risultati hai, e in quali aziende?»
+    legitimate: In alcuni contesti l'onere è fissato da una regola, per esempio in tribunale tocca all'accusa dimostrare la colpa.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: domanda-trabocchetto
+    name: Domanda trabocchetto
+    aka: Domanda complessa
+    family: Trucchi nel dialogo
+    definition: Si pone una domanda che contiene già un'accusa o un presupposto non dimostrato.
+    example: |
+      «Hai smesso di copiare le relazioni dei colleghi?»
+    why: Sia il sì sia il no ammettono di aver copiato. La vera questione è stata nascosta nella domanda.
+    reply: «Non le ho mai copiate. Se hai un dubbio preciso, chiedimi quello.»
+    legitimate: Una domanda può dare per scontato ciò che tutti i presenti hanno già riconosciuto come vero.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: vero-scozzese
+    name: Nessun vero scozzese
+    aka: No true Scotsman
+    family: Trucchi nel dialogo
+    definition: Davanti a un controesempio si cambia la definizione, così la regola resta sempre vera.
+    example: |
+      «Nessun vero appassionato di musica ascolta in streaming.» «Mio fratello lo fa.» «Allora non è un vero appassionato.»
+    why: La frase sembrava parlare del mondo, ora parla solo di come si usa una parola. Nessun fatto potrà mai smentirla.
+    reply: «Prima di fare esempi, che cosa rende qualcuno un vero appassionato?»
+    legitimate: Precisare una definizione è giusto se lo si fa prima, con un criterio che non serva soltanto a escludere il caso scomodo.
+    sources: [iep-fallacie]
+  - slug: due-pesi
+    name: Due pesi e due misure
+    aka: Double standard
+    family: Trucchi nel dialogo
+    definition: Si applicano criteri diversi a casi simili, senza spiegare perché.
+    example: |
+      «Se arriva tardi lui è disorganizzato. Se arrivo tardi io, c'era traffico.»
+    why: Lo stesso fatto riceve due giudizi. Il criterio dipende da chi è coinvolto, e non da ciò che è successo.
+    reply: «Che cosa diresti se i ruoli fossero invertiti?»
+    legitimate: Trattare in modo diverso è giusto quando c'è una differenza pertinente, per esempio tra un principiante e un esperto.
+    sources: [iep-fallacie]
+  - slug: citazione-fuori-contesto
+    name: Citazione fuori contesto
+    aka: Contextomy
+    family: Trucchi nel dialogo
+    definition: Si riporta una frase vera togliendo ciò che ne cambia il significato.
+    example: |
+      Recensione: "«Un film indimenticabile, purtroppo.» Locandina: «Un film indimenticabile»."
+    why: Le parole sono autentiche, il senso è rovesciato. Per questo è più insidiosa di una bugia.
+    reply: «Possiamo leggere la frase prima e quella dopo?»
+    legitimate: Ogni citazione è un taglio. È onesta se l'autore, leggendola, ci riconoscerebbe il proprio pensiero.
+    sources: [iep-fallacie]
+  # --- Cause e dati
+  - slug: dopo-quindi-a-causa
+    name: Dopo, quindi a causa di
+    aka: Post hoc ergo propter hoc
+    family: Cause e dati
+    definition: Si prende per causa ciò che è solo venuto prima.
+    example: |
+      «Ho messo il braccialetto e il giorno dopo ho trovato lavoro. Funziona!»
+    why: Prima del lavoro sono successe mille altre cose, tra cui i curriculum spediti. La successione nel tempo è necessaria per una causa, ma non basta.
+    reply: «Quante volte l'hai messo senza che succedesse nulla?»
+    legitimate: La vicinanza nel tempo è un buon indizio da cui iniziare a cercare, soprattutto se il legame si ripete e si conosce un meccanismo.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: correlazione-e-causa
+    name: Correlazione scambiata per causa
+    aka: Cum hoc ergo propter hoc
+    family: Cause e dati
+    definition: Due cose variano insieme e se ne conclude che una provoca l'altra.
+    example: |
+      «Dove si vendono più gelati ci sono più annegamenti. Il gelato è pericoloso.»
+    why: C'è un terzo fattore, il caldo, che fa crescere entrambi. La direzione potrebbe anche essere inversa, o il legame casuale.
+    reply: «Che cos'altro potrebbe spiegare tutti e due?»
+    legitimate: Una correlazione solida giustifica un'indagine. Diventa un argomento causale con esperimenti, confronti controllati e un meccanismo plausibile.
+    sources: [iep-fallacie]
+  - slug: generalizzazione-affrettata
+    name: Generalizzazione affrettata
+    aka: Hasty generalization
+    family: Cause e dati
+    definition: Si ricava una regola generale da pochi casi.
+    example: |
+      «Ho chiesto a due clienti e sono entusiasti. Il prodotto piace.»
+    why: Due casi possono essere un'eccezione. Inoltre chi accetta di parlare con noi spesso è già ben disposto.
+    reply: «Quanti sono i clienti in tutto, e come abbiamo scelto quei due?»
+    legitimate: Pochi casi bastano se sono molto uniformi o se un solo controesempio serve a smentire un «sempre».
+    sources: [iep-fallacie]
+  - slug: campione-distorto
+    name: Campione distorto
+    aka: Biased sample
+    family: Cause e dati
+    definition: Si generalizza da un gruppo che non rappresenta quello di cui si parla.
+    example: |
+      «Il 90% dei nostri utenti ama l'app: lo dice il sondaggio dentro l'app.»
+    why: Chi non la ama l'ha già disinstallata e non può rispondere. Un campione enorme ma distorto resta distorto.
+    reply: «Chi non ha potuto rispondere a questa domanda?»
+    legitimate: Un gruppo particolare va benissimo se la conclusione riguarda solo quel gruppo.
+    sources: [iep-fallacie, wp-sopravvissuti]
+  - slug: prove-selezionate
+    name: Prove scelte su misura
+    aka: Cherry-picking
+    family: Cause e dati
+    definition: Si mostrano solo i dati favorevoli e si tacciono gli altri.
+    example: |
+      «Vendite in crescita a marzo, giugno e ottobre!» Negli altri nove mesi erano in calo.
+    why: Ogni dato mostrato è vero, l'insieme inganna. Chi ascolta non sa che cosa manca.
+    reply: «Possiamo vedere tutti e dodici i mesi?»
+    legitimate: Scegliere un esempio è normale, se si dichiara che è un esempio e quanto è tipico.
+    sources: [iep-fallacie]
+  - slug: fallacia-del-giocatore
+    name: Fallacia del giocatore
+    aka: Gambler's fallacy
+    family: Cause e dati
+    definition: Si crede che un evento casuale sia «in ritardo» perché non esce da molto tempo.
+    example: |
+      «Il 53 non esce da cento estrazioni. Ormai deve uscire.»
+    why: L'urna non ha memoria. A ogni estrazione la probabilità è la stessa di sempre.
+    reply: «In che modo la prossima estrazione saprebbe delle precedenti?»
+    legitimate: Il passato conta quando gli eventi non sono indipendenti, per esempio con le carte già uscite da un mazzo che non viene rimescolato.
+    sources: [iep-fallacie]
+  - slug: regressione-verso-la-media
+    name: Ritorno alla media frainteso
+    aka: Regression fallacy
+    family: Cause e dati
+    definition: Dopo un risultato estremo arriva uno normale, e se ne dà il merito a ciò che si è fatto nel frattempo.
+    example: |
+      «Dopo il mese peggiore ho rimproverato la squadra ed è migliorata. Il rimprovero funziona.»
+    why: Dopo un mese pessimo, uno più normale era probabile comunque. Il rimprovero può non aver avuto alcun effetto.
+    reply: «Che cosa succede di solito dopo un mese così, quando non facciamo nulla?»
+    legitimate: Il merito all'intervento si può dare confrontando casi simili, alcuni con e alcuni senza intervento.
+    sources: [iep-fallacie]
+  - slug: probabilita-di-base
+    name: Frequenza di base ignorata
+    aka: Base rate fallacy
+    family: Cause e dati
+    definition: Si guarda un indizio e si dimentica quanto è raro ciò che si sta cercando.
+    example: |
+      «Il controllo automatico è preciso al 95% e ha segnalato questo pagamento. È quasi certo che sia una frode.»
+    why: Se solo un pagamento su mille è una frode, le segnalazioni sbagliate sono molte più di quelle giuste. Su 1.000 pagamenti ci sono circa 50 falsi allarmi e una frode vera.
+    reply: «Su mille casi come questo, quanti sono davvero frodi?»
+    legitimate: Con un indizio molto forte, o un fenomeno frequente, l'indizio può bastare. Bisogna fare il conto.
+    sources: [wp-base, sep-razionalita]
+  - slug: falsa-analogia
+    name: Falsa analogia
+    aka: Faulty comparison
+    family: Cause e dati
+    definition: Due cose si somigliano in qualcosa, e si conclude che siano uguali anche nel punto che interessa.
+    example: |
+      «Uno Stato è come una famiglia: non può mai spendere più di quanto incassa.»
+    why: "La somiglianza c'è, ma le differenze toccano proprio il punto: una famiglia non emette moneta né riscuote tasse. La conclusione va dimostrata altrimenti."
+    reply: «In che cosa sono diversi, e quella differenza conta qui?»
+    legitimate: Le analogie sono utili per spiegare e per avere idee. Diventano argomenti se le somiglianze riguardano ciò che produce l'effetto.
+    sources: [iep-fallacie]
+  - slug: pendio-scivoloso
+    name: Pendio scivoloso
+    aka: Slippery slope
+    family: Cause e dati
+    definition: Si sostiene che un primo passo porterà per forza a un disastro, senza dimostrare i passaggi.
+    example: |
+      «Se concediamo un giorno di lavoro da casa, tra un anno l'ufficio sarà vuoto.»
+    why: Tra il primo passo e l'ultimo ci sono molte decisioni, e ognuna può andare diversamente. Più passaggi incerti rendono il finale meno probabile.
+    reply: «Quale passaggio, di preciso, non potremmo fermare?»
+    legitimate: È un buon argomento se ogni anello è documentato, per esempio quando un precedente ha un valore vincolante.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: causa-unica
+    name: Causa unica
+    aka: Oversimplification
+    family: Cause e dati
+    definition: Si spiega un fatto complesso con un solo fattore.
+    example: |
+      «Il negozio ha chiuso per colpa delle vendite online.»
+    why: Affitto, posizione, assortimento e gestione hanno probabilmente avuto un peso. Con una causa sola si sceglie il rimedio sbagliato.
+    reply: «Altri negozi simili, nella stessa via, sono ancora aperti. Che cosa hanno di diverso?»
+    legitimate: Semplificare serve per spiegare e per agire, se si dice che è una semplificazione e perché si è scelto quel fattore.
+    sources: [iep-fallacie]
+  # --- Parole e struttura
+  - slug: equivoco
+    name: Equivoco
+    aka: Equivocation
+    family: Parole e struttura
+    definition: Una parola cambia significato a metà del ragionamento.
+    example: |
+      «La legge va rispettata. La gravità è una legge. Quindi bisogna rispettare la gravità.»
+    why: Nella prima frase la legge è una norma, nella seconda una regolarità della natura. Il passaggio funziona solo in apparenza.
+    reply: «In che senso usi questa parola? È lo stesso di prima?»
+    legitimate: Giocare sui doppi sensi va bene nell'umorismo e nella poesia, dove nessuno deve trarne una conclusione.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: composizione
+    name: Dal singolo al tutto
+    aka: Composizione
+    family: Parole e struttura
+    definition: Si attribuisce all'insieme una proprietà delle sue parti.
+    example: |
+      «Ogni giocatore è un campione. Quindi la squadra è formidabile.»
+    why: La squadra dipende anche da come i giocatori lavorano insieme, e questo non si vede guardandoli uno alla volta.
+    reply: «Li abbiamo mai visti giocare insieme?»
+    legitimate: Alcune proprietà passano davvero al tutto. Se ogni mattone è rosso, il muro è rosso.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: petizione-di-principio
+    name: Ragionamento circolare
+    aka: Petizione di principio
+    family: Parole e struttura
+    definition: La conclusione è già contenuta, con altre parole, nelle premesse.
+    example: |
+      «Questo libro dice sempre il vero.» «Come lo sai?» «C'è scritto a pagina uno.»
+    why: Per accettare la prova bisogna già credere alla conclusione. Chi dubita non riceve nessun motivo nuovo.
+    reply: «C'è una ragione che convincerebbe anche chi non è d'accordo in partenza?»
+    legitimate: Ogni deduzione valida ha la conclusione implicita nelle premesse. Il problema nasce quando le premesse sono dubbie quanto la conclusione.
+    sources: [iep-fallacie, sep-fallacie]
+  - slug: falso-dilemma
+    name: Falso dilemma
+    aka: False dilemma
+    family: Parole e struttura
+    definition: Si presentano due sole possibilità quando ce ne sono altre.
+    example: |
+      «O sei con noi o sei contro di noi.»
+    why: Si può essere d'accordo in parte, non avere ancora un'opinione, o proporre altro. La scelta è stata ristretta per spingere verso una parte.
+    reply: «Vedo almeno una terza possibilità. La esaminiamo?»
+    legitimate: Il dilemma è reale quando le alternative coprono davvero tutti i casi, per esempio firmare entro oggi o non firmare entro oggi.
+    sources: [iep-fallacie]
+  - slug: affermare-il-conseguente
+    name: Affermare il conseguente
+    aka: Se A allora B; B; quindi A
+    family: Parole e struttura
+    definition: Da «se A allora B» e dal fatto che B è vero si conclude che anche A è vero.
+    example: |
+      «Se il server è spento, il sito non risponde. Il sito non risponde. Quindi il server è spento.»
+    why: B può avere altre cause. Il sito potrebbe non rispondere per la rete, per il dominio scaduto o per un errore nel codice.
+    reply: «Che cos'altro potrebbe produrre lo stesso effetto?»
+    legitimate: Come ipotesi da verificare è il modo in cui lavorano medici e meccanici. Diventa un errore se la si prende per certezza.
+    sources: [iep-fallacie, iep-proposizionale]
+  - slug: negare-l-antecedente
+    name: Negare l'antecedente
+    aka: Se A allora B; non A; quindi non B
+    family: Parole e struttura
+    definition: Da «se A allora B» e dal fatto che A è falso si conclude che anche B è falso.
+    example: |
+      «Se studi, passi l'esame. Non hai studiato. Quindi non passerai.»
+    why: "La regola dice che cosa succede se studi. Non dice nulla sugli altri casi: potresti già conoscere la materia."
+    reply: «È l'unico modo per arrivarci?»
+    legitimate: È corretto se la condizione è anche necessaria, cioè se la regola è «passi soltanto se studi».
+    sources: [iep-fallacie, iep-proposizionale]
+  - slug: soluzione-perfetta
+    name: Soluzione perfetta
+    aka: Perfectionist fallacy
+    family: Parole e struttura
+    definition: Si respinge una proposta perché non risolve il problema del tutto.
+    example: |
+      «Le cinture di sicurezza non servono: ci sono morti anche tra chi le indossa.»
+    why: Il confronto giusto non è con zero vittime. È con quello che succede senza cinture.
+    reply: «Rispetto a non fare nulla, le cose migliorano o peggiorano?»
+    legitimate: Pretendere un livello minimo ha senso quando un risultato parziale non serve, per esempio con un ponte che regge quasi tutti i camion.
+    sources: [iep-fallacie]
+  - slug: costi-irrecuperabili
+    name: Costi irrecuperabili
+    aka: Sunk cost
+    family: Parole e struttura
+    definition: Si continua una scelta sbagliata per non sprecare ciò che si è già speso.
+    example: |
+      «Il film è noiosissimo, ma ho pagato il biglietto. Resto fino alla fine.»
+    why: I soldi sono persi comunque, che si resti o si esca. Restando si perde anche la serata.
+    reply: «Se non avessimo ancora speso nulla, oggi sceglieremmo questa strada?»
+    legitimate: Il passato conta se ha lasciato qualcosa di utile, come un lavoro quasi finito, o se fermarsi ha un costo proprio, per esempio una penale.
+    sources: [wp-sommersi]

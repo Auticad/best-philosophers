@@ -1,0 +1,103 @@
+slug: sartre
+thesis: Anche non scegliere è una scelta. Il difficile è smettere di raccontarsi che non dipendeva da te.
+born: "1905, Parigi"
+died: "1980, Parigi"
+places: Parigi, Le Havre, Berlino
+language: francese
+sections:
+  - kind: VITA
+    title: Lo scrittore impegnato
+    sources: [sep-sartre, iep-sartre]
+    body: |
+      Studia alla Scuola normale superiore di Parigi, dove conosce Simone de Beauvoir, compagna di vita e di pensiero. Scopre Husserl e Heidegger e trova nella fenomenologia il modo di fare filosofia partendo dalle cose concrete.
+
+      Nel 1940 è prigioniero dei tedeschi per quasi un anno. Tornato a Parigi pubblica *L'essere e il nulla*, nel 1943. Alla fine della guerra è una celebrità: a una sua conferenza del 1945 la folla è tale che molti non riescono a entrare.
+
+      Scrive romanzi, drammi, saggi e articoli. Si impegna contro il colonialismo e si avvicina al marxismo, con posizioni verso l'Unione Sovietica che gli furono rimproverate, anche da Camus, con cui rompe nel 1952.
+
+      Nel 1964 rifiuta il Nobel per la letteratura. Muore nel 1980. Per decenni è stato il modello dell'intellettuale che prende posizione in pubblico.
+  - kind: LOGICA
+    title: Smascherare la malafede
+    sources: [sep-sartre, iep-sartre]
+    body: |
+      Sartre non propone regole di inferenza. Offre però uno strumento prezioso per riconoscere gli inganni che rivolgiamo a noi stessi: la **malafede**.
+
+      È una menzogna particolare, perché chi inganna e chi è ingannato sono la stessa persona. L'esempio famoso è il cameriere che recita la parte del cameriere con troppa precisione, come se fosse una cosa e non qualcuno che fa quel lavoro. Diciamo «sono fatto così» per non ammettere che potremmo cambiare.
+
+      Esiste anche la versione opposta: negare i fatti, e comportarsi come se il passato e la situazione non contassero.
+
+      Il criterio è tenere insieme i due lati, ciò che è dato e ciò che possiamo farne. Attenzione a usarlo sugli altri: accusare qualcuno di malafede è facile e quasi impossibile da smentire. Rivolto a se stessi, invece, è un ottimo esercizio.
+  - kind: PENSIERO
+    title: Condannati a essere liberi
+    sources: [sep-sartre, iep-sartre]
+    body: |
+      Un tagliacarte viene progettato prima di esistere: ha uno scopo e una natura. Per l'essere umano, dice Sartre, è il contrario. **L'esistenza precede l'essenza**: prima ci siamo, poi con le scelte diventiamo qualcosa. Non c'è una natura umana o un progetto divino che decida al posto nostro.
+
+      La libertà non è un premio, è un peso. Non possiamo non scegliere, e di ogni scelta siamo responsabili. L'angoscia nasce da qui.
+
+      Gli altri ci vedono dall'esterno. Il loro sguardo ci trasforma in un oggetto con un'etichetta, e spesso ci mettiamo a recitarla.
+
+      Più tardi riconosce che le condizioni materiali pesano molto più di quanto avesse scritto. È anche la critica principale: parlare di libertà assoluta a chi ha poche possibilità reali può diventare un modo per dargli la colpa.
+works:
+  - title: L'essere e il nulla
+    originalTitle: L'Être et le Néant
+    dating: "1943"
+    summary: >-
+      L'opera filosofica maggiore, di oltre seicento pagine. Distingue le cose, che sono ciò che sono, dalla coscienza, che può sempre staccarsi da ciò che è. Da questa distanza nascono libertà, malafede, rapporto con gli altri, desiderio. Le parti teoriche sono dure. Gli esempi invece sono scene da romanzo: il cameriere, l'appuntamento, l'amico che non si trova al caffè. Il capitolo sulla malafede è un buon punto da cui entrare.
+    sources: [sep-sartre, iep-sartre]
+  - title: L'esistenzialismo è un umanismo
+    originalTitle: L'existentialisme est un humanisme
+    dating: "conferenza del 1945, pubblicata nel 1946"
+    summary: >-
+      Il testo della conferenza che lo rese famoso, scritto per rispondere alle accuse di pessimismo. In poche pagine spiega che l'esistenza precede l'essenza, che scegliendo per sé si propone un modello per tutti, che nessuna morale generale può decidere al nostro posto. Racconta di un allievo diviso tra partire per la guerra e restare con la madre. È chiarissimo e facile da criticare: Sartre stesso ne trovò poi troppo semplici alcune formule.
+    sources: [sep-sartre, iep-sartre]
+  - title: Critica della ragione dialettica
+    originalTitle: Critique de la raison dialectique
+    dating: "1960"
+    summary: >-
+      Il tentativo di unire esistenzialismo e marxismo. La domanda è come azioni libere, sommate, producano risultati che nessuno voleva e che poi pesano su tutti. Sartre distingue la folla in fila alla fermata, dove ognuno è solo accanto agli altri, dal gruppo che agisce insieme. È un libro enorme e disordinato, riservato a lettori motivati. L'esempio della fila è però illuminante per capire perché problemi comuni restano senza soluzione.
+    sources: [sep-sartre]
+relations:
+  - to: husserl
+    kind: RIPRESA
+    description: Ne riceve il metodo fenomenologico e l'idea che la coscienza sia sempre rivolta a qualcosa, ma rifiuta un io che stia dietro gli atti.
+    sources: [sep-sartre, iep-sartre]
+  - to: heidegger
+    kind: RIPRESA
+    description: Riprende i temi dell'angoscia e dell'esistenza come possibilità, dando loro un significato morale e politico diverso.
+    sources: [sep-sartre]
+  - to: camus
+    kind: CONFRONTO
+    description: Amici nel dopoguerra, rompono in pubblico dopo L'uomo in rivolta. Li dividono la violenza rivoluzionaria e il giudizio sul comunismo.
+    sources: [sep-camus]
+exercises:
+  - title: Sono fatto così
+    situation: |
+      «Non rispondo mai ai messaggi, sono fatto così.»
+    question: Separa ciò che è dato da ciò che è scelto. Riscrivi la frase in modo onesto.
+    answer: |
+      Dato: forse ti distrai facilmente, o i messaggi ti mettono pressione. Scelto: non impostare un promemoria, non avvisare gli altri.
+
+      «Sono fatto così» trasforma un'**abitudine** in una natura, e chiude la discussione.
+
+      Versione onesta: «Finora non ho dato importanza a rispondere.» Oppure: «Mi pesa, e non ho cercato un modo per farlo.» Dopo questa frase si può ancora decidere di non cambiare, ma sapendo che è una decisione.
+  - title: Non avevo scelta
+    situation: |
+      «Ho dovuto firmare, me l'ha chiesto il capo.»
+    question: Era davvero obbligato? Quando la frase è giusta e quando è malafede?
+    answer: |
+      Quasi sempre c'erano alternative: chiedere tempo, scrivere una riserva, rifiutare. Avevano un **costo**, forse alto. «Non avevo scelta» spesso significa «le altre scelte mi costavano troppo», e può essere una ragione comprensibile.
+
+      È malafede se serve a non guardare la propria parte. È giusta quando il costo era tale che nessuno potrebbe pretendere di più, per esempio sotto minaccia.
+
+      Regola di equità: usa il criterio severo con te, quello generoso con gli altri. Di solito facciamo il contrario.
+  - title: L'allievo di Sartre
+    situation: |
+      Un'offerta di lavoro importante, lontano. Un genitore anziano che conta su di te.
+    question: Per Sartre nessuna regola generale decide. Allora si tira a sorte? Come procedi?
+    answer: |
+      No. Che nessuna regola basti non significa che ogni scelta sia uguale.
+
+      1. Nomina i **valori** in gioco, senza abbellire. 2. Raccogli i fatti: quanto aiuto serve, chi altro c'è, l'offerta è rinviabile? 3. Cerca una terza strada. 4. Se resta il conflitto, scegli e chiediti se difenderesti la scelta davanti a chi ne paga il prezzo.
+
+      Osserva anche a chi chiedi consiglio: spesso scegliamo la persona che ci dirà ciò che abbiamo già deciso.

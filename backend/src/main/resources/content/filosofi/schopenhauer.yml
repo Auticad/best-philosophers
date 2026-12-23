@@ -1,0 +1,116 @@
+slug: schopenhauer
+thesis: In una discussione spesso vogliamo vincere, non capire. Riconoscere i trucchi è il primo passo.
+born: 22 febbraio 1788, Danzica
+died: 21 settembre 1860, Francoforte
+places: Danzica, Amburgo, Weimar, Dresda, Berlino, Francoforte
+language: tedesco
+sections:
+  - kind: VITA
+    title: Famoso troppo tardi
+    sources: [sep-schopenhauer, iep-schopenhauer]
+    body: |
+      Nasce a Danzica da un ricco mercante e da una donna che diventerà una scrittrice di successo. Il padre lo vorrebbe nel commercio. Dopo la sua morte lascia l'apprendistato, studia e grazie all'eredità può vivere senza lavorare.
+
+      A trent'anni ha già scritto il suo capolavoro, *Il mondo come volontà e rappresentazione*. Quasi nessuno se ne accorge. A Berlino fissa le proprie lezioni alla stessa ora di quelle di Hegel, che disprezza, e resta con pochissimi studenti.
+
+      Lascia l'università e si stabilisce a Francoforte. Segue una routine rigida: scrittura al mattino, flauto, pranzo alla locanda, passeggiata con il barboncino, lettura.
+
+      Il successo arriva a sessant'anni passati, grazie a una raccolta di saggi per il grande pubblico, *Parerga e paralipomena*. Aveva un carattere difficile e lo sapeva. Muore nel 1860.
+  - kind: LOGICA
+    title: L'arte di ottenere ragione
+    sources: [de-eristica]
+    body: |
+      Tra le carte di Schopenhauer c'è un manoscritto del 1830 circa. Elenca trentotto stratagemmi per vincere una discussione, **con ragione o senza**. L'idea di fondo è che avere ragione e farsela riconoscere siano due cose diverse.
+
+      Alcuni sono ancora usati ogni giorno. Allargare la tesi dell'altro fino a renderla assurda. Farlo arrabbiare. Invocare un'autorità che rispetta. Cambiare argomento quando si perde. L'ultimo, quando tutto fallisce, è l'insulto: si lascia la questione e si attacca la persona.
+
+      Perché lo facciamo? Per vanità, risponde. Non vogliamo che la nostra prima affermazione risulti falsa. E molti parlano prima di aver pensato.
+
+      Il testo va usato come un catalogo di veleni: serve a riconoscerli. Chiude con un consiglio: discutere solo con chi è capace di ascoltare ragioni e di accettare di avere torto.
+  - kind: PENSIERO
+    title: La volontà che non si accontenta
+    sources: [sep-schopenhauer, iep-schopenhauer]
+    body: |
+      Il mondo che vediamo, dice Schopenhauer seguendo Kant, è rappresentazione: dipende dalle forme della nostra mente. Ma di una cosa abbiamo esperienza anche dall'interno, il nostro corpo. E lì troviamo una spinta: la **volontà**. La sua ipotesi è che la stessa spinta cieca, senza scopo, sia l'essenza di tutto.
+
+      Per questo la vita oscilla tra il dolore, quando desideriamo, e la noia, quando otteniamo.
+
+      Ci sono tre vie di sollievo. L'arte, soprattutto la musica, sospende per un momento il desiderio. La **compassione** ci fa sentire la sofferenza dell'altro come nostra ed è la base della morale. L'ascesi spegne la volontà.
+
+      L'affinità con il buddhismo è reale e lui la riconobbe. Resta un dubbio: passare dalla nostra esperienza interna all'essenza di ogni cosa è un salto molto grande.
+works:
+  - title: Il mondo come volontà e rappresentazione
+    originalTitle: Die Welt als Wille und Vorstellung
+    dating: "1818, con data 1819"
+    summary: >-
+      Quattro libri che espongono un solo pensiero da lati diversi: la conoscenza, la natura, l'arte, l'etica. Il primo e il terzo guardano il mondo come rappresentazione, il secondo e il quarto come volontà. Nel 1844 l'autore aggiunse un secondo volume di approfondimenti. È scritto con una chiarezza rara tra i filosofi tedeschi. Il terzo libro, sull'arte, e il quarto, sulla vita umana, sono i più accessibili e si possono leggere anche per primi.
+    sources: [sep-schopenhauer, iep-schopenhauer]
+  - title: L'arte di ottenere ragione
+    originalTitle: Eristische Dialektik
+    dating: "1830 circa, postumo"
+    summary: >-
+      Un manoscritto breve, trovato tra le sue carte. L'introduzione distingue la logica, che cerca la verità, dalla dialettica eristica, che cerca la vittoria. Seguono trentotto stratagemmi, spesso con esempi e a volte con il modo di difendersi. Il tono è ironico e non sempre si capisce se l'autore stia insegnando o denunciando. Conviene leggerlo con un quaderno, annotando quali trucchi si sono subiti e soprattutto quali si sono usati.
+    sources: [de-eristica]
+  - title: Parerga e paralipomena
+    originalTitle: Parerga und Paralipomena
+    dating: "1851"
+    summary: >-
+      Il titolo significa più o meno «cose accessorie e tralasciate». È una raccolta di saggi e aforismi pensati per un pubblico ampio: la felicità, il leggere, lo scrivere, il rumore, l'università, la religione. Contiene gli *Aforismi sulla saggezza del vivere*, la parte più letta. Diede all'autore la fama attesa per trent'anni. Accanto a osservazioni brillanti ci sono giudizi sprezzanti e pregiudizi del suo tempo, da leggere con distacco critico.
+    sources: [sep-schopenhauer, iep-schopenhauer]
+excerpts:
+  - locus: L'arte di ottenere ragione, introduzione
+    lang: tedesco
+    original: ist die Kunst zu disputieren, und zwar so zu disputieren, daß man Recht behält, also per fas et nefas.
+    translation: (La dialettica eristica) è l'arte di discutere, e precisamente di discutere in modo da ottenere ragione, con mezzi leciti e illeciti.
+    translator: Traduzione del progetto
+    source: de-eristica
+  - locus: L'arte di ottenere ragione, introduzione
+    lang: tedesco
+    original: Sie reden, ehe sie gedacht haben
+    translation: Parlano prima di aver pensato
+    translator: Traduzione del progetto
+    source: de-eristica
+relations:
+  - to: kant
+    kind: RIPRESA
+    description: Accetta la distinzione tra fenomeni e cosa in sé, ma sostiene che possiamo intravedere la seconda dall'interno, come volontà.
+    sources: [sep-schopenhauer, iep-schopenhauer]
+  - to: hegel
+    kind: CRITICA
+    description: Lo attacca con violenza per tutta la vita, A Berlino cerca di sfidarlo e viene ignorato.
+    sources: [sep-schopenhauer, iep-schopenhauer]
+  - to: buddha
+    kind: CONFRONTO
+    description: Riconosce un'affinità con il buddhismo sulla vita segnata dal desiderio e dalla sofferenza, e sulla calma che nasce dal lasciarlo andare.
+    sources: [sep-schopenhauer]
+exercises:
+  - title: Nomina lo stratagemma
+    situation: |
+      Tu: «Dovremmo ridurre le riunioni del venerdì.» Lui: «Quindi secondo te non dovremmo mai parlarci!»
+    question: Quale trucco del catalogo è? Rispondi in due frasi, senza usarne un altro.
+    answer: |
+      È l'**allargamento**: la tua tesi viene gonfiata fino a diventare indifendibile. Il primo stratagemma dell'elenco.
+
+      Risposta: «Ho parlato del venerdì, non di tutte le riunioni. Su quella del venerdì, che cosa perderemmo?»
+
+      Riporti la tesi ai suoi confini e fai una domanda vera. Evita la tentazione di rispondere «sempre il solito esagerato»: sarebbe l'ultimo stratagemma, l'attacco alla persona.
+  - title: Il trucco che uso io
+    situation: |
+      Ripensa all'ultima discussione in cui ti sei accaldato, anche per una cosa piccola.
+    question: Quale di questi hai usato, cambiare argomento, esagerare la tesi dell'altro, citare un'autorità, alzare il tono? Che cosa volevi proteggere?
+    answer: |
+      Non c'è una risposta giusta, ma un segnale utile: di solito il trucco compare nel punto in cui il nostro argomento è **più debole**.
+
+      Prova a completare questa frase: «In quel momento avrei dovuto ammettere che…» Se la frase viene facile, hai trovato il punto.
+
+      Schopenhauer dà la colpa alla vanità. Spesso ci sono anche stanchezza o timore di perdere credito. Saperlo aiuta a dire, la volta dopo: «Su questo hai ragione, resta però quest'altro aspetto.»
+  - title: Quando non discutere
+    situation: |
+      Sotto un tuo commento in rete uno sconosciuto scrive: «Solo un idiota può pensarla così.»
+    question: Applica il consiglio finale di Schopenhauer. Come decidi se rispondere?
+    answer: |
+      Vale la pena discutere se l'altro sa ascoltare ragioni e può accettare di avere torto. L'insulto è un indizio contrario, non una prova.
+
+      Un tentativo a basso costo: una sola domanda, «Quale parte ti sembra sbagliata?» Se arriva un argomento, si può continuare. Se arriva un altro insulto, chiudi.
+
+      C'è un'eccezione: a volte si scrive per **chi legge**. In quel caso una risposta breve e con le fonti può essere utile anche se l'interlocutore non cambierà idea.

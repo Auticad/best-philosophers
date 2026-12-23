@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Best Philosophers",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "bestphilosophers",
+      "Username": "bestphilosophers",
+      "SSLMode": "prefer",
+      "Comment": "La password e' nel file secrets/db_password"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F0: fondamenta e avvio · Best Philosophers</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Best Philosophers</p>
+<h1>F0: fondamenta e avvio</h1>
+<p class="subtitle">Database con pgvector, accesso, pagina iniziale e tutto in Docker.</p>
+<p class="meta">22 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Con un doppio clic parte un'app in tre contenitori, raggiungibile solo dal tuo PC. Ci entri con una password, vedi lo stato di database e chiavi e i 42 filosofi scelti. In questa fase non parte nessuna chiamata a pagamento.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#avvio">Avviare l'app</a></li>
+<li><a href="#arch">Come è fatta</a></li>
+<li><a href="#db">Database</a></li>
+<li><a href="#sic">Accesso e chiavi</a></li>
+<li><a href="#prove">Che cosa è stato provato</a></li>
+<li><a href="#guai">Se qualcosa non va</a></li>
+</ol></nav>
+
+<h2 id="avvio">1. Avviare l'app</h2>
+<ol>
+<li>Apri Docker Desktop e attendi che sia pronto.</li>
+<li>Fai doppio clic su <code>Best-Philosophers.bat</code>. La prima volta scarica e compila tutto: servono alcuni minuti.</li>
+<li>Si apre <code>http://localhost:8095</code>. L'utente è <code>admin</code>, la password è nel file <code>secrets\admin_password</code>.</li>
+<li>Controlla il riquadro in alto: le due chiavi devono risultare presenti.</li>
+</ol>
+<h3>Gli stessi passi a mano</h3>
+<span class="label">PowerShell</span>
+<pre><code><span class="k">cd</span> C:\dev\best-philosophers
+.\scripts\init-secrets.ps1
+<span class="k">docker</span> compose up <span class="f">-d --build</span>   <span class="c"># accende</span>
+<span class="k">docker</span> compose stop            <span class="c"># spegne, i dati restano</span></code></pre>
+<div class="warn"><strong>Attenzione.</strong> <code>docker compose down -v</code> cancella anche il database.</div>
+
+<h2 id="arch">2. Come è fatta</h2>
+<pre><code>browser → frontend (nginx, porta 8095) → backend (Spring Boot) → postgres (pgvector)</code></pre>
+<table>
+<thead><tr><th>Contenitore</th><th>Compito</th></tr></thead>
+<tbody>
+<tr><td><code>frontend</code></td><td>Serve le pagine React e inoltra <code>/api</code>. La sua porta è aperta solo su <code>127.0.0.1</code>.</td></tr>
+<tr><td><code>backend</code></td><td>Accesso, stato dell'installazione, elenco dei filosofi.</td></tr>
+<tr><td><code>postgres</code></td><td>PostgreSQL 17 con pgvector. I dati stanno nel volume <code>pgdata</code>.</td></tr>
+<tr><td><code>pgadmin</code></td><td>Facoltativo: <code>docker compose --profile strumenti up -d</code>, poi <code>http://localhost:5055</code>.</td></tr>
+</tbody>
+</table>
+<p>La base viene da EMBEDDING, ridotta a ciò che serve adesso. Qdrant non c'è: per qualche migliaio di frammenti pgvector basta.</p>
+
+<h2 id="db">3. Database</h2>
+<p>Flyway applica i file SQL in ordine, una volta sola. Un file già applicato non si modifica: per cambiare lo schema se ne aggiunge uno nuovo.</p>
+<table>
+<thead><tr><th>File</th><th>Contenuto</th></tr></thead>
+<tbody>
+<tr><td><code>V1__fondamenta.sql</code></td><td>Estensione <code>vector</code> e tabella degli utenti.</td></tr>
+<tr><td><code>V2__filosofi_scelti.sql</code></td><td>8 gruppi e 42 filosofi. Per 9 le opere sono ancora protette.</td></tr>
+</tbody>
+</table>
+<span class="label">SQL</span>
+<pre><code><span class="k">SELECT</span> name <span class="k">FROM</span> philosopher
+<span class="k">WHERE</span> rights_protected <span class="k">ORDER BY</span> name;</code></pre>
+
+<h2 id="sic">4. Accesso e chiavi</h2>
+<ul>
+<li>La password è salvata come hash BCrypt. Dopo 5 errori l'accesso si blocca per 10 minuti.</li>
+<li>La sessione usa un cookie non leggibile dagli script e un token contro le richieste contraffatte (CSRF).</li>
+<li>Lo script copia le chiavi dalle variabili d'ambiente in <code>secrets\</code>, cartella esclusa da Git. Sono file in chiaro: non condividerla.</li>
+<li>L'interfaccia sa solo se una chiave c'è. Un test verifica che la chiave non compaia nella risposta sullo stato.</li>
+</ul>
+<h3>Passare a OpenAI dopo l'8 gennaio 2027</h3>
+<span class="label">.env</span>
+<pre><code><span class="v">CHAT_PROVIDER</span>=<span class="s">openai</span></code></pre>
+<p>Poi riavvia con <code>docker compose up -d</code>.</p>
+<div class="warn"><strong>I tetti non sono ancora attivi.</strong> I 3 € a settimana e le 20 domande al giorno sono impostati e visibili. Il blocco arriva con la chat, in F4.</div>
+
+<h2 id="prove">5. Che cosa è stato provato</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>7 test su HTTP reale con PostgreSQL 16 e pgvector 0.8.1</td><td>superati</td></tr>
+<tr><td>Errore di accesso, accesso, pagina iniziale e uscita in un browser</td><td>funzionano, anche con schermo stretto</td></tr>
+<tr><td>Compilazione dell'interfaccia e configurazione di Docker Compose</td><td>valide</td></tr>
+<tr><td>Costruzione dei contenitori e avvio con PostgreSQL 17</td><td><strong>da provare sul PC</strong></td></tr>
+<tr><td>Lanciatore <code>.bat</code> e script <code>init-secrets.ps1</code></td><td><strong>da provare sul PC</strong></td></tr>
+</tbody>
+</table>
+
+<h2 id="guai">6. Se qualcosa non va</h2>
+<table>
+<thead><tr><th>Sintomo</th><th>Rimedio</th></tr></thead>
+<tbody>
+<tr><td>Una chiave risulta mancante</td><td>Imposta la variabile d'ambiente, apri una finestra nuova, riesegui lo script e poi <code>docker compose up -d --force-recreate backend</code>.</td></tr>
+<tr><td>La porta 8095 è occupata</td><td>Scrivi <code>FRONTEND_PORT=8096</code> in <code>.env</code> e apri quell'indirizzo a mano.</td></tr>
+<tr><td>La password non funziona</td><td>Vale quella del primo avvio: cambiare il file dopo non cambia l'utente già creato.</td></tr>
+<tr><td>Altro errore</td><td>Leggi <code>docker compose logs backend --tail 50</code>.</td></tr>
+</tbody>
+</table>
+
+<h2>Prossimo passo</h2>
+<p>F1 definisce la scheda di un filosofo e ne riempie cinque. È il momento giusto per correggere il formato: farlo dopo costerebbe 42 revisioni.</p>
+</div>
+</body>
+</html>

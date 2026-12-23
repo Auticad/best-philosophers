@@ -1,0 +1,101 @@
+slug: foucault
+thesis: Ciò che sembra naturale ha una storia. Chiediti chi lo ha reso normale, e come.
+born: 15 ottobre 1926, Poitiers
+died: 25 giugno 1984, Parigi
+places: Poitiers, Parigi, Uppsala, Tunisi, Berkeley
+language: francese
+sections:
+  - kind: VITA
+    title: Uno storico dei sistemi di pensiero
+    sources: [sep-foucault, iep-foucault, eb-foucault]
+    body: |
+      Nasce a Poitiers in una famiglia di medici. Studia alla Scuola normale superiore di Parigi, filosofia e psicologia. Per alcuni anni lavora all'estero, in Svezia, Polonia e Germania, e raccoglie materiali negli archivi.
+
+      Il primo grande libro è una storia della follia. Con *Le parole e le cose*, nel 1966, diventa famoso. Nel 1969 è eletto al Collège de France, la più prestigiosa istituzione francese, dove sceglie per la sua cattedra un nome insolito: storia dei sistemi di pensiero.
+
+      Negli anni Settanta è molto attivo in politica. Fonda un gruppo che dà voce ai detenuti e raccoglie informazioni sulle carceri. Da lì nasce *Sorvegliare e punire*.
+
+      Alla fine della vita insegna spesso negli Stati Uniti e studia l'etica degli antichi. Muore a Parigi nel 1984, a cinquantasette anni.
+  - kind: LOGICA
+    title: Fare la storia dell'ovvio
+    sources: [sep-foucault, iep-foucault]
+    body: |
+      Il metodo di Foucault consiste nel prendere qualcosa di evidente, come la malattia mentale, la prigione o la sessualità, e mostrare che ha una **storia**. Se c'è stato un tempo in cui era diverso, potrà esserlo ancora.
+
+      Lo chiama prima archeologia. Ogni epoca ha regole implicite che stabiliscono che cosa si può dire e pensare, senza che chi parla se ne accorga. Poi, sulle orme di Nietzsche, lo chiama **genealogia**. Le istituzioni non nascono da un progetto unico e razionale. Spesso derivano da soluzioni casuali, conflitti, usi ripresi per scopi nuovi.
+
+      Il metodo apre possibilità. Ma dire che un'idea è nata in un certo momento non dimostra che sia falsa o ingiusta. Alcuni storici hanno inoltre contestato la scelta e l'uso dei documenti: anche questa storia va controllata.
+  - kind: PENSIERO
+    title: Il potere che produce
+    sources: [sep-foucault, iep-foucault]
+    body: |
+      Pensiamo al potere come a qualcuno che vieta. Per Foucault quello moderno agisce soprattutto in un altro modo: **osserva, misura, confronta, abitua**. Scuole, caserme, ospedali e fabbriche organizzano tempi e spazi e formano corpi docili e capaci.
+
+      L'immagine è il **panottico**, un carcere progettato da Bentham in cui ogni detenuto può essere visto senza sapere quando. Il risultato è che si controlla da solo.
+
+      Sapere e potere sono intrecciati. Classificare qualcuno come normale o anormale produce conoscenza e insieme effetti sulla sua vita. Dove c'è potere, però, c'è anche resistenza.
+
+      Negli ultimi anni studia la cura di sé e la *parrhesia*, il coraggio di dire la verità a proprio rischio. Molti gli chiesero in nome di quale valore criticasse. La risposta non fu mai del tutto chiara, ed è l'obiezione che ritorna più spesso.
+works:
+  - title: Storia della follia nell'età classica
+    originalTitle: Histoire de la folie à l'âge classique
+    dating: "1961"
+    summary: >-
+      Come è cambiato lo sguardo sulla follia dal Rinascimento all'Ottocento? Da presenza inquietante ma ammessa, il folle diventa un escluso da rinchiudere con poveri e oziosi, poi un malato da curare. Foucault contesta il racconto di un semplice progresso umanitario: la cura portò anche nuove forme di controllo. È un libro affascinante e discusso. Diversi storici ne hanno criticato le generalizzazioni, quindi conviene leggerlo insieme alle obiezioni.
+    sources: [sep-foucault, iep-foucault]
+  - title: Le parole e le cose
+    originalTitle: Les Mots et les Choses
+    dating: "1966"
+    summary: >-
+      Studia come, in tre epoche, sono cambiate le regole con cui si ordinano parole, esseri viventi e ricchezze. Rinascimento, età classica e modernità hanno ciascuno un proprio modo implicito di organizzare il sapere. L'uomo come oggetto delle scienze umane sarebbe un'invenzione recente, e potrebbe scomparire. Si apre con l'analisi di un quadro di Velázquez. È l'opera più difficile delle tre: conviene iniziare dalla prefazione, breve e brillante.
+    sources: [sep-foucault, iep-foucault]
+  - title: Sorvegliare e punire
+    originalTitle: Surveiller et punir
+    dating: "1975"
+    summary: >-
+      Comincia mettendo a confronto un supplizio pubblico del Settecento e l'orario di una casa di correzione di ottant'anni dopo. Abbiamo smesso di torturare per umanità? Foucault risponde che si è trovato un modo più efficace di controllare, attraverso la disciplina. Le tecniche del carcere si ritrovano nella scuola, nell'esercito, in fabbrica. È il suo libro più leggibile e il più utile oggi, per ragionare su valutazioni, telecamere e dati personali.
+    sources: [sep-foucault, iep-foucault, eb-foucault]
+relations:
+  - to: nietzsche
+    kind: RIPRESA
+    description: Ne riprende la genealogia, cioè la ricerca delle origini complesse e poco nobili di ciò che appare naturale.
+    sources: [sep-foucault, iep-foucault]
+  - to: socrate
+    kind: RIPRESA
+    description: Nelle ultime lezioni ne fa un esempio di parrhesia, il coraggio di dire la verità correndo un rischio.
+    sources: [sep-foucault]
+  - to: sartre
+    kind: CRITICA
+    description: Rifiuta di mettere il soggetto libero all'origine di tutto. Per lui anche il soggetto si forma dentro pratiche e saperi.
+    sources: [sep-foucault, sep-sartre]
+exercises:
+  - title: Chi l'ha reso normale?
+    situation: |
+      In azienda si lavora otto ore, dalle 9 alle 18, con un'ora di pausa. «È sempre stato così.»
+    question: Fai una piccola storia di questa regola. Che cosa puoi concluderne, e che cosa no?
+    answer: |
+      Domande: da quando, qui? Quale problema risolveva, per esempio la presenza contemporanea davanti alle macchine o il telefono da coprire? Chi ne ha discusso? Che cosa è cambiato da allora?
+
+      Puoi concludere che **non è naturale**, quindi si può cambiare. Non puoi concludere che sia sbagliata: forse funziona ancora benissimo.
+
+      La storia apre la possibilità. Per decidere servono altri argomenti: effetti, costi, preferenze di chi lavora.
+  - title: Il panottico in ufficio
+    situation: |
+      Un programma registra a caso alcuni schermi al giorno. I dipendenti sanno che esiste, non sanno quando.
+    question: Quale effetto produce anche quando è spento? Quali domande faresti prima di adottarlo?
+    answer: |
+      Ognuno si comporta come se fosse **sempre osservato**. Aumenta la prudenza visibile, e può diminuire ciò che non si vede: aiutare un collega, provare un'idea, segnalare un errore.
+
+      Domande: quale problema concreto risolve? Esiste un modo meno invasivo? Che cosa si misura davvero, il lavoro o l'apparenza del lavoro? Chi vede i dati e per quanto tempo? È lecito secondo le norme sul controllo a distanza?
+
+      L'ultima richiede un parere competente, non un'opinione.
+  - title: L'etichetta che lavora
+    situation: |
+      Un bambino viene definito «quello agitato». Dopo un anno tutti gli insegnanti lo descrivono così.
+    question: Come può un'etichetta produrre ciò che descrive? Come si può controllarla?
+    answer: |
+      Chi si aspetta agitazione la **nota** di più, la interrompe prima, registra solo quella. Il bambino riceve attenzione soprattutto quando si agita, e impara il ruolo. L'etichetta non è inventata, ma si rafforza da sola.
+
+      Controllo: descrivere comportamenti e momenti. «Si alza spesso nell'ultima ora, dopo pranzo no.» E segnare anche le volte in cui non succede.
+
+      Vale per «il cliente difficile» o «il collega polemico». Prova a togliere l'aggettivo e a raccontare tre episodi.

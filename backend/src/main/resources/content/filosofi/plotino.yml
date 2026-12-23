@@ -1,0 +1,103 @@
+slug: plotino
+thesis: Per capire ciò che è complesso, cerca il principio semplice che lo tiene unito.
+born: 204-205 circa, Egitto
+died: "270"
+places: Alessandria, Roma
+language: greco
+sections:
+  - kind: VITA
+    title: Dall'Egitto a Roma
+    sources: [sep-plotino, iep-plotino]
+    body: |
+      Nasce in Egitto. A ventotto anni si dedica alla filosofia e ad Alessandria cambia diversi maestri, finché trova Ammonio Sacca, con cui resta undici anni.
+
+      Vuole conoscere il pensiero dei persiani e degli indiani, perciò si unisce alla spedizione dell'imperatore Gordiano III. L'impresa fallisce quando l'imperatore viene ucciso, e Plotino si trasferisce a Roma. Lì insegna per molti anni.
+
+      Le lezioni partivano dalla lettura di altri autori e lasciavano spazio alle domande. L'allievo Porfirio raccolse i suoi scritti in sei gruppi di nove trattati, le *Enneadi*, e ne scrisse la biografia. L'ordine che leggiamo è quindi una scelta dell'editore, non dell'autore.
+
+      Dai suoi scritti si capisce che si rivolgeva a un gruppo ristretto, già abituato al suo modo di parlare e alla lettura di Platone e Aristotele. Per questo molti trattati sembrano iniziare a metà di una conversazione. Porfirio ci ha lasciato anche l'ordine cronologico, che permette di leggerli in un'altra sequenza.
+  - kind: LOGICA
+    title: Dividere e ricomporre
+    sources: [iep-plotino, sep-plotino]
+    body: |
+      Per Plotino la dialettica è la parte più preziosa della filosofia. Alterna due movimenti: **analisi**, che distingue gli elementi, e **sintesi**, che li riporta a un principio comune.
+
+      C'è però un limite. Il ragionamento procede separando: dice che una cosa è questo e non quello. Ciò che è assolutamente semplice sfugge a questo modo di conoscere, e ogni nome gli sta stretto. Plotino lo chiama Uno, ma avverte che anche la parola è inadeguata.
+
+      Si può non condividere la conclusione e tenere la lezione: alcune discussioni si bloccano perché usiamo le parole come se descrivessero fino in fondo ciò di cui parliamo.
+
+      Anche il suo modo di insegnare è istruttivo. Espone le opinioni di peripatetici, stoici, epicurei e gnostici, ne solleva i problemi e solo alla fine presenta la propria analisi. Le tesi altrui non sono un ostacolo da rimuovere: servono a far emergere la domanda giusta. Così molte pagine procedono per obiezioni e risposte.
+  - kind: PENSIERO
+    title: Dall'Uno alle cose
+    sources: [sep-plotino, iep-plotino]
+    body: |
+      La realtà ha livelli. In cima c'è l'Uno, fonte di tutto e privo di ogni mancanza. Da lui deriva l'Intelletto, che contiene le idee, e dall'Intelletto l'Anima, che ordina il mondo sensibile. Ogni livello dipende dal precedente e tende a tornarvi.
+
+      Il male non è una forza rivale del bene: è mancanza. La materia, da sola, non ha potere di causare. L'anima diventa malvagia quando si distrae dal bene.
+
+      Per questo critica gli gnostici, che disprezzavano il mondo come una prigione. Il mondo visibile è imperfetto, ma resta bello, perché riflette ciò da cui proviene.
+
+      Il sistema lascia aperta una domanda difficile. Se tutto deriva da un principio perfetto, da dove viene l'imperfezione? Plotino risponde che ogni passaggio comporta una distanza dalla fonte, come la luce che si indebolisce allontanandosi. L'immagine è efficace, ma un'immagine non è ancora una dimostrazione: è un buon esempio della differenza tra illustrare e provare.
+works:
+  - title: Sul bello
+    originalTitle: Enneadi, I, 6
+    summary: >-
+      Che cosa rende belle le cose? Plotino respinge la risposta più comune, la simmetria delle parti: anche un colore o una luce, che parti non hanno, possono essere belli. La bellezza viene dalla forma che dà unità alla materia. Dal corpo si sale alle azioni, alle conoscenze e all'anima. Il trattato si chiude con un'immagine famosa: lavorare su se stessi come lo scultore, togliendo ciò che è di troppo.
+    sources: [gr-enneadi, sep-plotino]
+  - title: Contro gli gnostici
+    originalTitle: Enneadi, II, 9
+    summary: >-
+      Una polemica contro chi considerava il mondo opera di un potere cattivo e il corpo una prigione. Plotino difende la bontà e la bellezza dell'universo visibile: i suoi difetti vanno compresi all'interno dell'ordine generale. Critica anche il disprezzo per il mondo come atteggiamento sterile. È interessante come esercizio di dibattito, perché gli avversari condividono con lui molte idee, e la discussione si concentra sulle conseguenze.
+    sources: [sep-plotino]
+  - title: Sul bene, o l'Uno
+    originalTitle: Enneadi, VI, 9
+    summary: >-
+      Ogni cosa esiste in quanto è una: un esercito, un coro, una casa smettono di essere tali se perdono l'unità. Da questa osservazione Plotino risale a un'unità prima, che non ha parti e non manca di nulla. Non la si può descrivere, perché ogni descrizione divide. Il testo mostra come si costruisce un argomento che procede dagli esempi al principio, e anche il punto in cui l'argomento cede il passo all'esperienza.
+    sources: [sep-plotino, iep-plotino]
+excerpts:
+  - locus: Enneadi, I, 6, 9
+    lang: greco
+    original: ἄναγε ἐπὶ σαυτὸν καὶ ἰδέ
+    translation: Torna a te stesso e guarda.
+    translator: Traduzione del progetto
+    source: gr-enneadi
+  - locus: Enneadi, I, 6, 9
+    lang: greco
+    original: ἀφαίρει ὅσα περιττὰ καὶ ἀπεύθυνε ὅσα σκολιά
+    translation: Togli ciò che è superfluo e raddrizza ciò che è storto.
+    translator: Traduzione del progetto
+    source: gr-enneadi
+relations:
+  - to: platone
+    kind: RIPRESA
+    description: Considera Platone la massima autorità e ne rilegge i dialoghi in un sistema nuovo, da cui nascerà il neoplatonismo.
+    sources: [iep-plotino]
+exercises:
+  - title: Togliere invece di aggiungere
+    situation: |
+      Un modulo online ha 22 campi e pochi lo completano. Il gruppo propone di aggiungere una guida, un video e un premio.
+    question: Applica l'immagine dello scultore. Che cosa fai per prima cosa?
+    answer: |
+      Chiedi che cosa si può **togliere**. Per ogni campo: quale decisione prendiamo con questo dato? Se nessuna, va eliminato.
+
+      Tendiamo a cercare soluzioni che aggiungono e a trascurare quelle che sottraggono. Attenzione all'eccesso opposto: alcuni campi noiosi servono per legge o per evitare errori. Togliere richiede una ragione, come aggiungere.
+  - title: Solo un gruppo sulla carta
+    situation: |
+      Un reparto ha otto persone competenti. Le consegne sono in ritardo e ognuno dà la colpa agli altri.
+    question: Che cosa manca? Usa l'idea che una cosa esiste in quanto è una.
+    answer: |
+      Ci sono le parti, manca ciò che le rende **un** gruppo: un obiettivo comune, un modo di decidere, responsabilità chiare. Aggiungere una nona persona brava non lo creerebbe.
+
+      Prova con una domanda: «Se chiedo a ciascuno qual è la priorità della settimana, ottengo la stessa risposta?»
+
+      Pensare che un insieme sia buono perché lo sono i singoli è la **fallacia di composizione**.
+  - title: Il mondo va tutto male
+    situation: |
+      «Ci sono guerre, ingiustizie e malattie. Quindi il mondo è marcio e impegnarsi è inutile.»
+    question: Prepara la risposta di Plotino agli gnostici, poi la replica più seria del tuo avversario.
+    answer: |
+      **Risposta:** dai difetti di alcune parti non segue che il tutto sia cattivo. Riconosciamo il male proprio perché abbiamo un'idea di bene, e quell'idea dà un motivo per agire.
+
+      **Replica:** dire che il male è solo mancanza rischia di minimizzarlo. Per chi soffre, l'ordine generale non è una consolazione.
+
+      **Un punto comune:** «impegnarsi è inutile» non segue da nessuna delle due posizioni. Va mostrato a parte, e basta un caso in cui l'impegno ha cambiato qualcosa per metterlo in dubbio.

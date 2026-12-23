@@ -1,0 +1,95 @@
+slug: heidegger
+thesis: Spesso pensi e scegli come «si» fa. Accorgertene è l'inizio di una scelta tua.
+born: 26 settembre 1889, Messkirch
+died: "1976"
+places: Messkirch, Friburgo, Marburgo
+language: tedesco
+sections:
+  - kind: VITA
+    title: Il pensatore e la colpa
+    sources: [sep-heidegger, iep-heidegger]
+    body: |
+      Nasce in una cittadina della Germania meridionale, figlio di un bottaio che era anche sagrestano. Inizia studi di teologia e passa alla filosofia. Nel 1919 diventa assistente di Husserl a Friburgo.
+
+      Nel 1927 pubblica *Essere e tempo*, che lo rende uno dei filosofi più influenti del secolo. L'anno dopo prende la cattedra di Husserl.
+
+      Nel 1933 aderisce al partito nazista e diventa rettore dell'università, collaborando ad allinearla al regime. Lascia l'incarico dopo circa un anno, ma non l'iscrizione. Alla fine della guerra gli viene vietato di insegnare per alcuni anni.
+
+      I *Quaderni neri*, pubblicati dal 2014, documentano anche un antisemitismo esplicito. Heidegger non diede mai una spiegazione pubblica adeguata. Quanto la politica tocchi la sua filosofia è una questione aperta e aspra. Muore nel 1976.
+  - kind: LOGICA
+    title: Interrogare i presupposti
+    sources: [sep-heidegger, iep-heidegger]
+    body: |
+      Heidegger non scrive una logica nel senso abituale. Critica anzi l'idea che la verità stia prima di tutto nelle frasi. Perché una frase possa essere vera, qualcosa deve già essersi mostrato.
+
+      Il suo metodo è **interpretare**. Capiamo sempre a partire da attese che abbiamo già: ci avviciniamo a un testo o a una persona con un'idea, e quell'idea guida ciò che notiamo. È un circolo, ma non per forza un errore. Diventa vizioso solo se non lasciamo mai che la cosa corregga l'attesa.
+
+      La lezione pratica è rendere espliciti i presupposti invece di fingere di non averne.
+
+      Il limite è serio. Il linguaggio di Heidegger è spesso oscuro, e ciò rende difficile dire quando una sua tesi sarebbe sbagliata. I filosofi analitici, a cominciare da Carnap, lo accusarono di usare parole senza un significato controllabile.
+  - kind: PENSIERO
+    title: Essere nel mondo
+    sources: [sep-heidegger, iep-heidegger]
+    body: |
+      Che cosa significa «essere»? Per rispondere Heidegger parte dall'unico ente che se lo chiede: noi. L'essere umano non è una mente chiusa che poi incontra le cose. È già **nel mondo**, impegnato a fare qualcosa. Un martello, mentre lo usiamo, quasi non lo notiamo. Diventa un oggetto da osservare quando si rompe.
+
+      Nella vita di ogni giorno facciamo come **si** fa, pensiamo come si pensa. Questo «si» anonimo ci orienta e insieme ci toglie il peso di decidere. L'esistenza è autentica quando ci riprendiamo la responsabilità delle nostre possibilità, sapendo che il tempo è limitato.
+
+      Più tardi riflette sulla tecnica. Il pericolo non sono le macchine: è guardare ogni cosa, persone comprese, come una risorsa da impiegare.
+
+      Chi legge può usare queste idee e chiedersi, insieme, perché chi le ha scritte seguì la folla nel momento peggiore.
+works:
+  - title: Essere e tempo
+    originalTitle: Sein und Zeit
+    dating: "1927"
+    summary: >-
+      L'opera principale, rimasta incompiuta. Analizza l'esistenza quotidiana: l'uso degli strumenti, il rapporto con gli altri, la chiacchiera, l'angoscia, la finitezza, il tempo. L'idea guida è che la filosofia abbia dimenticato la domanda sull'essere. Heidegger conia molti termini nuovi, e questo rende la lettura faticosa. Le pagine sul martello e quelle sul «si» sono le più accessibili. Serve una guida accanto, meglio se di un autore non devoto.
+    sources: [sep-heidegger, iep-heidegger]
+  - title: Che cos'è metafisica?
+    originalTitle: Was ist Metaphysik?
+    dating: "1929"
+    summary: >-
+      La lezione con cui prende la cattedra di Friburgo. La scienza studia ciò che è, e nient'altro. Heidegger si ferma su quel «nient'altro» e chiede del nulla, che secondo lui si manifesta nell'angoscia, quando tutto perde importanza. Il testo è breve e divenne il bersaglio dei filosofi vicini alla scienza, che vi videro un errore di grammatica scambiato per profondità. È istruttivo leggere insieme la lezione e la critica.
+    sources: [sep-heidegger, iep-heidegger]
+  - title: La questione della tecnica
+    originalTitle: Die Frage nach der Technik
+    dating: "1953"
+    summary: >-
+      Una conferenza del dopoguerra. La tecnica non è solo un insieme di mezzi: è un modo in cui il mondo ci appare. Nell'epoca moderna tutto diventa riserva disponibile: il fiume è energia, il bosco è legname, le persone sono risorse umane. Heidegger non propone di tornare indietro. Invita ad accorgersi di questo sguardo e a cercarne altri, per esempio nell'arte. È il suo scritto tardo più discusso, e uno dei più leggibili.
+    sources: [sep-heidegger, iep-heidegger]
+relations:
+  - to: husserl
+    kind: ALLIEVO
+    description: Ne è assistente e gli dedica Essere e tempo, ma sostituisce la coscienza con l'esistenza concreta. Il rapporto si rompe negli anni successivi.
+    sources: [sep-heidegger, iep-heidegger]
+exercises:
+  - title: Chi è «si»?
+    situation: |
+      «Alla mia età si deve avere una casa di proprietà.»
+    question: Riscrivi la frase con un soggetto preciso. Che cosa cambia?
+    answer: |
+      «I miei genitori pensano che dovrei comprare casa.» Oppure: «Io vorrei una casa, perché mi darebbe sicurezza.» Sono frasi diverse.
+
+      Il «si» nasconde **chi** parla e **perché**. Dargli un nome non decide che cosa fare: magari comprare è la scelta giusta. Ma ora puoi valutare le ragioni.
+
+      Esercizio di una settimana: annota ogni «si fa», «si dice», «non si può» che usi o ascolti. Per ciascuno, chiedi chi lo ha stabilito.
+  - title: Il martello che si rompe
+    situation: |
+      Il programma che usi da anni smette di funzionare per un giorno. Solo allora scopri quante attività ne dipendono.
+    question: Che cosa ti insegna il guasto? Come ottenere la stessa conoscenza senza aspettarlo?
+    answer: |
+      Finché funziona, uno strumento è **invisibile**. Il guasto mostra la rete a cui appartiene: chi inserisce i dati, chi li aspetta, quale cliente resta fermo.
+
+      Si può provocare il guasto in modo controllato: una simulazione, mezza giornata senza quel programma, con carta e telefono.
+
+      Vale anche per le persone: chi, se si assentasse per due settimane, fermerebbe tutto? Meglio saperlo prima. E ringraziarlo.
+  - title: L'autore e l'opera
+    situation: |
+      «Heidegger era nazista, quindi quello che ha scritto è falso.» «La sua vita privata non c'entra niente con le idee.»
+    question: Che cosa non va in ciascuna frase? Costruisci una posizione migliore.
+    answer: |
+      La prima è un **attacco alla persona**: la verità di una tesi non dipende da chi la dice. La seconda esclude in partenza una domanda legittima: alcune idee potrebbero contenere, o favorire, quella scelta politica.
+
+      Posizione migliore: si valuta ogni tesi per le sue ragioni, e si controlla se il legame con la politica è nei testi, dove, con quali conseguenze.
+
+      C'è poi una terza questione, diversa: quanto spazio e quale onore dare a un autore. È una scelta morale, e la logica da sola non la risolve.

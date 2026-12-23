@@ -1,0 +1,108 @@
+slug: seneca
+thesis: L'ira nasce da un giudizio a cui diamo l'assenso. Per questo possiamo fermarla prima.
+born: 1 a.C. circa, Cordova
+died: 65 d.C.
+places: Roma, Corsica
+language: latino
+sections:
+  - kind: VITA
+    title: Un filosofo a corte
+    sources: [sep-seneca, iep-seneca]
+    body: |
+      Nasce a Cordova, in Spagna, e studia retorica e filosofia a Roma. Nel 41 viene accusato di adulterio con una sorella di Caligola ed esiliato in Corsica. Rientra a Roma nel 49.
+
+      È precettore del giovane Nerone e, dal 54, suo consigliere. Chiede più volte di potersi ritirare. Nel 65 è accusato di aver preso parte alla congiura di Pisone e costretto a togliersi la vita.
+
+      Le *Lettere a Lucilio* e le *Questioni naturali* appartengono agli ultimi anni, tra il 62 e il 65.
+
+      Il contrasto tra i suoi scritti e la vicinanza a Nerone spinge spesso a leggerli come confessioni. Non sono autobiografia: Seneca costruisce un personaggio letterario e parla in modo da far riflettere chi legge sulla propria vita.
+
+      Anche le date delle opere sono in gran parte incerte. Tra i saggi morali, solo *Sulla clemenza*, rivolto a Nerone all'inizio del regno, si colloca con una certa sicurezza nel 55 o 56.
+  - kind: LOGICA
+    title: Dall'impressione all'assenso
+    sources: [sep-seneca]
+    body: |
+      Seneca conosce la logica stoica ma le dedica poco spazio: gli interessa se serve a vivere meglio, e guarda con sufficienza ai sillogismi dei dialettici.
+
+      Usa però uno schema stoico molto utile. Prima arriva un'**impressione**, per esempio «mi ha fatto un torto». Poi viene l'**assenso**, cioè il momento in cui la accettiamo come vera. Solo dopo segue l'impulso ad agire.
+
+      Le prime reazioni del corpo e dell'animo non dipendono da noi. L'assenso sì. Tra i due c'è lo spazio per esaminare il giudizio.
+
+      L'ira mostra bene lo schema, perché contiene più giudizi. Il primo è «ho subito un torto». Il secondo è «è giusto che mi vendichi». L'emozione vera e propria comincia quando accettiamo il secondo.
+
+      Ne segue un'indicazione pratica: invece di trattenere la collera già esplosa, conviene mettere in dubbio i giudizi che la preparano.
+  - kind: PENSIERO
+    title: Le emozioni non si moderano, si sostituiscono
+    sources: [sep-seneca]
+    body: |
+      Per Seneca un'ira «moderata» ha poco senso, come una follia moderata. L'ira è già un errore di giudizio e va sostituita con una risposta ragionata: si può difendere qualcuno perché è giusto, non perché si è furiosi.
+
+      La filosofia diventa così un esercizio quotidiano. Nel trattato *Sull'ira* racconta di esaminare ogni sera la propria giornata.
+
+      Sostituire le emozioni non significa diventare insensibili. Il saggio stoico conserva reazioni ragionevoli: la cautela al posto della paura, la gioia al posto del piacere, una volontà ben diretta al posto del desiderio.
+
+      La posizione ha un avversario serio. Per la tradizione aristotelica esistono emozioni giuste e misurate, e davanti a un crimine l'indignazione sarebbe una di queste. Seneca replica che bisogna agire, ma perché è appropriato.
+works:
+  - title: Sull'ira
+    originalTitle: De ira
+    summary: >-
+      Tre libri rivolti a chi vuole liberarsi della collera. Seneca la descrive come un desiderio di vendetta e distingue il primo moto involontario dall'ira vera, che comincia quando diamo l'assenso all'idea di vendicarci. Poi risponde a chi la considera utile, per esempio in guerra o nel punire: si può agire con fermezza senza provarla. La parte finale è pratica, con consigli per prevenirla e il racconto dell'esame di coscienza serale.
+    sources: [sep-seneca]
+  - title: La brevità della vita
+    originalTitle: De brevitate vitae
+    summary: >-
+      È indirizzato a Paolino. La tesi arriva subito: la vita è abbastanza lunga, siamo noi a sprecarla. Seguono ritratti di persone sempre occupate, che difendono con cura il patrimonio e cedono il tempo a chiunque lo chieda. Seneca propone un bilancio: quanti anni sono andati a creditori, clienti, liti e obblighi? Solo chi si dedica alla sapienza, conclude, possiede davvero il proprio tempo. È breve e diretta, un buon punto da cui iniziare.
+    sources: [la-brevita]
+  - title: Lettere a Lucilio
+    originalTitle: Ad Lucilium epistulae morales
+    dating: 62-65
+    summary: >-
+      Raccolta di lettere morali degli ultimi anni. Partono spesso da un fatto quotidiano, come un viaggio, un rumore o una malattia, e arrivano a una questione generale: come scegliere gli amici, come affrontare la paura, che cosa sia davvero un bene. Seneca si presenta come uno che sta ancora imparando. In alcune lettere discute anche il valore dei sillogismi stoici per la vita morale. Si possono leggere una alla volta, senza un ordine obbligato.
+    sources: [sep-seneca]
+excerpts:
+  - locus: La brevità della vita, 1, 3
+    lang: latino
+    original: Non exiguum temporis habemus, sed multum perdidimus.
+    translation: Non abbiamo poco tempo, ma ne abbiamo perduto molto.
+    translator: Traduzione del progetto
+    source: la-brevita
+  - locus: La brevità della vita, 3, 1
+    lang: latino
+    original: nemo inuenitur qui pecuniam suam diuidere uelit, uitam unusquisque quam multis distribuit!
+    translation: Non si trova nessuno disposto a spartire il proprio denaro, ma a quanti ciascuno distribuisce la propria vita!
+    translator: Traduzione del progetto
+    source: la-brevita
+relations:
+  - to: epicuro
+    kind: CONFRONTO
+    description: Entrambi usano lo studio della natura contro la paura. Per gli epicurei gli dèi non si occupano di noi, mentre il dio stoico di Seneca si cura delle vicende umane.
+    sources: [sep-seneca]
+  - to: foucault
+    kind: RIPRESA
+    description: Le letture di Foucault hanno portato molti interpreti moderni a vedere in Seneca una pratica di cura e formazione di sé.
+    sources: [sep-seneca]
+exercises:
+  - title: La mail senza saluti
+    situation: |
+      Un collega ti scrive: «Il file è sbagliato. Rifallo.» Senti salire l'irritazione e inizi a rispondere a tono.
+    question: Separa il fatto, l'impressione e il punto in cui stai dando l'assenso.
+    answer: |
+      **Fatto:** due frasi brevi e una richiesta. **Impressione:** «mi manca di rispetto». **Assenso:** quando tratti l'impressione come un fatto e scegli la risposta su quella base.
+
+      Prima di accettarla, cerca spiegazioni alternative: ha fretta, scrive così a tutti, il file è davvero sbagliato. Puoi chiarire il tono, ma dopo aver verificato, non prima.
+  - title: Il bilancio del tempo
+    situation: |
+      Rifiuti un abbonamento da 15 euro al mese perché è uno spreco. Nella stessa settimana accetti tre riunioni inutili da un'ora.
+    question: Quale incoerenza farebbe notare Seneca, e come la useresti per decidere?
+    answer: |
+      Il denaro ha un prezzo visibile, il tempo no, quindi lo cediamo senza contarlo. Rendi confrontabili le due cose: attribuisci un valore a un'ora e chiediti se pagheresti quella cifra per partecipare. Se la risposta è no, serve un motivo diverso per accettare.
+  - title: La rabbia che cambia le cose
+    situation: |
+      In un dibattito qualcuno afferma: «Senza rabbia non ci sarebbe mai stato un cambiamento. Chi resta calmo, in fondo, accetta l'ingiustizia.»
+    question: Costruisci l'obiezione di Seneca, poi la replica più forte che le si può opporre.
+    answer: |
+      **Obiezione:** la frase confonde il motivo con l'emozione. Si può reagire a un'ingiustizia perché è giusto farlo, e con più lucidità. «Chi è calmo accetta» è un **falso dilemma**: esclude chi agisce senza collera.
+
+      **Replica:** la rabbia segnala un torto e dà energia a chi altrimenti rinuncerebbe. Un giudizio corretto ma freddo può restare senza conseguenze.
+
+      **Dove si decide:** la domanda diventa se la rabbia migliora o peggiora le scelte di chi la prova. Qui servono casi concreti, non slogan.

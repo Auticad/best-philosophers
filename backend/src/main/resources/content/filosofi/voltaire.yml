@@ -1,0 +1,116 @@
+slug: voltaire
+thesis: Diffida di chi è troppo sicuro, soprattutto quando può farti del male.
+born: 21 novembre 1694, Parigi
+died: 30 maggio 1778, Parigi
+places: Parigi, Londra, Cirey, Berlino, Ferney
+language: francese
+sections:
+  - kind: VITA
+    title: Una penna pericolosa
+    sources: [sep-voltaire, eb-voltaire]
+    body: |
+      Si chiama François-Marie Arouet, Voltaire è il nome che si sceglie. Nasce a Parigi in una famiglia agiata e diventa presto famoso per il teatro e per la lingua tagliente. Nel 1717 i suoi versi satirici gli costano quasi un anno alla Bastiglia.
+
+      Dopo un litigio con un nobile potente deve partire per l'Inghilterra. Ci resta fino al 1729 circa e scopre Newton, Locke e una società più tollerante. Le *Lettere filosofiche* che ne ricava fanno scandalo.
+
+      Si rifugia a Cirey con Émilie du Châtelet, scienziata e traduttrice di Newton, e lavorano insieme per quindici anni. Dopo la morte di lei passa un periodo alla corte di Federico II di Prussia.
+
+      Dal 1759 vive a Ferney, vicino al confine svizzero. Da lì combatte le ingiustizie, a cominciare dal caso Calas. Rientra a Parigi nel 1778, accolto in trionfo, e muore poco dopo.
+  - kind: LOGICA
+    title: Dubbio, fatti e ironia
+    sources: [sep-voltaire, eb-voltaire, fr-candide]
+    body: |
+      Voltaire non costruisce un sistema, e lo fa apposta. Dai pensatori inglesi impara a partire dai fatti e a riconoscere ciò che non sappiamo. Ammettere un limite gli sembra più onesto che inventare una spiegazione.
+
+      La sua arma è l'**ironia**. Prende una tesi, la fa sostenere da un personaggio e la mette a confronto con la realtà. In *Candido* il maestro Pangloss ripete che tutto va per il meglio, mentre attorno a lui succedono guerre, naufragi e terremoti.
+
+      Un bersaglio frequente è il ragionamento all'indietro: i nasi sono fatti per portare gli occhiali, e infatti abbiamo gli occhiali. È uno scambio tra **effetto e scopo**.
+
+      La satira ha però un difetto. Fa sembrare confutata una tesi che è stata solo ridicolizzata. Pangloss è una caricatura: chi vuole criticare Leibniz deve affrontare la versione seria.
+  - kind: PENSIERO
+    title: Tolleranza e azione
+    sources: [sep-voltaire, eb-voltaire, fr-tolleranza, st-voltaire-ebrei]
+    body: |
+      La battaglia principale di Voltaire è contro il fanatismo. Chi è certo di possedere la verità assoluta finisce per sentirsi autorizzato a perseguitare. Siamo tutti soggetti a sbagliare, e questo è il motivo per sopportarci a vicenda.
+
+      Critica le chiese, non l'idea di Dio. È vicino al deismo: l'ordine della natura fa pensare a un'intelligenza, ma riti e dogmi sono opera umana.
+
+      Un'altra convinzione è che le idee debbano servire. Per il filosofo pensare significa anche intervenire: scrivere lettere, raccogliere prove, muovere l'opinione pubblica.
+
+      Non mancano le ombre. Nei suoi scritti ci sono frasi offensive verso gli ebrei accanto ad altre di simpatia, e gli studiosi ne discutono ancora. Anche la fiducia nei sovrani illuminati fu spesso mal riposta. Si può usare la sua lezione anche contro di lui, che è un buon segno per la lezione.
+works:
+  - title: Candido, o l'ottimismo
+    originalTitle: Candide, ou l'Optimisme
+    dating: "1759"
+    summary: >-
+      Un racconto breve e velocissimo. Candido, ragazzo ingenuo, ha imparato da Pangloss che viviamo nel migliore dei mondi. Cacciato dal castello, attraversa guerre, il terremoto di Lisbona, l'Inquisizione, le colonie americane. Ogni capitolo smentisce la teoria, e Pangloss la ripete lo stesso. Alla fine il gruppo si stabilisce in una piccola fattoria e smette di discutere per lavorare. Si legge in poche ore. Il finale è volutamente aperto: saggezza pratica o rinuncia?
+    sources: [sep-voltaire, eb-voltaire, fr-candide]
+  - title: Trattato sulla tolleranza
+    originalTitle: Traité sur la tolérance
+    dating: "1763"
+    summary: >-
+      Scritto per il caso di Jean Calas, mercante protestante giustiziato a Tolosa nel 1762 con l'accusa di aver ucciso il figlio perché voleva farsi cattolico. Voltaire racconta i fatti, mostra quanto l'accusa fosse improbabile e passa alla questione generale: l'intolleranza è mai un diritto? Esamina Greci, Romani, Vangelo. La sentenza fu annullata e la famiglia riabilitata. È un esempio di come un caso concreto, documentato bene, possa sostenere un principio.
+    sources: [sep-voltaire, eb-voltaire, fr-tolleranza]
+  - title: Lettere filosofiche
+    originalTitle: Lettres philosophiques
+    dating: "1734"
+    summary: >-
+      Venticinque lettere nate dal soggiorno inglese. Parlano di religioni che convivono, commercio, istituzioni politiche, e presentano ai francesi Locke e Newton. Descrivendo l'Inghilterra Voltaire critica la Francia, senza bisogno di dirlo. L'ultima è un attacco ai *Pensieri* di Pascal. Il libro fu condannato e l'autore dovette fuggire da Parigi. Brevi e leggibili anche separatamente, mostrano la forza del confronto come strumento critico.
+    sources: [sep-voltaire, eb-voltaire]
+excerpts:
+  - locus: Candido, XXX
+    lang: francese
+    original: Cela est bien dit, répondit Candide, mais il faut cultiver notre jardin
+    translation: «Ben detto», rispose Candido, «ma dobbiamo coltivare il nostro giardino»
+    translator: Traduzione del progetto
+    source: fr-candide
+  - locus: Trattato sulla tolleranza, VI
+    lang: francese
+    original: Le droit de l'Intolérance est donc absurde & barbare; c'est le droit des tigres
+    translation: Il diritto all'intolleranza è dunque assurdo e barbaro, è il diritto delle tigri
+    translator: Traduzione del progetto
+    source: fr-tolleranza
+relations:
+  - to: leibniz
+    kind: CRITICA
+    description: In Candido mette in ridicolo l'idea del migliore dei mondi possibili, mostrandola a confronto con guerre e catastrofi.
+    sources: [eb-voltaire, fr-candide]
+  - to: locke
+    kind: RIPRESA
+    description: Lo presenta ai lettori francesi nelle Lettere filosofiche e ne adotta la prudenza sui limiti della conoscenza.
+    sources: [sep-voltaire, eb-voltaire]
+  - to: pascal
+    kind: CRITICA
+    description: Chiude le Lettere filosofiche contestandone la visione tragica dell'uomo e difendendo la ricerca della felicità in questa vita.
+    sources: [eb-voltaire]
+exercises:
+  - title: Tutto è andato per il meglio
+    situation: |
+      «Meno male che ho perso quel lavoro: altrimenti non avrei mai trovato questo. Tutto succede per una ragione.»
+    question: Dov'è il ragionamento di Pangloss? Che cosa si può salvare?
+    answer: |
+      Si parte dal buon risultato e lo si trasforma nello **scopo** di ciò che è venuto prima. Ma perdere il lavoro avrebbe potuto portare anche a esiti peggiori, e a molti succede.
+
+      È una forma di **selezione**: raccontano così la storia quelli a cui è andata bene.
+
+      Si salva una frase più modesta e più utile: «Da una perdita ho saputo ricavare un'opportunità.» Mette il merito sull'azione, non sul destino, e non dice a chi sta soffrendo che è per il suo bene.
+  - title: Ridere non è confutare
+    situation: |
+      In un dibattito sull'orario ridotto, uno dice: «Certo, e poi lavoreremo zero ore e pioveranno soldi!» Il pubblico ride.
+    question: La tesi è stata confutata? Come rispondi senza offenderti?
+    answer: |
+      No. Ha attaccato una versione esagerata: è un **uomo di paglia** con una spinta comica.
+
+      Risposta: «Bella battuta. La proposta però è passare da 40 a 36 ore, con verifica dopo sei mesi. Su questo, qual è l'obiezione?» Riconosci la battuta, riporti la tesi reale, passi la parola.
+
+      L'ironia è lecita quando mostra una conseguenza vera della tesi. Prova così: togli la battuta e guarda se resta un argomento.
+  - title: Il caso concreto
+    situation: |
+      Vuoi convincere il condominio a installare una rampa. Puoi parlare del diritto all'accessibilità o raccontare della signora del terzo piano, che non esce da un mese.
+    question: Quale strada scegli, e quale rischio ha ciascuna?
+    answer: |
+      **Solo il principio:** tutti d'accordo e nessuno si muove. **Solo il caso:** qualcuno risponde «le portiamo noi la spesa», e il problema generale resta.
+
+      Voltaire li unisce: un caso documentato, poi la regola che ne segue. «La signora non esce da un mese. Nei prossimi anni capiterà ad altri di noi. La rampa costa tanto.»
+
+      Due cautele: chiedi il permesso prima di raccontare la storia di qualcuno, e verifica i fatti. Un dettaglio falso farebbe cadere anche il principio.

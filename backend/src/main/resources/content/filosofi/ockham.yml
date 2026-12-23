@@ -1,0 +1,108 @@
+slug: ockham
+thesis: Non ammettere più cose di quante ne richiedano ragione, esperienza o un'autorità infallibile.
+born: 1287 circa, Ockham (Surrey)
+died: 1347
+places: Londra, Oxford, Avignone, Monaco di Baviera
+language: latino
+sections:
+  - kind: VITA
+    title: Il francescano che accusò un papa
+    sources: [sep-ockham, iep-ockham]
+    body: |
+      Entra da bambino nell'ordine francescano e studia a Londra e a Oxford, senza arrivare al titolo di maestro in teologia. Da qui il soprannome *Venerabilis Inceptor*, il «venerabile principiante».
+
+      Nel 1324, o nel 1323 secondo un'altra ricostruzione, è convocato alla corte papale di Avignone per rispondere di un'accusa di eresia. Le sue tesi non furono mai condannate ufficialmente. Lì studia la disputa sulla povertà degli apostoli e conclude che eretico è papa Giovanni XXII, perché insiste nell'errore anche dopo che gli è stato mostrato.
+
+      Nel maggio 1328 fugge con altri francescani, viene scomunicato e trova protezione presso Ludovico il Bavaro. Muore nel 1347, anche se alcuni studiosi ammettono una data fino al 1349.
+
+      A Londra vive accanto a Walter Chatton e Adam Wodeham, critici severi delle sue tesi, e in quel confronto scrive molte delle opere filosofiche più importanti. Ad Avignone continua a lavorare con una certa libertà.
+
+      Dopo la fuga cambia tutto: scrive soltanto di politica, e tra i temi c'è il potere del papa.
+  - kind: LOGICA
+    title: Che cosa sta al posto di una parola
+    sources: [sep-ockham]
+    body: |
+      Per Ockham la logica è lo strumento più utile di tutte le arti, e si affina usandolo. La sua teoria della *supposizione* chiede a che cosa si riferisce un termine dentro una frase:
+
+      - «Ogni cane è un mammifero»: *cane* sta per i cani.
+      - «Cane è una specie»: *cane* sta per un concetto.
+      - «Cane ha quattro lettere»: *cane* sta per la parola stessa.
+
+      Molti equivoci nascono dal passare da un uso all'altro senza accorgersene.
+
+      La stessa teoria chiarisce quando si può passare dal generale al particolare. Da «ogni cane è un mammifero» si può scendere ai singoli: Fido è un mammifero, Rex è un mammifero, e così via. Il percorso inverso non è lecito: da «Fido è un mammifero» non segue che lo siano tutti i cani.
+
+      Ockham è anche il primo a sviluppare con un certo dettaglio l'idea di un *linguaggio mentale*, fatto di concetti, distinto dalle parole dette e scritte.
+  - kind: PENSIERO
+    title: Il rasoio, senza caricature
+    sources: [sep-ockham]
+    body: |
+      La frase «non moltiplicare gli enti oltre il necessario» **non si trova nei suoi testi**, anche se l'idea è sua. Il principio non dice che la spiegazione più semplice è vera. Dice di non ammettere un'entità in più senza una buona ragione.
+
+      Le ragioni che accetta sono tre: il ragionamento da premesse evidenti, l'esperienza e un'autorità infallibile, che per lui è la Scrittura. Se una di queste c'è, l'ipotesi più ricca va preferita.
+
+      È noto anche per il nominalismo: esistono solo cose singole. «Gatto» è un concetto che vale per molti gatti, non una realtà ulteriore.
+
+      Contro chi crede che gli universali esistano fuori dalla mente, però, non usa il rasoio. Sostiene qualcosa di più forte: le teorie realiste del suo tempo sono incoerenti.
+
+      La distinzione è istruttiva. Un conto è dire «non ci sono buone ragioni per ammetterlo», un altro è dire «è impossibile». Nel primo caso si sospende l'assenso, nel secondo si afferma una tesi, che va dimostrata.
+works:
+  - title: Somma di logica
+    originalTitle: Summa logicae
+    dating: 1323-1325 circa
+    summary: >-
+      È la sua opera logica maggiore, in tre libri: i termini, le proposizioni, gli argomenti. Il primo contiene le idee più originali: come una parola significa, che cosa sta a indicare in una frase, perché gli universali sono segni e non cose. Il terzo tratta sillogismi, dimostrazione, conseguenze e fallacie. Ockham chiarisce i termini prima di discutere le tesi, e molti problemi si rivelano nati da un uso confuso delle parole. Il testo è tecnico, ma ben ordinato.
+    sources: [sep-ockham]
+  - title: Quodlibeta
+    originalTitle: Quodlibeta septem
+    dating: dispute del 1322-1324, riviste nel 1324-1325
+    summary: >-
+      Raccoglie dispute pubbliche tenute a Londra e riviste ad Avignone. Il titolo richiama una pratica universitaria: si potevano porre questioni su qualunque argomento. Le domande spaziano dalla teologia alla conoscenza, fino alla natura dei concetti. Ogni questione segue uno schema fisso: argomenti contrari, tesi, prove, risposte alle obiezioni. È una palestra di dibattito, perché l'avversario viene ascoltato per primo. Qui Ockham espone anche la teoria matura dei concetti come atti della mente.
+    sources: [sep-ockham]
+  - title: Opera dei novanta giorni
+    originalTitle: Opus nonaginta dierum
+    dating: 1332-1334
+    summary: >-
+      Nasce dalla disputa sulla povertà francescana: si può usare un bene senza possederlo? Il papa Giovanni XXII lo negava, i francescani lo sostenevano. Ockham riporta le affermazioni del papa e le esamina una per una, distinguendo tra uso, diritto e proprietà. Il titolo allude al breve tempo di composizione. Mostra come un problema religioso porti a questioni giuridiche ancora attuali, e quanto conti definire le parole prima di litigare.
+    sources: [sep-ockham]
+excerpts:
+  - locus: Trattato sul corpo di Cristo, OTh 10, 157-159
+    lang: latino
+    original: frustra fit per plura quod potest fieri per pauciora.
+    translation: È inutile fare con più cose ciò che si può fare con meno.
+    translator: Traduzione del progetto
+    source: la-ockham
+  - locus: Trattato sul corpo di Cristo, OTh 10, 157-159
+    lang: latino
+    original: nulla pluralitas est ponenda nisi per rationem vel per experientiam vel per auctoritatem illius qui non potest falli, nec errare potest
+    translation: Non si deve ammettere alcuna pluralità se non in base alla ragione, all'esperienza o all'autorità di chi non può essere ingannato né può errare.
+    translator: Traduzione del progetto
+    source: la-ockham
+relations:
+  - to: aristotele
+    kind: RIPRESA
+    description: Commenta diverse opere di Aristotele, dalle Categorie alla Fisica, e lo legge in chiave nominalista.
+    sources: [sep-ockham]
+exercises:
+  - title: Il sito lento
+    situation: |
+      Il sito rallenta da ieri sera. Un collega sospetta un attacco coordinato di un concorrente. Ieri sera è stato pubblicato un aggiornamento.
+    question: Come usi il rasoio? E che cosa non ti autorizza a concludere?
+    answer: |
+      Parti dall'aggiornamento: è un evento già noto e può bastare. L'attacco introduce un concorrente ostile e un'azione nascosta, senza prove.
+
+      Il rasoio però stabilisce l'**ordine delle verifiche**, non la verità. Se annulli l'aggiornamento e il sito resta lento, oppure i registri mostrano traffico anomalo, hai un'esperienza che giustifica l'ipotesi più ricca.
+  - title: Una parola, due significati
+    situation: |
+      «Tutti sono liberi di candidarsi. Quindi chi non si candida ha scelto liberamente di non farlo.»
+    question: La parola «liberi» sta per la stessa cosa nelle due frasi?
+    answer: |
+      No. Nella prima significa che nessuna regola lo vieta. Nella seconda significa che nulla lo ha impedito di fatto, per esempio il tempo, il denaro o le informazioni. È un'**equivocazione**: il termine cambia significato a metà argomento. Per scoprirla, sostituisci la parola con la sua definizione in entrambe le frasi.
+  - title: Nessuno ha trovato errori
+    situation: |
+      Prima del rilascio il responsabile dichiara: «Nessuno ha segnalato errori, quindi il software non ne ha.»
+    question: Che differenza c'è tra «non abbiamo ragioni per crederlo» e «è falso»?
+    answer: |
+      Dall'assenza di segnalazioni si può ricavare la prima frase, non la seconda. Trattarla come una prova è un **appello all'ignoranza**.
+
+      Il silenzio può però diventare un indizio, se qualcuno ha cercato davvero. Chiedi quanti test sono stati fatti, su quali casi e da chi. Dopo una ricerca seria, non trovare nulla conta. Se nessuno ha guardato, non conta.

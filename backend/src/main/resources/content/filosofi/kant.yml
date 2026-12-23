@@ -1,0 +1,110 @@
+slug: kant
+thesis: La ragione deve conoscere i propri limiti e avere il coraggio di pensare da sé.
+born: 22 aprile 1724, Königsberg
+died: 12 febbraio 1804
+places: Königsberg
+language: tedesco
+sections:
+  - kind: VITA
+    title: Una vita a Königsberg
+    sources: [sep-kant, iep-kant]
+    body: |
+      Nasce in una famiglia di artigiani di mezzi modesti, a Königsberg, capitale della Prussia orientale. Studia all'università della città, dove il maestro Martin Knutzen gli fa conoscere Newton.
+
+      Lavora per circa sei anni come precettore privato, poi insegna all'università dal 1755. Ottiene la cattedra solo nel 1770, a quarantasei anni. La *Critica della ragion pura* esce nel 1781, quando ne ha cinquantasette. Muore nel 1804, poco prima di compiere ottant'anni.
+
+      Nelle lezioni usa manuali di scuola wolffiana, ma li segue con libertà e accoglie idee di Hume, Hutcheson e Rousseau. Come docente ha successo e in città è una figura brillante, lontana dal ritratto del solitario.
+
+      Dopo la nomina del 1770 lavora per un decennio alla *Critica* e non pubblica quasi altro di rilievo. Le prime recensioni sono poche e, a suo giudizio, non la capiscono. Per spiegarsi scrive i *Prolegomeni*, usciti nel 1783.
+  - kind: LOGICA
+    title: Le illusioni della ragione
+    sources: [sep-kant]
+    body: |
+      Per Kant alcuni errori non dipendono dalla distrazione: nascono dalla ragione stessa. Essa produce le idee di anima, mondo nella sua totalità e Dio, e ci fa credere di **conoscere** gli oggetti corrispondenti. Ma lì l'esperienza possibile non arriva.
+
+      La critica serve a tracciare questo confine. Le idee restano utili per l'azione morale, però non diventano conoscenza.
+
+      Ne viene una domanda da portare in ogni discussione: di questa affermazione potremmo avere esperienza, almeno in linea di principio?
+
+      Il confine vale in entrambe le direzioni. Se dell'esistenza di Dio o della libertà non possiamo avere conoscenza, nessuno può nemmeno dimostrare che siano false. Per questo Kant dice di aver dovuto limitare il sapere per fare posto alla fede.
+
+      La regola serve anche fuori dalla metafisica: quando una questione supera ciò che possiamo controllare, chi afferma e chi nega con certezza commettono lo stesso errore.
+  - kind: PENSIERO
+    title: Conoscenza, dovere, autonomia
+    sources: [sep-kant]
+    body: |
+      La svolta kantiana riguarda la conoscenza: la mente non si limita a registrare il mondo, contribuisce a dargli struttura. Per questo possiamo conoscere in anticipo leggi generali dell'esperienza, come quella per cui ogni evento ha una causa. Conosciamo però i fenomeni, non le cose in sé.
+
+      In morale distingue due tipi di imperativo. Quello **ipotetico** vale solo se hai un certo scopo: se vuoi il caffè, vai al bar. Quello **categorico** vale comunque, qualunque cosa tu desideri. Agire per principi che la ragione si dà da sola è ciò che chiama autonomia.
+
+      Anche quando seguiamo un desiderio, per Kant stiamo scegliendo un principio, che chiama *massima*: «se ho voglia di caffè, vado a prenderlo». Siamo autonomi in senso pieno solo quando il principio non dipende da ciò che ci capita di volere.
+
+      Non chiede di ignorare i desideri, cosa che ritiene impossibile. Chiede che non siano loro a dettare la legge.
+works:
+  - title: Critica della ragion pura
+    originalTitle: Kritik der reinen Vernunft
+    dating: 1781, seconda edizione 1787
+    summary: >-
+      Chiede come sia possibile una conoscenza certa del mondo e fin dove possa spingersi. La prima parte sostiene che spazio, tempo e concetti fondamentali, come la causa, sono forme con cui la mente ordina l'esperienza. La seconda mostra che cosa accade quando la ragione usa quei concetti oltre l'esperienza: cade in illusioni sull'anima, sul mondo e su Dio. La seconda edizione, del 1787, ne riscrive alcune parti. È difficile: conviene iniziare dai *Prolegomeni*, che ne riassumono i punti principali.
+    sources: [sep-kant]
+  - title: Risposta alla domanda. Che cos'è l'Illuminismo?
+    originalTitle: "Beantwortung der Frage: Was ist Aufklärung?"
+    dating: "1784"
+    summary: >-
+      Poche pagine uscite su una rivista. L'Illuminismo è l'uscita da una minorità di cui siamo responsabili: non ci manca l'intelligenza, ma il coraggio di usarla. Kant distingue l'uso pubblico della ragione, quello di chi scrive da studioso, che deve restare libero, dall'uso privato, legato a un incarico, che può avere limiti. Un ufficiale deve eseguire l'ordine, ma può criticarlo pubblicamente. È la porta d'ingresso più semplice al suo pensiero, e la distinzione invita a discutere.
+    sources: [sep-kant, de-aufklaerung]
+  - title: Critica della ragion pratica
+    originalTitle: Kritik der praktischen Vernunft
+    dating: "1788"
+    summary: >-
+      Riprende e approfondisce i temi della *Fondazione* del 1785. I principi legati ai desideri valgono solo per chi li ha: non possono fondare una morale comune. La legge morale ci si presenta invece come un comando senza condizioni. Dal dovere Kant ricava la libertà, perché avrebbe poco senso un comando a chi non può scegliere. Dio e immortalità non diventano conoscenze, ma convinzioni ragionevoli legate alla morale. Va letta tenendo presenti i limiti fissati dalla prima *Critica*.
+    sources: [sep-kant]
+excerpts:
+  - locus: Che cos'è l'Illuminismo?, p. 481
+    lang: tedesco
+    original: Habe Muth dich deines eigenen Verstandes zu bedienen! ist also der Wahlspruch der Aufklärung.
+    translation: Abbi il coraggio di servirti del tuo proprio intelletto! È questo dunque il motto dell'Illuminismo.
+    translator: Traduzione del progetto
+    source: de-aufklaerung
+  - locus: Che cos'è l'Illuminismo?, p. 482
+    lang: tedesco
+    original: Es ist so bequem, unmündig zu sein.
+    translation: È così comodo essere minorenni.
+    translator: Traduzione del progetto
+    source: de-aufklaerung
+relations:
+  - to: leibniz
+    kind: CRITICA
+    description: Si forma in un ambiente dominato dalla scuola di Leibniz e Wolff. Poi ne respinge la pretesa di conoscere con la sola ragione l'anima, il mondo e Dio.
+    sources: [sep-kant]
+  - to: locke
+    kind: CONFRONTO
+    description: Discute la spiegazione lockiana dell'identità personale fondata sulla coscienza e propone una propria teoria dell'autocoscienza.
+    sources: [sep-kant]
+exercises:
+  - title: L'esperto ha parlato
+    situation: |
+      «Lo dice un professore, quindi non c'è altro da discutere.»
+    question: Affidarsi a un esperto significa restare minorenni nel senso di Kant?
+    answer: |
+      Dipende da come lo fai. Fidarsi di chi ha competenze sul tema è ragionevole. Diventa minorità quando rinunci a controllare ciò che puoi: è esperto proprio di quell'argomento? Quali prove porta? Gli altri esperti concordano?
+
+      «Non c'è altro da discutere» usa l'autorità per chiudere l'esame: è un **appello all'autorità** scorretto. Anche rifiutare ogni esperto sarebbe un errore, perché scambia l'autonomia per diffidenza.
+  - title: Se tutti facessero così
+    situation: |
+      Devi decidere se gonfiare i numeri di un report «solo questa volta», per evitare una riunione difficile.
+    question: Quale principio stai seguendo? Reggerebbe se lo seguissero tutti?
+    answer: |
+      Il principio è: «quando la verità è scomoda, modifico i dati». Se fosse la regola di tutti, nessuno crederebbe più ai report e gonfiarli non servirebbe. Funziona solo se gli altri restano onesti: stai chiedendo un'eccezione per te.
+
+      Limite della prova: dipende da come formuli il principio. Una versione su misura passa quasi sempre, quindi scrivi quella che useresti davvero.
+  - title: Un dovere, ma a quale condizione?
+    situation: |
+      Due regole aziendali: «Bisogna rispondere ai clienti entro 24 ore» e «Non bisogna mentire ai clienti».
+    question: Quale delle due è ipotetica? E che cosa cambia quando devi decidere in fretta?
+    answer: |
+      La prima è **ipotetica**: vale se vuoi clienti soddisfatti, e puoi rivederla se trovi un modo migliore per ottenerlo. La seconda, per Kant, è **categorica**: non dipende dal vantaggio.
+
+      In pratica, scrivi accanto a ogni regola lo scopo che la giustifica. Se lo scopo viene meno, la regola si può discutere. Se la regola vale comunque, non è merce di scambio.
+
+      Un'obiezione da considerare: un dovere senza eccezioni può produrre danni in casi estremi. È una delle critiche più note a questa posizione.

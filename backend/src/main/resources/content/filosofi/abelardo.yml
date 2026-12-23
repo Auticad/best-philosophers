@@ -1,0 +1,113 @@
+slug: abelardo
+thesis: Dubitare porta a cercare, e cercare porta a capire.
+born: 1079 circa, Le Pallet
+died: 21 aprile 1142
+places: Le Pallet, Parigi, Cluny
+language: latino
+sections:
+  - kind: VITA
+    title: Il maestro più discusso di Parigi
+    sources: [sep-abelardo, iep-abelardo]
+    body: |
+      Nasce in Bretagna, primogenito di una famiglia della piccola nobiltà. Rinuncia all'eredità e alla carriera delle armi per dedicarsi agli studi. Segue i maestri più noti, poi li sfida in pubblico e porta via loro gli studenti.
+
+      A Parigi è una celebrità. Intorno al 1116 inizia la relazione con Eloisa, sua allieva e donna di grande cultura. Nasce un figlio e si sposano in segreto. La vicenda finisce in tragedia: lo zio di lei lo fa evirare. Entrambi entrano in convento, e le loro lettere sono ancora lette.
+
+      Il resto della vita è segnato dai conflitti. Un concilio lo obbliga a bruciare un proprio libro, un altro ne condanna diverse tesi per iniziativa di Bernardo di Chiaravalle.
+
+      Trova protezione presso Pietro il Venerabile, abate di Cluny, e muore nel 1142. Secondo alcuni studiosi è il maggior logico del Medioevo.
+  - kind: LOGICA
+    title: Che cosa afferma una frase
+    sources: [sep-abelardo, iep-abelardo]
+    body: |
+      Abelardo lavora sui pochi testi logici allora disponibili in latino, tra cui due opere di Aristotele e quelle di Boezio. Ne ricava idee nuove.
+
+      Una riguarda la differenza tra **contenuto** e **affermazione**. Chi dice «se Socrate è in cucina, allora è in casa» non afferma che Socrate sia in cucina. La stessa frase può comparire senza essere sostenuta. Sembra ovvio, ma molti fraintendimenti nascono dal trattare un'ipotesi come una dichiarazione.
+
+      Un'altra riguarda le conseguenze. Alcune valgono per la sola forma, come i sillogismi. Altre dipendono dal significato delle parole: se è un uomo, allora è un animale. Le due garanzie sono diverse e vanno tenute distinte.
+
+      Insegna anche a leggere le fonti in contrasto. Prima di concludere che due autori si contraddicono, bisogna verificare il senso delle parole, il contesto, l'autenticità del testo e se l'autore abbia poi cambiato idea.
+  - kind: PENSIERO
+    title: Nomi, cose e intenzioni
+    sources: [sep-abelardo, iep-abelardo]
+    body: |
+      Che cosa hanno in comune tutte le persone, oltre al nome? I suoi maestri parlavano di una realtà condivisa. Abelardo risponde che esistono solo individui: universale è la parola, che si può dire di molti. È considerato il primo grande nominalista dell'Occidente.
+
+      La parola però non è arbitraria. Le persone si somigliano davvero, e questo basta a giustificare il nome comune, senza aggiungere un'entità in più.
+
+      Nell'etica la tesi centrale è che la colpa sta nel **consenso**. Provare un desiderio cattivo non è ancora una colpa, e compiere un atto senza volerlo nemmeno. Conta ciò a cui diciamo di sì.
+
+      La conseguenza è forte: chi fa del male convinto di fare bene non è colpevole allo stesso modo. Per molti contemporanei era inaccettabile. Resta un'obiezione seria: come giudicare chi non si è preoccupato di informarsi?
+works:
+  - title: Sì e no
+    originalTitle: Sic et non
+    dating: "XII secolo"
+    summary: >-
+      Raccoglie 158 questioni teologiche. Per ognuna Abelardo mette in fila citazioni di autorità che sembrano rispondere di sì e altre che sembrano rispondere di no, e non dà la soluzione. Il prologo spiega le regole per affrontare i contrasti, dal significato delle parole all'autenticità dei testi. È pensato per allenare gli studenti a ragionare. Per chi legge oggi il prologo è la parte più utile: poche pagine di metodo critico, applicabili a qualsiasi confronto tra fonti.
+    sources: [sep-abelardo, iep-abelardo, la-sic-et-non]
+  - title: Etica, o Conosci te stesso
+    originalTitle: Ethica seu Scito te ipsum
+    dating: "XII secolo"
+    summary: >-
+      Analizza che cosa renda colpevole un'azione. Abelardo separa le componenti che di solito confondiamo: l'inclinazione, il desiderio, il piacere, il consenso, l'atto. La colpa nasce solo con il consenso a ciò che sappiamo sbagliato. Porta casi estremi, costruiti apposta per mettere alla prova la tesi, e non evita quelli scomodi. Alcune conclusioni contribuirono ai suoi guai con le autorità. È breve e adatta a chi vuole vedere un uso serio dei casi immaginari in morale.
+    sources: [sep-abelardo, iep-abelardo]
+  - title: Storia delle mie disgrazie
+    originalTitle: Historia calamitatum
+    dating: "XII secolo"
+    summary: >-
+      Una lunga lettera a un amico, che dovrebbe consolarsi confrontando i propri guai con quelli dell'autore. Racconta i successi da insegnante, le rivalità, la storia con Eloisa, l'aggressione, la condanna del libro. Abelardo riconosce orgoglio e desiderio, ma si dipinge spesso come vittima dell'invidia. Va letta insieme alle lettere di Eloisa, che dà un'altra versione dei sentimenti e delle scelte. È un buon esercizio sul punto di vista di chi racconta.
+    sources: [sep-abelardo, iep-abelardo]
+excerpts:
+  - locus: Sì e no, prologo
+    lang: latino
+    original: Dubitando quippe ad inquisitionem uenimus; inquirendo ueritatem percipimus.
+    translation: Dubitando, infatti, arriviamo alla ricerca; cercando, cogliamo la verità.
+    translator: Traduzione del progetto
+    source: la-sic-et-non
+  - locus: Sì e no, prologo
+    lang: latino
+    original: Haec quippe prima sapientiae clauis definitur assidua scilicet seu frequens interrogatio
+    translation: La prima chiave della sapienza, infatti, è questa, domandare con assiduità e spesso.
+    translator: Traduzione del progetto
+    source: la-sic-et-non
+relations:
+  - to: aristotele
+    kind: RIPRESA
+    description: Commenta le Categorie e il trattato Sull'interpretazione, gli unici testi logici di Aristotele su cui poteva lavorare a fondo.
+    sources: [sep-abelardo, iep-abelardo]
+  - to: ockham
+    kind: CONFRONTO
+    description: Entrambi sostengono che fuori dalla mente esistono solo individui. Abelardo lo fa due secoli prima, puntando sulle parole, Ockham sui concetti.
+    sources: [sep-abelardo, sep-ockham]
+exercises:
+  - title: Due fonti, due risposte
+    situation: |
+      Un articolo dice che lavorare da casa aumenta la produttività, un altro che la riduce. Entrambi citano una ricerca.
+    question: Applica il metodo del libro «Sì e no». Che cosa controlli prima di dire che si contraddicono?
+    answer: |
+      1. **Parole:** «produttività» indica le stesse cose? Pratiche chiuse, ore lavorate, giudizio dei capi?
+      2. **Contesto:** quale lavoro, quale periodo, quanti giorni da casa?
+      3. **Fonte:** la ricerca dice davvero ciò che l'articolo riporta?
+      4. **Aggiornamento:** gli autori hanno corretto i risultati?
+
+      Spesso scopri che entrambe sono vere in condizioni diverse. Se il contrasto resta, pesa la qualità del metodo, non il numero di articoli a favore.
+  - title: Ha detto «se»
+    situation: |
+      In riunione Giulia dice: «Se perdiamo il cliente principale, dovremo ridurre il personale.» Il giorno dopo gira la voce: «Giulia ha detto che ridurranno il personale.»
+    question: Che cosa è andato perso? Che cosa ha affermato davvero Giulia?
+    answer: |
+      Giulia ha affermato solo il **legame** tra due eventi. Non ha detto che il cliente andrà via, né che il personale verrà ridotto.
+
+      La voce ha staccato la conseguenza dalla condizione. È uno degli errori più comuni nel riportare discorsi altrui.
+
+      Rimedio pratico: quando riferisci un'ipotesi, conserva sempre il «se» e aggiungi quanto è probabile la condizione, se lo sai. Quando parli tu di scenari negativi, dillo in apertura: «È un'ipotesi, non una previsione.»
+  - title: Non lo sapevo
+    situation: |
+      Un impiegato cancella dati importanti. Dice: «Non sapevo che fossero gli unici.» La procedura chiedeva di verificare l'esistenza di una copia.
+    question: Per Abelardo conta il consenso consapevole. L'impiegato è colpevole?
+    answer: |
+      Non ha voluto distruggere gli unici dati, quindi non è colpevole di **quello**. Ha però accettato di saltare una verifica richiesta, e di questo può rispondere.
+
+      Il caso mostra il limite della tesi se presa alla lettera: l'ignoranza può essere a sua volta una scelta.
+
+      Domande utili per decidere: poteva saperlo con uno sforzo ragionevole? Qualcuno glielo aveva spiegato? La procedura era praticabile? Le ultime due spostano parte della responsabilità sull'organizzazione.

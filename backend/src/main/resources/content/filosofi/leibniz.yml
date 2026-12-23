@@ -1,0 +1,112 @@
+slug: leibniz
+thesis: Per ogni fatto c'è una ragione per cui è così e non altrimenti.
+born: 1° luglio 1646, Lipsia
+died: 14 novembre 1716, Hannover
+places: Lipsia, Altdorf, Parigi, Hannover
+language: latino, francese e tedesco
+sections:
+  - kind: VITA
+    title: Il genio che si occupava di tutto
+    sources: [sep-leibniz, iep-leibniz]
+    body: |
+      Nasce a Lipsia, figlio di un professore di filosofia morale. Perde il padre da bambino e studia da solo nella sua biblioteca. Si laurea in legge ad Altdorf e rifiuta una cattedra, perché preferisce la vita pubblica.
+
+      A Parigi, tra il 1672 e il 1676, scopre la matematica più avanzata sotto la guida di Huygens. Sviluppa il calcolo infinitesimale, in modo indipendente da Newton, e la notazione che usiamo ancora oggi è la sua.
+
+      Per quarant'anni serve i duchi di Hannover come bibliotecario, consigliere e storico della famiglia. Intanto scrive di logica, fisica, diritto, teologia, geologia, e tiene una corrispondenza vastissima.
+
+      La fine è amara. La disputa con i seguaci di Newton sulla scoperta del calcolo gli costa l'accusa di plagio, oggi respinta dagli storici. Muore quasi isolato. Molti scritti importanti usciranno solo dopo la sua morte.
+  - kind: LOGICA
+    title: Due principi e un sogno
+    sources: [sep-leibniz, iep-leibniz, fr-monadologia]
+    body: |
+      I nostri ragionamenti, scrive, poggiano su due principi. Il primo è quello di **contraddizione**: ciò che si contraddice è falso. Il secondo è quello di **ragion sufficiente**: niente accade senza una ragione per cui è così e non diversamente, anche se spesso non possiamo conoscerla.
+
+      Distingue quindi due tipi di verità. Quelle di ragione sono necessarie, e negarle porta a una contraddizione. Quelle di fatto sono vere, ma avrebbero potuto essere false.
+
+      Fin da giovane immagina un linguaggio di simboli in cui le idee complesse si compongono da quelle semplici, e il ragionamento diventa una specie di calcolo. Il progetto resta incompiuto, ma anticipa la logica moderna.
+
+      Il sogno ha un limite istruttivo. Molte dispute non nascono da errori di calcolo: nascono dal fatto che le persone partono da premesse o valori diversi.
+  - kind: PENSIERO
+    title: Monadi e mondo migliore
+    sources: [sep-leibniz, iep-leibniz, fr-monadologia]
+    body: |
+      Di che cosa è fatta la realtà? Le cose composte devono derivare da elementi semplici, che Leibniz chiama **monadi**. Non sono atomi di materia: sono centri di percezione, senza parti e «senza finestre». Non agiscono l'una sull'altra, ma sono accordate fin dall'origine da Dio.
+
+      Esistono anche percezioni di cui non ci accorgiamo. Quando sono tante e nessuna spicca, restiamo storditi. L'idea di una vita mentale non cosciente ha avuto un lungo futuro.
+
+      La tesi più famosa riguarda il male. Dio, che è buono e sapiente, ha scelto il **migliore dei mondi possibili**. Non significa che tutto vada bene: significa che ogni alternativa, nel complesso, sarebbe peggiore.
+
+      L'obiezione è immediata. Come possiamo verificarlo, se conosciamo solo una piccola parte di questo mondo e nessuno degli altri?
+works:
+  - title: Monadologia
+    originalTitle: La Monadologie
+    dating: "1714"
+    summary: >-
+      Novanta paragrafi molto brevi che riassumono il sistema. Si parte dalle sostanze semplici, si passa alle percezioni, ai due grandi principi del ragionamento, a Dio, e si arriva all'armonia tra tutte le cose. È densa come un indice ragionato, perché ogni frase presuppone altri scritti. Conviene leggerla lentamente, chiedendosi a ogni passo quale dei due principi venga usato. I paragrafi dal 31 al 36, sui principi, si capiscono anche da soli.
+    sources: [sep-leibniz, iep-leibniz, fr-monadologia]
+  - title: Saggi di teodicea
+    originalTitle: Essais de théodicée
+    dating: "1710"
+    summary: >-
+      L'opera filosofica più ampia che pubblicò in vita. La domanda è come conciliare la bontà di Dio, la libertà umana e l'esistenza del male. È lui a coniare la parola teodicea, cioè il tentativo di accordare la bontà divina con il male presente nel mondo. Sostiene che la contraddizione sia solo apparente: vediamo una piccola parte dell'insieme, e un mondo con meno mali visibili potrebbe essere, nel complesso, peggiore. È la tesi che Voltaire prenderà in giro in *Candido*. Conviene leggerli insieme.
+    sources: [sep-leibniz, iep-leibniz]
+  - title: Nuovi saggi sull'intelletto umano
+    originalTitle: Nouveaux essais sur l'entendement humain
+    dating: "1704, pubblicati postumi"
+    summary: >-
+      Una risposta a Locke in forma di dialogo, che segue il suo *Saggio* capitolo per capitolo. Un personaggio riporta le tesi di Locke, l'altro le discute. Se la mente fosse un foglio bianco, chiede Leibniz, da dove verrebbero le verità necessarie? L'esperienza mostra casi, non mostra che una cosa debba essere così. Rimase inedito fino a dopo la morte dell'autore. È un modello di critica puntuale, che cerca anche i punti d'accordo.
+    sources: [sep-leibniz, iep-leibniz]
+excerpts:
+  - locus: Monadologia, 32
+    lang: francese
+    original: aucun fait ne saurait se trouver vrai ou existant, aucune énontiation véritable, sans qu'il y ait une raison suffisante pourquoi il en soit ainsi et non pas autrement
+    translation: nessun fatto può essere vero o esistente, e nessun enunciato vero, senza che ci sia una ragione sufficiente per cui è così e non altrimenti
+    translator: Traduzione del progetto
+    source: fr-monadologia
+  - locus: Monadologia, 22
+    lang: francese
+    original: le présent y est gros d'avenir.
+    translation: il presente è gravido di futuro.
+    translator: Traduzione del progetto
+    source: fr-monadologia
+relations:
+  - to: locke
+    kind: CRITICA
+    description: Nei Nuovi saggi discute l'opera di Locke passo per passo e difende l'esistenza di principi che la mente non ricava dai sensi.
+    sources: [sep-leibniz, iep-leibniz]
+  - to: aristotele
+    kind: RIPRESA
+    description: Vuole conciliare la nuova scienza con la tradizione. Da Aristotele riprende l'idea di una forma che dà unità alla materia.
+    sources: [sep-leibniz, iep-leibniz]
+exercises:
+  - title: Perché proprio così?
+    situation: |
+      Il modulo per le ferie chiede tre firme. Nessuno sa perché: «Si è sempre fatto.»
+    question: Applica il principio di ragion sufficiente. Che cosa cerchi, e che cosa decidi se non trovi nulla?
+    answer: |
+      Una ragione c'è di sicuro, ma può essere di due tipi: ciò che ha **causato** la regola in passato e ciò che la **giustifica** oggi. Forse un tempo i reparti erano tre.
+
+      «Si è sempre fatto» descrive un'abitudine: è l'**appello alla tradizione**.
+
+      Cerca chi l'ha introdotta e quale problema risolveva. Se quel problema non c'è più, prova per un mese con una firma sola e controlla gli effetti. Non eliminarla alla cieca: non trovare una ragione non dimostra che manchi.
+  - title: Necessario o solo vero?
+    situation: |
+      Tre frasi. 1: «Se Ada è più alta di Bea, e Bea di Carla, Ada è più alta di Carla.» 2: «Il negozio chiude alle 19.» 3: «Un cliente soddisfatto torna sempre.»
+    question: Quale non può essere falsa? Come controlli le altre?
+    answer: |
+      La **1** è una verità di ragione: negarla porta a una contraddizione. Non serve misurare nessuno.
+
+      La **2** è una verità di fatto: basta guardare l'orario, e potrebbe cambiare.
+
+      La **3** si presenta come necessaria, per via di «sempre», ma è una generalizzazione su fatti, e un solo controesempio la smentisce: chi si trasferisce non torna. Versione difendibile: «I clienti soddisfatti tornano più spesso.» E questa si misura.
+  - title: Il migliore possibile?
+    situation: |
+      Un responsabile presenta il piano: «Certo, ha dei difetti, ma è il migliore possibile.»
+    question: Che cosa dovrebbe mostrare per sostenerlo? Quali domande gli fai?
+    answer: |
+      Dovrebbe mostrare **quali alternative** ha confrontato e con quale criterio. Senza confronto la frase serve solo a chiudere la discussione.
+
+      Domande: quante opzioni avete valutato? Migliore in che cosa, tempi, costi, qualità? Quale vincolo, se tolto, cambierebbe la scelta?
+
+      Riconosci anche la parte giusta: nessun piano è perfetto e i difetti da soli non bastano a respingerlo. Il confronto va fatto con le alternative reali, non con un ideale.

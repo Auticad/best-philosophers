@@ -1,0 +1,112 @@
+slug: cicerone
+thesis: In una discussione conta il peso delle ragioni, non quello di chi parla.
+born: 3 gennaio 106 a.C.
+died: 7 dicembre 43 a.C.
+places: Roma, Atene
+language: latino
+sections:
+  - kind: VITA
+    title: Avvocato, console, filosofo
+    sources: [sep-cicerone, iep-cicerone]
+    body: |
+      Nasce nel 106 a.C. in una famiglia agiata, ma fuori dal gruppo ristretto che da generazioni occupava le cariche più alte. Si afferma grazie alla parola. Nel 63 a.C. è console e sventa la congiura di Catilina, facendo giustiziare alcuni congiurati senza processo.
+
+      Quella scelta gli costa l'esilio nel 58. Rientra l'anno dopo, ma assiste impotente alla guerra civile tra Cesare e Pompeo e alla fine della repubblica.
+
+      Negli anni in cui è escluso dalla politica scrive gran parte delle opere filosofiche, anche per dare a Roma una filosofia in latino. Nel 43 a.C. viene ucciso per ordine di Marco Antonio.
+
+      Da giovane aveva studiato filosofia con maestri di scuole diverse, e la considerò sempre una passione, non un ripiego. Era convinto che potesse migliorare le persone e la città. Per molti aspetti le sue opere sono preziose anche come fonte: ci hanno conservato dottrine greche i cui testi originali sono perduti.
+  - kind: LOGICA
+    title: Ascoltare tutte le parti
+    sources: [sep-cicerone, iep-cicerone, la-natura]
+    body: |
+      Cicerone segue lo scetticismo dell'Accademia: non possiamo avere certezza, ma possiamo confrontare le tesi e scegliere la più convincente. Restiamo liberi di cambiare idea se arrivano ragioni migliori.
+
+      I suoi dialoghi mettono in pratica il metodo. Un personaggio espone una dottrina nel modo più forte, un altro la critica, e spesso l'autore non dà un verdetto. A chi vuole sapere che cosa ne pensi lui, risponde che la curiosità è eccessiva: l'autorità del maestro spegne il giudizio di chi impara.
+
+      È anche il più grande oratore del suo tempo. Per lui la ragione senza capacità di comunicare non basta, e la parola senza verità è pericolosa.
+
+      Il metodo ha un costo, che lui conosce. Chi confronta sempre tutte le parti può sembrare indeciso, e nella vita bisogna agire. La sua soluzione è seguire ciò che appare più convincente, senza spacciarlo per certo. È una posizione vicina a come dovremmo trattare molte decisioni: scegliere in base alle ragioni migliori disponibili e tenere aperta la revisione.
+  - kind: PENSIERO
+    title: L'onesto e l'utile
+    sources: [iep-cicerone, sep-cicerone]
+    body: |
+      La domanda centrale per Cicerone è quale sia il fine della vita, da cui dipendono i doveri. Per la morale pratica segue spesso gli stoici, ma solo quando il suo giudizio li trova convincenti.
+
+      Nel trattato *Sui doveri* affronta un problema quotidiano: che cosa fare quando ciò che conviene sembra in contrasto con ciò che è giusto? La sua risposta è netta. Il conflitto è solo apparente: se una cosa è disonesta, non può essere davvero utile.
+
+      È una tesi forte e discutibile. Obbliga però a una verifica preziosa, cioè chiedersi se il vantaggio che vediamo sia calcolato bene.
+
+      Lega inoltre filosofia e politica. Una comunità regge se chi la guida accetta di mettere i doveri davanti al proprio vantaggio, e la fine della repubblica gli sembrava la prova del contrario. Anche la sua condotta fu discussa: le esecuzioni senza processo del 63 mostrano quanto sia difficile applicare i principi nel momento della crisi.
+works:
+  - title: Sulla natura degli dèi
+    originalTitle: De natura deorum
+    dating: "45 a.C."
+    summary: >-
+      Un dialogo in tre libri tra un epicureo, uno stoico e un accademico. Velleio sostiene che gli dèi esistono ma non si occupano di noi. Balbo difende la provvidenza e l'ordine del cosmo. Cotta, che è scettico, smonta entrambi. Nell'introduzione Cicerone spiega perché non dichiara subito la propria opinione. Alla fine i personaggi non si accordano. È un modello di confronto in cui ogni tesi viene esposta bene prima di essere criticata.
+    sources: [iep-cicerone, sep-cicerone, la-natura]
+  - title: Sui doveri
+    originalTitle: De officiis
+    dating: "44 a.C."
+    summary: >-
+      Scritto in forma di lettera al figlio Marco, studente ad Atene. Il primo punto è come riconoscere ciò che è onesto, il secondo come valutare ciò che è utile, il terzo che cosa fare quando sembrano scontrarsi. Contiene molti casi concreti, sulla lealtà, sugli affari e sulle promesse. Cicerone conclude che il conflitto è solo apparente. È tra le sue opere più lette, e la più adatta a ragionare su decisioni reali.
+    sources: [iep-cicerone, sep-cicerone]
+  - title: Tuscolane
+    originalTitle: Tusculanae disputationes
+    dating: "45 a.C."
+    summary: >-
+      Cinque libri su ciò che impedisce di vivere bene. Nei primi due si presentano e poi si confutano le tesi che la morte e il dolore siano mali. Il terzo e il quarto trattano ansia, paura, gioia smodata e desiderio. Il quinto sostiene che la virtù basti per essere felici. La struttura è istruttiva: prima la tesi avversaria, poi la risposta. L'intento è portare al pubblico romano la filosofia greca come cura dell'animo.
+    sources: [iep-cicerone, sep-cicerone]
+excerpts:
+  - locus: Sulla natura degli dèi, I, 10
+    lang: latino
+    original: non enim tam auctoritatis in disputando quam rationis momenta quaerenda sunt.
+    translation: Nel discutere, infatti, va cercato non tanto il peso dell'autorità quanto quello della ragione.
+    translator: Traduzione del progetto
+    source: la-natura
+  - locus: Sulla natura degli dèi, I, 10
+    lang: latino
+    original: obest plerumque iis qui discere volunt auctoritas eorum qui se docere profitentur
+    translation: A chi vuole imparare nuoce spesso l'autorità di chi si presenta come maestro.
+    translator: Traduzione del progetto
+    source: la-natura
+relations:
+  - to: epicuro
+    kind: CRITICA
+    description: Espone la dottrina epicurea degli dèi indifferenti agli uomini e poi la fa confutare, nel primo libro del dialogo Sulla natura degli dèi.
+    sources: [iep-cicerone, sep-cicerone]
+  - to: platone
+    kind: CONFRONTO
+    description: Riprende la domanda del Gorgia sul rapporto tra retorica e verità, ma difende il valore della parola quando serve a diffondere la filosofia.
+    sources: [sep-cicerone]
+exercises:
+  - title: Prima la versione migliore
+    situation: |
+      In un dibattito il tuo avversario dice: «Le regole sulla sicurezza rallentano il lavoro.» Tu rispondi: «Quindi per te la vita dei colleghi non conta.»
+    question: Che errore hai fatto? Riformula la sua tesi come farebbe un personaggio di Cicerone.
+    answer: |
+      Hai risposto a una tesi che nessuno ha sostenuto: è l'**uomo di paglia**.
+
+      Versione forte: «Alcune procedure fanno perdere tempo senza ridurre gli infortuni, e un eccesso di regole porta a ignorarle tutte.» Ora puoi rispondere davvero: quali procedure? Che cosa mostrano i dati prima e dopo?
+
+      Regola di allenamento: prima di criticare, esponi la tesi in modo che l'altro dica «sì, è proprio quello che penso».
+  - title: Utile ma scorretto
+    situation: |
+      Vendi un'auto usata. Sai di un difetto non pericoloso, che l'acquirente non ha notato. Se taci, incassi 800 euro in più.
+    question: Per Cicerone il conflitto tra utile e onesto è solo apparente. Come lo difenderesti? E come lo attaccheresti?
+    answer: |
+      **Difesa:** il calcolo è incompleto. Mancano la fiducia persa, il rischio di contestazioni e ciò che diventi se lo fai abitualmente. Contando tutto, tacere non conviene.
+
+      **Attacco:** a volte nessuno lo scoprirà mai e il guadagno è reale. Dire che non è «vero» utile rischia di cambiare il significato della parola per salvare la tesi.
+
+      **Per decidere:** immagina di spiegare la scelta all'acquirente, guardandolo. Se ti serve nascondere un fatto, hai già la risposta.
+  - title: L'opinione del più esperto
+    situation: |
+      In un gruppo di lavoro il più anziano parla per primo. Dopo di lui sono tutti d'accordo.
+    question: Che cosa rischia il gruppo, e come cambieresti la procedura?
+    answer: |
+      L'autorità può spegnere il giudizio degli altri. L'accordo che vedi non è una conferma indipendente: è lo stesso parere ripetuto, un effetto di **conformismo**.
+
+      Rimedi semplici: ciascuno scrive la propria valutazione prima della discussione, il più autorevole parla per ultimo, qualcuno ha il compito di sostenere la tesi contraria.
+
+      L'esperienza resta preziosa. Va usata per le **ragioni** che porta, non per chiudere il confronto.

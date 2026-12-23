@@ -1,0 +1,112 @@
+slug: agostino
+thesis: Anche chi sbaglia ha una certezza, quella di esistere.
+born: 13 novembre 354, Tagaste
+died: 28 agosto 430, Ippona
+places: Tagaste, Cartagine, Milano, Ippona
+language: latino
+sections:
+  - kind: VITA
+    title: Dalla retorica alla conversione
+    sources: [sep-agostino, iep-agostino]
+    body: |
+      Nasce a Tagaste, nell'Africa romana, oggi Algeria. La madre Monica è cristiana, il padre si farà battezzare solo in punto di morte. A diciotto anni legge l'*Ortensio* di Cicerone e si innamora della filosofia.
+
+      Per nove anni segue il manicheismo, che spiega il mondo come lotta tra un principio del bene e uno del male. Intanto insegna retorica, prima in Africa e poi in Italia. I dubbi crescono, perché i maestri della setta non sanno rispondere alle sue domande.
+
+      A Milano ascolta il vescovo Ambrogio e legge i platonici in traduzione latina. Si converte nel 386 e l'anno dopo riceve il battesimo.
+
+      Rientrato in Africa, intorno al 396 diventa vescovo di Ippona. Da allora scrive tra impegni pastorali e polemiche. Muore nel 430. La sua influenza sul pensiero dell'Occidente latino è stata enorme, anche su chi non ne condivideva la fede.
+  - kind: LOGICA
+    title: Rispondere al dubbio totale
+    sources: [sep-agostino, la-citta-di-dio]
+    body: |
+      Gli scettici dell'Accademia sostenevano che non si può sapere nulla con certezza. Agostino li prende sul serio, perché da giovane ne era stato attratto, e cerca un punto che resista al dubbio.
+
+      Lo trova nel dubbio stesso. «E se ti sbagli?», chiede lo scettico. Se mi sbaglio, esisto, perché chi non esiste non può nemmeno sbagliarsi. L'obiezione, invece di abbattere la tesi, la conferma.
+
+      È una **confutazione dall'interno**: accetta l'ipotesi dell'avversario e mostra che contiene già ciò che lui nega. Molti vi hanno visto un antenato del «penso, dunque sono» di Cartesio, anche se i due argomenti servono a scopi diversi.
+
+      Attenzione a non chiedere troppo a questo risultato. Dimostra che esisto mentre dubito, non che le altre mie opinioni siano vere. Un punto fermo è un inizio, e ogni passo successivo ha bisogno di una propria giustificazione.
+  - kind: PENSIERO
+    title: Il male, il tempo, l'amore
+    sources: [sep-agostino, iep-agostino, la-confessioni]
+    body: |
+      Se Dio è buono, da dove viene il male? Per Agostino il male non è una sostanza: è mancanza di un bene, come la malattia è mancanza di salute. In questo modo può respingere i manichei senza attribuire il male a Dio.
+
+      Celebre è la sua indagine sul tempo. Il passato non c'è più, il futuro non c'è ancora, il presente sfugge. Eppure misuriamo i tempi. Lo facciamo nell'animo, che ricorda, presta attenzione e attende.
+
+      Nella morale guarda all'intenzione. Lo stesso gesto può nascere dall'amore o dall'interesse, e dall'esterno non sempre si distingue.
+
+      Il lato più discusso è la dottrina della grazia. Negli ultimi anni insiste sull'idea che l'uomo, da solo, non possa volere davvero il bene. Resta difficile capire come questo si concili con la responsabilità di ciascuno, e il dibattito dura da secoli.
+works:
+  - title: Confessioni
+    originalTitle: Confessiones
+    dating: "397-401 circa"
+    summary: >-
+      Tredici libri rivolti a Dio, in cui racconta la propria vita e la interpreta. I primi nove vanno dall'infanzia alla morte della madre, con pagine celebri sul furto delle pere e sulla conversione rimandata. Il decimo esplora la memoria, l'undicesimo il tempo, gli ultimi la creazione. L'autore esamina i propri motivi senza indulgenza. Va letto come testimonianza e insieme come costruzione, perché un racconto scritto anni dopo sceglie che cosa mostrare.
+    sources: [sep-agostino, iep-agostino, la-confessioni]
+  - title: La città di Dio
+    originalTitle: De civitate Dei
+    dating: "iniziata dopo il 410"
+    summary: >-
+      Nasce dopo il sacco di Roma del 410, quando molti pagani incolpano i cristiani del disastro. In ventidue libri Agostino respinge l'accusa e ricorda che sventure simili c'erano sempre state. Poi distingue due comunità, definite da ciò che amano, che nella storia restano mescolate. Il testo tratta anche giustizia, guerra e pace. È molto lungo: conviene cominciare dal libro XIX, dedicato alla pace e alla vita in società.
+    sources: [sep-agostino, iep-agostino, la-citta-di-dio]
+  - title: Contro gli accademici
+    originalTitle: Contra Academicos
+    dating: "386-387"
+    summary: >-
+      Il primo dialogo dopo la conversione, scritto a Cassiciaco, dove si era ritirato con amici e allievi. La domanda è se si possa essere felici cercando la verità senza trovarla. Agostino discute lo scetticismo antico e porta esempi di conoscenze sicure, come le verità logiche e il modo in cui le cose ci appaiono. È un buon punto di partenza per chi si interessa di dubbio e certezza, e mostra una discussione di gruppo.
+    sources: [sep-agostino, iep-agostino]
+excerpts:
+  - locus: La città di Dio, XI, 26
+    lang: latino
+    original: Quid si falleris? Si enim fallor, sum.
+    translation: «E se ti sbagli?» Se mi sbaglio, infatti, esisto.
+    translator: Traduzione del progetto
+    source: la-citta-di-dio
+  - locus: Confessioni, XI, 14, 17
+    lang: latino
+    original: quid est ergo tempus? si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio.
+    translation: Che cos'è dunque il tempo? Se nessuno me lo chiede, lo so; se voglio spiegarlo a chi me lo chiede, non lo so.
+    translator: Traduzione del progetto
+    source: la-confessioni
+relations:
+  - to: cicerone
+    kind: RIPRESA
+    description: La lettura dell'Ortensio, a diciotto anni, lo avvicina alla filosofia. Più tardi discute lo scetticismo accademico che Cicerone aveva esposto.
+    sources: [sep-agostino, iep-agostino]
+  - to: plotino
+    kind: RIPRESA
+    description: I libri dei platonici, in gran parte probabilmente trattati di Plotino, gli offrono l'idea di una realtà non materiale e lo aiutano a lasciare il manicheismo.
+    sources: [sep-agostino, iep-agostino]
+exercises:
+  - title: Lo sai spiegare?
+    situation: |
+      Un collega ti chiede che cosa significhi «qualità» nel vostro lavoro. Usi la parola ogni giorno, ma al momento di spiegarla ti blocchi.
+    question: Che differenza c'è tra saper usare una parola e saperla definire? Come procederesti?
+    answer: |
+      È la situazione di Agostino con il tempo. L'uso funziona grazie al contesto, la definizione deve funzionare senza.
+
+      Parti da **casi concreti**: due lavori che tutti giudicano di qualità e due che nessuno accetterebbe. Cerca che cosa li separa. Poi prova la definizione su un caso dubbio.
+
+      Se nel gruppo emergono risposte diverse, hai trovato qualcosa di utile: finora usavate la stessa parola per cose diverse.
+  - title: Il dubbio che si smentisce
+    situation: |
+      In una discussione qualcuno dice: «Non esiste nessuna affermazione vera.»
+    question: Applica il metodo di Agostino. Dove porta la frase, se la accetti?
+    answer: |
+      Se la frase è vera, allora esiste almeno un'affermazione vera, cioè lei stessa. Quindi si smentisce da sola.
+
+      L'altro potrebbe correggersi: «Volevo dire che le certezze sono poche.» Questa è una tesi diversa e molto più ragionevole. Accettala e discuti quella.
+
+      La confutazione serve a **far precisare**, non a chiudere la conversazione. E ricorda il suo limite: hai mostrato che qualcosa è vero, non che cosa.
+  - title: Lo stesso gesto
+    situation: |
+      Un'azienda dona computer alle scuole e lo racconta in una campagna pubblicitaria. Un commento dice: «È solo marketing.»
+    question: Distingui il gesto, l'intenzione e l'effetto. Quale puoi giudicare con i dati che hai?
+    answer: |
+      **Gesto ed effetto** sono verificabili: quanti computer, a chi, con quali risultati. **L'intenzione** no, e può essere mista.
+
+      «È solo marketing» afferma di conoscere un motivo nascosto ed esclude gli altri con la parola «solo». È un'inferenza debole.
+
+      Puoi dire con più rigore: «L'azienda ne ricava pubblicità. Vediamo se la donazione risponde a un bisogno reale delle scuole.» Il valore dell'effetto non dipende per forza dalla purezza del motivo.

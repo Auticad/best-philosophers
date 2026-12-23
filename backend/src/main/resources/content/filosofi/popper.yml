@@ -1,0 +1,99 @@
+slug: popper
+thesis: Una teoria è scientifica se dice in anticipo che cosa la smentirebbe.
+born: 28 luglio 1902, Vienna
+died: "1994"
+places: Vienna, Nuova Zelanda, Londra
+language: tedesco e inglese
+sections:
+  - kind: VITA
+    title: Da Vienna a Londra
+    sources: [sep-popper, iep-popper]
+    body: |
+      Nasce a Vienna in una famiglia di origine ebraica, con un padre avvocato e appassionato di filosofia. Da ragazzo aderisce per breve tempo al marxismo e se ne allontana presto. Lo colpisce il confronto tra Einstein, le cui previsioni potevano rivelarsi false, e le teorie di Freud e Adler, che trovavano conferme ovunque.
+
+      Nel 1937 va a insegnare in Nuova Zelanda, dove resta per tutta la guerra. L'annessione dell'Austria lo spinge verso la filosofia politica. Dal 1946 insegna alla London School of Economics. È nominato cavaliere nel 1965 e muore nel 1994.
+
+      Il percorso non è lineare. Fa pratica come falegname, prende il diploma di maestro elementare nel 1925 e si abilita poi a insegnare matematica e fisica. Nel 1928 consegue il dottorato con una tesi sul metodo della psicologia.
+
+      Aveva un carattere combattivo. Metteva la critica al primo posto, ma accettava con fatica chi non condivideva fino in fondo le sue idee. Nel mondo filosofico britannico rimase piuttosto isolato.
+  - kind: LOGICA
+    title: Un controesempio pesa più di mille conferme
+    sources: [sep-popper, iep-popper]
+    body: |
+      Tra confermare e smentire c'è un'asimmetria logica. Nessun numero di cigni bianchi dimostra che tutti i cigni sono bianchi. Un solo cigno nero basta a mostrare che la frase è falsa.
+
+      Per questo le conferme facili valgono poco. Conta solo quella che arriva da una previsione **rischiosa**, che poteva fallire.
+
+      Nella pratica le cose sono meno nette, e Popper lo ammette: l'osservazione contraria può essere sbagliata, e una sola non basta per abbandonare una teoria.
+
+      Popper accoglie la critica di Hume all'induzione e va oltre: per lui la scienza non la usa affatto. Non esistono osservazioni pure, perché guardiamo sempre a partire da un problema e da un'ipotesi.
+
+      Una teoria che ha superato controlli severi si dice *corroborata*. La si tiene come la migliore disponibile, in via provvisoria: non è stata dimostrata vera.
+  - kind: PENSIERO
+    title: Imparare dagli errori, nella scienza e in politica
+    sources: [sep-popper]
+    body: |
+      La falsificabilità separa la scienza da ciò che scienza non è. Non dà un voto di valore: anche idee non scientifiche possono essere illuminanti.
+
+      Lo stesso criterio vale per la società. In una società aperta le decisioni si possono criticare e correggere. Popper preferisce interventi graduali, un obiettivo alla volta, così da vedere gli effetti indesiderati e rimediare. Diffida invece di chi crede di conoscere il destino della storia.
+
+      **Un'obiezione importante:** secondo Kuhn, e altri dopo di lui, il modo in cui la scienza cambia davvero non segue la logica della falsificazione.
+
+      Marxismo e psicoanalisi gli servono come casi diversi. Il primo, a suo giudizio, faceva previsioni vere e proprie; quando fallirono, fu salvato con aggiustamenti e smise di essere scientifico. La seconda gli pareva compatibile con qualunque comportamento fin dall'inizio.
+
+      Il suo giudizio sul marxismo è stato contestato da diversi studiosi: per alcuni Marx non sosteneva molte delle tesi che Popper gli attribuisce.
+works:
+  - title: La logica della scoperta scientifica
+    originalTitle: The Logic of Scientific Discovery
+    dating: edizione inglese 1959
+    summary: >-
+      Affronta due problemi. Il primo è l'induzione: nessun numero di osservazioni dimostra una legge generale. Il secondo è la demarcazione, cioè che cosa distingua la scienza dal resto. La risposta è unica: una teoria è scientifica se esclude qualche evento osservabile e può quindi essere smentita. Popper discute poi come accettare le osservazioni di base, che sono a loro volta rivedibili, e che cosa renda una prova severa. È il testo più tecnico dei tre.
+    sources: [sep-popper]
+  - title: La società aperta e i suoi nemici
+    originalTitle: The Open Society and Its Enemies
+    dating: "1945"
+    summary: >-
+      Scritta durante la guerra, è una critica delle radici intellettuali del totalitarismo. Il bersaglio è lo storicismo, l'idea che la storia segua leggi necessarie e che qualcuno le conosca. Popper vi contrappone una società in cui le decisioni si possono criticare e correggere, con riforme graduali e verificabili. Le sue letture dei grandi filosofi del passato sono molto contestate dagli specialisti. Funziona meglio come argomento politico che come storia della filosofia.
+    sources: [sep-popper]
+  - title: Congetture e confutazioni
+    originalTitle: Conjectures and Refutations
+    dating: "1963"
+    summary: >-
+      Raccolta di saggi e conferenze, più accessibile dell'opera principale. L'idea che li unisce è che impariamo dagli errori: si propone un'ipotesi audace, poi si cerca seriamente di smentirla. In un saggio Popper racconta come il confronto tra Einstein, Marx, Freud e Adler lo portò al criterio di falsificabilità. Altri riguardano la tradizione critica, il linguaggio e la politica. È il punto di partenza consigliato, perché ogni saggio si può leggere da solo.
+    sources: [sep-popper]
+relations:
+  - to: kuhn
+    kind: CONFRONTO
+    description: Nella Struttura delle rivoluzioni scientifiche (1962) Kuhn descrive la scienza in chiave storica e sociale e nega che cresca accumulando verità. Molti vi hanno visto il superamento della posizione di Popper.
+    sources: [sep-popper]
+  - to: wittgenstein
+    kind: CRITICA
+    description: Popper lo considerava il suo grande avversario e giudicava sterile l'attenzione ai problemi di linguaggio che ne derivava.
+    sources: [sep-popper]
+exercises:
+  - title: La strategia che non sbaglia mai
+    situation: |
+      «La nostra strategia funziona. Se le vendite salgono, è merito suo. Se scendono, senza sarebbe andata peggio.»
+    question: Quale domanda faresti per capire se l'affermazione dice davvero qualcosa?
+    answer: |
+      «Quale risultato ti farebbe concludere che non funziona?» Se la risposta è nessuno, la frase è compatibile con tutto e quindi non informa su nulla.
+
+      Per renderla controllabile, fissa **prima** una soglia, una data e un termine di confronto, per esempio i negozi che non hanno adottato la strategia. Le spiegazioni aggiunte dopo per salvare l'idea sono **ipotesi ad hoc**.
+  - title: Cercare solo conferme
+    situation: |
+      Sei convinto che un fornitore sia inaffidabile. Rileggi le mail e trovi quattro ritardi.
+    question: Che cosa manca alla tua ricerca?
+    answer: |
+      Hai cercato solo ciò che ti dava ragione. Mancano le consegne puntuali e il confronto con gli altri fornitori: quattro ritardi su cinque sono molti, su duecento no.
+
+      È il **bias di conferma**. Il rimedio di Popper è cercare la prova contraria più forte: se l'idea resiste, vale di più.
+  - title: Cambiare tutto o un passo alla volta
+    situation: |
+      La direzione vuole introdurre un nuovo metodo di riordino in tutti i 40 negozi dal primo del mese, «così i benefici arrivano subito».
+    question: Come trasformeresti la decisione in una prova da cui imparare?
+    answer: |
+      Parti da pochi negozi e da un solo cambiamento. Scrivi prima quale risultato ti farebbe tornare indietro, per esempio più rotture di stock dopo sei settimane. Confronta con negozi simili che non hanno cambiato.
+
+      Se cambi tutto insieme e qualcosa peggiora, non sai perché, e tornare indietro costa molto di più.
+
+      **Quando non vale:** se il ritardo provoca un danno grave, o se il metodo funziona solo con tutti i negozi, la gradualità può essere la scelta sbagliata.

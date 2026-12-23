@@ -1,0 +1,108 @@
+slug: simone-weil
+thesis: Pensare è prestare attenzione, non prendere posizione prima di aver guardato.
+born: 3 febbraio 1909, Parigi
+died: 24 agosto 1943, Ashford
+places: Parigi, Le Puy, Marsiglia, New York, Londra
+language: francese
+sections:
+  - kind: VITA
+    title: Dalla cattedra alla fabbrica
+    sources: [sep-weil, iep-weil]
+    body: |
+      Nasce a Parigi in una famiglia ebraica colta e non religiosa. Il fratello André diventerà un grande matematico. Al liceo ha come maestro il filosofo Alain, che le insegna a pensare scrivendo.
+
+      Insegna filosofia nei licei di provincia e intanto aiuta i disoccupati e fa lezione agli operai. Nel 1934 lascia la scuola e lavora per mesi in fabbrica, perché vuole conoscere quella condizione dall'interno. L'esperienza la segna per sempre: la fatica peggiore, scrive, è l'umiliazione.
+
+      Parte per la Spagna in guerra a fianco dei repubblicani. Negli anni successivi si avvicina al cristianesimo, ma sceglie di restare fuori dalla Chiesa.
+
+      Con l'occupazione tedesca lascia la Francia. Da Londra lavora per la Resistenza e scrive molto in pochi mesi. Muore di tubercolosi nel 1943, a trentaquattro anni. Quasi tutti i suoi libri escono dopo.
+  - kind: LOGICA
+    title: Pro o contro non è pensare
+    sources: [sep-weil, fr-partiti]
+    body: |
+      In un saggio del 1943 Weil descrive un difetto che trova ovunque, dalla politica alla scuola. Davanti a una questione ci si chiede subito se essere **pro o contro**. Poi si cercano argomenti per la posizione presa. L'operazione di schierarsi ha sostituito quella di pensare.
+
+      Il motivo, secondo lei, è che chi entra in un gruppo accetta in blocco le sue posizioni, comprese quelle che non ha mai esaminato. Per restare fedele deve talvolta mentire, agli altri o a se stesso.
+
+      Il rimedio è guardare un problema finché non mostra i suoi lati, e accettare la **contraddizione** come segnale. Se due affermazioni necessarie si scontrano, c'è qualcosa da capire meglio.
+
+      La proposta politica del saggio, abolire i partiti, è radicale e molto discutibile: senza organizzazione, chi ha meno voce rischia di averne ancora meno. La diagnosi resta acuta anche per chi respinge la cura.
+  - kind: PENSIERO
+    title: Attenzione, forza, radici
+    sources: [sep-weil, iep-weil]
+    body: |
+      L'**attenzione** è l'idea centrale. Non è uno sforzo dei muscoli e non è concentrazione forzata. È sospendere il proprio pensiero, lasciarlo disponibile, e permettere alla realtà di entrare. Vale per un problema di geometria e per una persona che soffre: chiederle davvero «che cosa ti accade?» è raro e difficile.
+
+      La **forza** trasforma in cosa chi la subisce, e inebria chi la usa. Weil la vede nell'*Iliade*, nella guerra, nella catena di montaggio.
+
+      Distingue il dolore dalla sventura, che colpisce insieme il corpo, l'anima e la posizione sociale, e toglie anche le parole per dirla.
+
+      Nell'ultima opera sostiene che gli obblighi verso l'essere umano vengono prima dei diritti. Tra i bisogni dell'anima mette il radicamento, cioè partecipare a una comunità viva. Alcune pagine sulla religione sono severe e controverse, anche verso l'ebraismo.
+works:
+  - title: Nota sulla soppressione dei partiti politici
+    originalTitle: Note sur la suppression générale des partis politiques
+    dating: "1943, pubblicata nel 1950"
+    summary: >-
+      Una trentina di pagine scritte a Londra. Weil chiede se i partiti facciano più bene o più male e usa tre criteri: verità, giustizia, interesse pubblico. Conclude che un partito fabbrica passione collettiva, preme sul pensiero dei membri e ha come fine la propria crescita. La tesi è estrema, ma il ragionamento è ordinato e invita a rispondere. È il suo testo più utile per chi vuole riconoscere le pressioni di gruppo, in politica e fuori.
+    sources: [sep-weil, fr-partiti]
+  - title: La condizione operaia
+    originalTitle: La condition ouvrière
+    dating: "scritti del 1934-1942, postumo"
+    summary: >-
+      Raccoglie il diario di fabbrica, lettere e saggi. Il diario annota tempi, pezzi, errori, paga e mal di testa, senza abbellimenti. I saggi ne ricavano una riflessione: l'operaio esegue gesti di cui non conosce lo scopo, e la velocità gli impedisce di pensare. Weil chiede un lavoro in cui si capisca ciò che si fa. È un esempio raro di filosofia costruita sull'esperienza diretta, e parla anche a chi oggi lavora seguendo i tempi di un programma.
+    sources: [sep-weil, iep-weil]
+  - title: La prima radice
+    originalTitle: L'enracinement
+    dating: "1943, pubblicata nel 1949"
+    summary: >-
+      Scritta per immaginare la Francia dopo la liberazione. La prima parte elenca i bisogni dell'anima a coppie: ordine e libertà, uguaglianza e gerarchia, sicurezza e rischio. La seconda descrive lo sradicamento degli operai, dei contadini e delle nazioni. La terza cerca come ispirare un popolo senza propaganda. Parte dagli obblighi, non dai diritti. L'elenco iniziale si può leggere da solo e usare come lista di controllo per qualunque comunità.
+    sources: [sep-weil, iep-weil]
+excerpts:
+  - locus: Nota sulla soppressione dei partiti politici
+    lang: francese
+    original: l’opération de prendre parti, de prendre position pour ou contre s’est substituée à l’opération de la pensée.
+    translation: l'operazione di schierarsi, di prendere posizione a favore o contro, ha preso il posto dell'operazione del pensare.
+    translator: Traduzione del progetto
+    source: fr-partiti
+  - locus: Nota sulla soppressione dei partiti politici
+    lang: francese
+    original: La vérité est une. La justice est une. Les erreurs, les injustices sont indéfiniment variables.
+    translation: La verità è una. La giustizia è una. Gli errori e le ingiustizie variano all'infinito.
+    translator: Traduzione del progetto
+    source: fr-partiti
+relations:
+  - to: platone
+    kind: RIPRESA
+    description: È il filosofo che sente più vicino. Ne riprende l'idea di un bene che orienta il pensiero e la diffidenza verso le opinioni della folla.
+    sources: [sep-weil, iep-weil]
+exercises:
+  - title: Prima di schierarti
+    situation: |
+      In classe: «Siete favorevoli o contrari al telefono a scuola? Avete tre minuti.»
+    question: Che cosa va perso con questa domanda? Riformulala.
+    answer: |
+      Si perde l'**esame** del problema. Chi sceglie una parte cerca poi solo argomenti a favore, e il ragionamento diventa una difesa.
+
+      Riformulazione: «In quali momenti il telefono aiuta a imparare, in quali disturba, e per chi?» Si raccolgono osservazioni, si distinguono i casi, e solo alla fine si propone una regola.
+
+      Se il tempo è poco, almeno chiedi a ciascuno di scrivere un argomento **contro** la propria prima reazione.
+  - title: Fedele al gruppo
+    situation: |
+      Il tuo gruppo sostiene cinque proposte. Tu sei d'accordo con tre. Un amico ti chiede in pubblico della quarta.
+    question: Quali strade hai? Qual è il costo di ciascuna?
+    answer: |
+      **Difenderla lo stesso:** eviti attriti, ma dici ciò che non pensi. **Tacere:** onesto a metà, chi ascolta crederà che tu approvi. **Dirlo:** «Su questo la penso diversamente, resto nel gruppo per le altre ragioni.» Può costare qualche tensione.
+
+      Il segnale d'allarme di Weil è un altro: accorgersi che non si è mai **esaminata** la quarta proposta e la si difende per appartenenza.
+
+      Un gruppo sano regge il dissenso. Se non lo regge, è un'informazione sul gruppo.
+  - title: Un minuto di attenzione
+    situation: |
+      Una persona cara ti racconta un problema. Dopo venti secondi stai già preparando il consiglio.
+    question: Che cosa hai smesso di fare? Prova un'alternativa concreta.
+    answer: |
+      Hai smesso di **ascoltare lei** e hai iniziato ad ascoltare la tua risposta.
+
+      Alternativa: lascia finire, aspetta tre secondi, poi fai una sola domanda aperta, per esempio «Qual è la parte più difficile?» Quindi ripeti con parole tue ciò che hai capito e chiedi se è giusto.
+
+      Spesso il problema vero non è quello detto nella prima frase. E a volte, dopo essere stata ascoltata, la persona trova da sola il passo successivo.

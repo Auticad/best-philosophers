@@ -1,0 +1,108 @@
+slug: locke
+thesis: Prima di discutere di tutto, chiediti che cosa puoi davvero sapere.
+born: 1632, Wrington
+died: 28 ottobre 1704, Oates
+places: Wrington, Oxford, Londra, Olanda, Oates
+language: inglese
+sections:
+  - kind: VITA
+    title: Medico, segretario, esule
+    sources: [sep-locke, iep-locke]
+    body: |
+      Nasce in un villaggio inglese da una famiglia puritana. Il padre combatte nella guerra civile dalla parte del Parlamento. A Oxford la filosofia insegnata gli sembra piena di parole oscure, e preferisce la medicina e la nuova scienza sperimentale.
+
+      L'incontro decisivo è con Lord Ashley, poi conte di Shaftesbury, uno dei politici più potenti del tempo. Ne diventa medico, segretario e consigliere, e partecipa a un delicato intervento che gli salva la vita.
+
+      Quando Shaftesbury cade in disgrazia anche Locke è in pericolo. Nel 1683 si rifugia in Olanda, dove continua a scrivere. Torna in Inghilterra dopo la rivoluzione del 1688.
+
+      In pochi mesi escono le opere che lo rendono celebre: ha ormai quasi sessant'anni. Trascorre gli ultimi anni a Oates, in casa di Damaris Masham, filosofa e amica, e lì muore nel 1704.
+  - kind: LOGICA
+    title: Le parole e le idee
+    sources: [sep-locke, iep-locke, en-saggio]
+    body: |
+      Locke si presenta come un operaio che sgombra il terreno dai rifiuti che ostacolano la conoscenza. Il rifiuto più ingombrante sono le parole usate senza un'idea chiara.
+
+      Una parola, sostiene, sta per un'idea nella mente di chi parla. Se due persone collegano allo stesso termine idee diverse, credono di discutere e non si incontrano mai. Prima di litigare bisogna **definire**.
+
+      Distingue poi la conoscenza certa dall'opinione probabile. La prima copre un campo ristretto, e nella vita ci guidiamo quasi sempre con la seconda. Il consenso va quindi **proporzionato alle prove**: più forti sono, più possiamo crederci.
+
+      Chi supera quel limite cade in ciò che chiama entusiasmo, cioè scambiare la forza della propria convinzione per una prova. È un avvertimento sempre attuale. Resta difficile applicarlo con precisione, perché le prove non hanno un'unità di misura comune.
+  - kind: PENSIERO
+    title: Esperienza, diritti, tolleranza
+    sources: [sep-locke, iep-locke, en-saggio]
+    body: |
+      La mente, alla nascita, è come un foglio bianco. Le idee arrivano dall'esperienza: dalla sensazione, che ci informa del mondo, e dalla riflessione, con cui osserviamo la nostra mente. Le idee semplici le riceviamo, quelle complesse le costruiamo.
+
+      Nella politica parte da uno stato di natura in cui tutti sono liberi e uguali e hanno diritto a vita, libertà e beni. Il governo nasce dal **consenso** per proteggere questi diritti. Se li viola, il popolo può opporsi.
+
+      Difende anche la tolleranza religiosa. La fede non si può imporre con la forza, perché la forza ottiene obbedienza e non convinzione.
+
+      Vanno detti anche i limiti. Escludeva dalla tolleranza gli atei e, in pratica, i cattolici. E fu segretario dei proprietari della Carolina, una colonia fondata sul lavoro degli schiavi, in contrasto con ciò che scriveva sulla libertà.
+works:
+  - title: Saggio sull'intelletto umano
+    originalTitle: An Essay Concerning Human Understanding
+    dating: "1689"
+    summary: >-
+      Quattro libri su origine e limiti della conoscenza. Il primo combatte le idee innate, il secondo spiega come tutte nascono dall'esperienza, il terzo riguarda il linguaggio, il quarto il sapere, la probabilità e la fede. Contiene la celebre discussione sull'identità personale: siamo la stessa persona finché arriva la nostra coscienza, compresa la memoria. È lungo e a tratti ripetitivo. Per chi si interessa di dibattito, il terzo libro sugli abusi delle parole è forse il più utile.
+    sources: [sep-locke, iep-locke, en-saggio]
+  - title: Due trattati sul governo
+    originalTitle: Two Treatises of Government
+    dating: "1689"
+    summary: >-
+      Usciti anonimi. Il primo confuta Robert Filmer, che derivava il potere dei re da quello di Adamo. Il secondo costruisce la teoria positiva: stato di natura, proprietà fondata sul lavoro, consenso, divisione dei poteri, diritto di resistere a chi governa contro i propri fini. Ha influenzato a fondo il pensiero liberale. Il secondo si può leggere da solo. Il capitolo sulla proprietà merita attenzione critica: quanto si può prendere, e che cosa resta agli altri?
+    sources: [sep-locke, iep-locke]
+  - title: Lettera sulla tolleranza
+    originalTitle: Epistola de tolerantia
+    dating: "1689"
+    summary: >-
+      Un testo breve, scritto durante l'esilio in Olanda. Separa i compiti: lo stato si occupa dei beni di questa vita, le chiese della salvezza, e sono associazioni libere. Il magistrato non può imporre una fede, sia perché non ne ha il mandato, sia perché la costrizione non produce convinzione. Indica anche delle eccezioni, che oggi appaiono ingiuste. È utile leggerla cercando dove i principi generali e le eccezioni non vanno d'accordo.
+    sources: [sep-locke, iep-locke]
+excerpts:
+  - locus: Saggio sull'intelletto umano, Lettera al lettore
+    lang: inglese
+    original: it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge
+    translation: è già un'ambizione sufficiente lavorare come manovale che ripulisce un po' il terreno e toglie parte dei rifiuti sulla strada della conoscenza
+    translator: Traduzione del progetto
+    source: en-saggio
+  - locus: Saggio sull'intelletto umano, II, 1, 2
+    lang: inglese
+    original: Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished?
+    translation: Supponiamo dunque che la mente sia, come si dice, un foglio bianco, privo di segni e di idee. In che modo si riempie?
+    translator: Traduzione del progetto
+    source: en-saggio
+relations:
+  - to: leibniz
+    kind: CONFRONTO
+    description: Nega le idee innate che Leibniz difende. Leibniz gli rispose con un'opera intera, i Nuovi saggi.
+    sources: [sep-locke, sep-leibniz]
+exercises:
+  - title: Stiamo parlando della stessa cosa?
+    situation: |
+      «Il nostro servizio è flessibile.» «No, è rigidissimo.» La discussione va avanti da venti minuti.
+    question: Applica Locke. Quali idee diverse potrebbero stare dietro la parola?
+    answer: |
+      Per il primo può voler dire che il cliente sceglie tra molte opzioni. Per il secondo, che una volta firmato non si può cambiare nulla.
+
+      Possono avere ragione entrambi. È una **disputa di parole**, e si scioglie sostituendo il termine: «Il cliente può scegliere tra sei opzioni, ma non può modificarle prima di un anno.»
+
+      Regola pratica: se una discussione gira in tondo, vieta per cinque minuti la parola contesa e fate dire a ciascuno la stessa cosa senza usarla.
+  - title: Quanto ci credo, da zero a dieci
+    situation: |
+      Un amico è sicurissimo che il nuovo coinquilino gli abbia preso 20 euro. Prove: i soldi mancano e il ragazzo «ha una faccia strana».
+    question: Dai un peso a ciascuna prova. Quanto dovrebbe essere sicuro?
+    answer: |
+      I soldi mancanti sono un dato, compatibile con molte spiegazioni: spesi, persi, spostati, presi da altri. La faccia strana non è una prova.
+
+      Un'ipotesi possibile, quindi, non una certezza. La sua sicurezza nasce dall'irritazione: è ciò che Locke chiama **entusiasmo**, la convinzione che si garantisce da sé.
+
+      Prima di accusare: controlla le spese degli ultimi giorni, cerca bene, chiedi in modo neutro se qualcuno ha visto la banconota. Un'accusa sbagliata costa più di 20 euro.
+  - title: Il principio e l'eccezione
+    situation: |
+      Un regolamento dice: «Tutti possono esprimere critiche. Sono escluse quelle che danneggiano l'immagine del gruppo.»
+    question: L'eccezione svuota il principio? Riscrivila.
+    answer: |
+      Quasi ogni critica può danneggiare un'immagine. Chi applica la regola può quindi vietare ciò che vuole: il principio resta sulla carta.
+
+      Un'eccezione è accettabile se è **precisa**, giustificata da un danno reale e applicata a tutti allo stesso modo.
+
+      Riscrittura: «Tutti possono esprimere critiche. Non sono ammessi insulti personali e diffusione di dati riservati.» Fai la stessa prova con i tuoi principi: quali eccezioni ammetti, e perché proprio quelle?

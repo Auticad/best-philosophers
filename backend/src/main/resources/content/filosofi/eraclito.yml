@@ -1,0 +1,102 @@
+slug: eraclito
+thesis: Sapere molte cose non basta. Bisogna capire che cosa le tiene insieme.
+born: VI secolo a.C., Efeso
+died: V secolo a.C.
+places: Efeso
+language: greco
+sections:
+  - kind: VITA
+    title: Quasi solo leggende
+    sources: [sep-eraclito, iep-eraclito]
+    body: |
+      Vive a Efeso, città greca della costa ionica allora sotto il dominio persiano, vicino a Mileto. Era nel pieno della maturità intorno al 500 a.C. Il resto è incerto: gran parte degli aneddoti antichi fu inventata a partire dalle sue frasi, per illustrarne il carattere.
+
+      Secondo un racconto avrebbe rinunciato al titolo onorifico di «re» in favore del fratello. Si dice anche che abbia scritto un solo libro, depositato nel tempio di Artemide.
+
+      Il libro è perduto. Ne restano oltre cento frammenti, citati da autori successivi. Hanno la forma di sentenze brevi e spesso ambigue, e non sappiamo in quale ordine stessero. Ogni lettura di Eraclito è quindi anche una ricostruzione.
+
+      Gli antichi lo chiamavano oscuro, e lui stesso non sembra curarsi di piacere: nei frammenti critica Omero, Esiodo e Pitagora, e rimprovera i concittadini. Diogene Laerzio lo descrive superbo e sprezzante. È però un giudizio ricavato in gran parte dal suo stesso libro, quindi va preso con prudenza.
+  - kind: LOGICA
+    title: Opposti legati, non confusi
+    sources: [sep-eraclito, iep-eraclito]
+    body: |
+      Eraclito parla di un *logos*, cioè una parola, un ordine o una ragione, comune a tutti. Molti però vivono come se avessero una comprensione privata.
+
+      La sua idea più discussa è l'unità degli opposti. L'acqua di mare è purissima e pessima: buona per i pesci, dannosa per gli uomini. Non è una contraddizione, perché le due qualità valgono per soggetti diversi. Già nell'antichità fu accusato di sostenere cose incompatibili, ma oggi diversi studiosi respingono l'accusa.
+
+      Ne viene una regola pratica: davanti a due affermazioni opposte chiediti **per chi**, **quando** e **sotto quale aspetto** ciascuna è vera. Spesso il conflitto si scioglie.
+
+      Sui sensi mantiene una posizione equilibrata. Preferisce ciò che si può vedere e ascoltare, ma avverte che occhi e orecchie sono cattivi testimoni per chi non ne capisce il linguaggio. I dati servono, purché ci sia qualcuno capace di interpretarli.
+  - kind: PENSIERO
+    title: Il fiume resta perché l'acqua cambia
+    sources: [sep-eraclito, iep-eraclito]
+    body: |
+      «Tutto scorre» è la formula con cui lo si ricorda, ma viene soprattutto dal racconto di Platone. Il frammento più affidabile dice altro: su chi entra negli **stessi** fiumi scorrono acque **sempre diverse**. Il fiume resta tale proprio perché l'acqua si rinnova. Se si fermasse, sarebbe uno stagno.
+
+      Il cambiamento, quindi, non è il contrario della stabilità: può esserne la condizione. Lo stesso vale per il conflitto. Senza tensione tra forze opposte, il mondo sarebbe uniforme e senza vita.
+
+      Il fuoco è l'immagine di questo ordine: consuma e trasforma, ma secondo una misura.
+
+      I suoi predecessori di Mileto cercavano la materia originaria da cui tutto deriva. Eraclito sposta la domanda: più che una sostanza, conta la legge degli scambi. Terra, mare e fuoco si trasformano l'uno nell'altro in proporzioni costanti. È un modo di pensare per processi, non per cose.
+works:
+  - title: Sulla natura (frammenti)
+    originalTitle: Peri physeos
+    dating: intorno al 500 a.C.
+    summary: >-
+      È l'unico libro che gli viene attribuito, forse intitolato così solo in seguito. Si apre dichiarando che gli uomini non comprendono il *logos*, né prima né dopo averlo ascoltato. I frammenti toccano poi tre temi intrecciati: l'ordine della natura, con il fuoco che si trasforma in mare e terra secondo proporzioni; l'unità degli opposti; la vita umana, dal carattere alle leggi della città. Lo stile è parte del messaggio: le frasi hanno più sensi e obbligano il lettore a cercare il collegamento.
+    sources: [sep-eraclito, iep-eraclito]
+  - title: I frammenti sul fiume
+    originalTitle: B12, B49a, B91
+    summary: >-
+      Tre versioni della stessa immagine, tramandate da autori diversi. La prima distingue tra fiumi che restano gli stessi e acque che cambiano. La seconda dice che entriamo e non entriamo negli stessi fiumi. La terza nega che si possa entrare due volte nello stesso fiume. Il confronto è un ottimo esercizio sulle fonti: le ultime due possono essere parafrasi di chi citava, e cambiano il significato. Molti studiosi considerano la prima la più vicina all'originale.
+    sources: [sep-eraclito, iep-eraclito]
+  - title: I frammenti sul conflitto
+    originalTitle: B53, B80
+    summary: >-
+      Eraclito chiama la guerra padre e re di tutte le cose, e afferma che la contesa è giustizia. Non è un elogio della violenza. Il conflitto indica la tensione tra forze contrarie, che rende possibile un mondo vario: senza di essa ci sarebbe solo uniformità. Il testo aggiunge però un esempio duro, perché la guerra rende alcuni schiavi e altri liberi. Resta quindi aperta la domanda se descriva soltanto o anche giustifichi.
+    sources: [sep-eraclito]
+excerpts:
+  - locus: Frammento B40, in Diogene Laerzio, IX, 1
+    lang: greco
+    original: πολυμαθίη νόον οὐ διδάσκει
+    translation: Sapere molte cose non insegna ad avere intelligenza.
+    translator: Traduzione del progetto
+    source: gr-laerzio
+  - locus: Frammento B41, in Diogene Laerzio, IX, 1
+    lang: greco
+    original: ἓν τὸ σοφόν, ἐπίστασθαι γνώμην, ὁτέη ἐκυβέρνησε πάντα διὰ πάντων
+    translation: Una sola cosa è la sapienza, conoscere il pensiero che governa tutte le cose attraverso tutte.
+    translator: Traduzione del progetto
+    source: gr-laerzio
+relations:
+  - to: platone
+    kind: CONFRONTO
+    description: Platone gli attribuisce l'idea che tutto passa e nulla resta. I frammenti raccontano una posizione più sottile, in cui qualcosa permane proprio grazie al cambiamento.
+    sources: [sep-eraclito, iep-eraclito]
+exercises:
+  - title: Due colleghi, una riunione
+    situation: |
+      «La riunione è stata utilissima.» «La riunione è stata una perdita di tempo.» Parlano dello stesso incontro.
+    question: Le due frasi si contraddicono? Che cosa chiederesti?
+    answer: |
+      Non per forza. Manca il soggetto per cui la riunione è utile. Chi doveva decidere ha avuto le informazioni, chi già le conosceva ha perso un'ora.
+
+      Completa ogni frase: utile **per chi** e **per fare che cosa**? Se dopo il completamento restano opposte, il disaccordo è reale. Se no, hai trovato una soluzione: invitare solo chi deve decidere.
+  - title: Molti dati, nessuna idea
+    situation: |
+      Un report ha 60 grafici. Alla domanda «quindi che cosa facciamo?» nessuno sa rispondere.
+    question: Come useresti il frammento sul sapere molte cose?
+    answer: |
+      Accumulare informazioni non equivale a capire. Parti dalla decisione da prendere e tieni solo i grafici che potrebbero cambiarla.
+
+      Prova di controllo: se un numero fosse il doppio, faresti qualcosa di diverso? Se la risposta è no, quel grafico descrive ma non aiuta a decidere.
+  - title: È ancora la stessa azienda?
+    situation: |
+      In vent'anni un'impresa ha cambiato sede, prodotti e tutti i dipendenti. In un dibattito uno sostiene che è la stessa, l'altro che non lo è più.
+    question: Difendi prima una tesi, poi l'altra. Su che cosa si gioca davvero la discussione?
+    answer: |
+      **È la stessa:** come il fiume, conserva la continuità pur cambiando materia. Ha gli stessi contratti, lo stesso nome, una storia ininterrotta.
+
+      **Non lo è più:** se cambiano tutti gli elementi che la rendevano riconoscibile, resta solo un'etichetta.
+
+      **Il nodo:** i due usano criteri diversi di identità. Un tribunale guarda alla continuità giuridica, un cliente alla qualità. Prima di discutere, conviene dichiarare quale criterio serve e perché.

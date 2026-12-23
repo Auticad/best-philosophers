@@ -1,0 +1,108 @@
+slug: pascal
+thesis: Ci si convince meglio con le ragioni trovate da soli.
+born: 19 giugno 1623, Clermont
+died: 19 agosto 1662, Parigi
+places: Clermont, Rouen, Parigi, Port-Royal
+language: francese
+sections:
+  - kind: VITA
+    title: Calcolo, vuoto e fede
+    sources: [sep-pascal, iep-pascal]
+    body: |
+      Nasce a Clermont, perde la madre a tre anni ed è istruito dal padre. È precocissimo in matematica. Per aiutare il padre, che calcolava le tasse a Rouen, progetta una macchina per fare i conti.
+
+      Studia il vuoto e la pressione dell'aria con esperimenti controllati, contro chi negava per principio che il vuoto potesse esistere. Nel 1654, in uno scambio di lettere con Fermat sui giochi d'azzardo, getta le basi del calcolo delle probabilità.
+
+      Nello stesso anno un'esperienza religiosa lo segna profondamente. Si avvicina al monastero di Port-Royal, dove la sorella è suora, e ne difende la causa nelle *Provinciali*, uscite anonime.
+
+      Ha una salute fragile per tutta la vita. Muore a trentanove anni, lasciando centinaia di appunti per un'opera in difesa del cristianesimo. Sono i *Pensieri*.
+  - kind: LOGICA
+    title: Convincere e decidere
+    sources: [iep-pascal, sep-pascal, fr-pensees]
+    body: |
+      Pascal distingue due modi di ragionare. Lo **spirito di geometria** parte da pochi principi chiari e deduce. Lo **spirito di finezza** coglie d'un colpo molti elementi sottili, come quando si giudica una persona. Usare l'uno al posto dell'altro porta fuori strada.
+
+      Osserva anche che crediamo più volentieri alle ragioni trovate da noi. Chi vuole correggere qualcuno dovrebbe prima riconoscere da quale lato la sua idea è vera, e poi mostrargli il lato che non ha visto.
+
+      La sua mossa più famosa è la **scommessa**. Se non possiamo sapere se Dio esiste, dobbiamo comunque scegliere come vivere. Pascal invita a confrontare quanto si può vincere e perdere in ogni caso, e conclude che conviene credere.
+
+      Il ragionamento ha inaugurato la teoria delle decisioni. L'obiezione più nota: le possibilità non sono solo due, perché le religioni sono molte e promettono cose incompatibili.
+  - kind: PENSIERO
+    title: Una canna che pensa
+    sources: [sep-pascal, iep-pascal, fr-pensees]
+    body: |
+      L'uomo è una canna, la più fragile della natura, ma una canna che pensa. L'universo può schiacciarlo, eppure lui sa di morire e l'universo no. Tutta la sua dignità sta nel pensiero: impegniamoci dunque a pensare bene.
+
+      La condizione umana è fatta di grandezza e miseria insieme. Chi vede solo la prima diventa presuntuoso, chi vede solo la seconda dispera.
+
+      Perché siamo sempre indaffarati? Pascal risponde con il **divertimento**, cioè la distrazione. Giochi, incarichi e conversazioni ci evitano di restare soli con noi stessi. La descrizione sembra scritta per chi controlla di continuo il telefono.
+
+      La ragione, inoltre, non basta a tutto. I primi principi si sentono con il cuore, che per lui è una forma di conoscenza immediata, non un semplice sentimento. Chi non crede può accettare l'analisi e respingere la soluzione religiosa.
+works:
+  - title: Pensieri
+    originalTitle: Pensées
+    dating: "pubblicati postumi nel 1670"
+    summary: >-
+      Appunti per una difesa del cristianesimo che Pascal non riuscì a scrivere. Alcuni sono pagine compiute, altri una sola riga. Trattano miseria e grandezza dell'uomo, distrazione, giustizia, abitudine, scommessa. Non esiste un ordine definitivo: ogni edizione sceglie il proprio, e per questo i frammenti hanno numeri diversi. Si presta a una lettura a piccole dosi. Attenzione alle frasi isolate, perché alcune riportano la voce di un avversario che l'autore intendeva poi discutere.
+    sources: [sep-pascal, iep-pascal, fr-pensees]
+  - title: Le provinciali
+    originalTitle: Les provinciales
+    dating: "1656-1657"
+    summary: >-
+      Diciotto lettere uscite anonime, in piena polemica religiosa, a difesa del teologo Arnauld. Nelle prime un narratore ingenuo interroga dei gesuiti, che si compromettono da soli spiegando come giustificare quasi ogni azione. Il bersaglio è la casistica troppo indulgente, per esempio l'idea che basti cambiare intenzione per rendere lecito un atto. È un capolavoro di ironia. Va letto sapendo che è un testo di parte, che sceglie le citazioni più imbarazzanti degli avversari.
+    sources: [sep-pascal, iep-pascal]
+  - title: Dello spirito geometrico
+    originalTitle: De l'esprit géométrique
+    dating: "postumo"
+    summary: >-
+      Due frammenti sul metodo. Il primo descrive l'ideale della dimostrazione: definire ogni termine e provare ogni proposizione. L'ideale è irraggiungibile, perché si arriva sempre a parole e principi che non si possono spiegare con altri più chiari, e la geometria insegna ad accettarlo senza rinunciare al rigore. Il secondo riguarda l'arte di persuadere, che deve tener conto sia della ragione sia di ciò che piace. Poche pagine, utilissime per chi scrive o discute.
+    sources: [sep-pascal, iep-pascal]
+excerpts:
+  - locus: Pensieri, Lafuma 737, Brunschvicg 10
+    lang: francese
+    original: On se persuade mieux pour l’ordinaire par les raisons qu’on a soi-même trouvées que par celles qui sont venues dans l’esprit des autres.
+    translation: Di solito ci si convince meglio con le ragioni che abbiamo trovato da soli che con quelle venute in mente ad altri.
+    translator: Traduzione del progetto
+    source: fr-pensees
+  - locus: Pensieri, Lafuma 200, Brunschvicg 347
+    lang: francese
+    original: "Travaillons donc à bien penser: voilà le principe de la morale."
+    translation: Impegniamoci dunque a pensare bene, ecco il principio della morale.
+    translator: Traduzione del progetto
+    source: fr-pensees
+relations:
+  - to: agostino
+    kind: RIPRESA
+    description: Attraverso Port-Royal e il giansenismo adotta la dottrina agostiniana della grazia e della debolezza della volontà umana.
+    sources: [iep-pascal, sep-pascal]
+exercises:
+  - title: Da quale lato ha ragione?
+    situation: |
+      Un collega si oppone al nuovo software: «Con quello vecchio non abbiamo mai perso un dato.»
+    question: Segui il consiglio di Pascal. Riconosci il lato vero, poi mostra quello che non ha visto, con una domanda.
+    answer: |
+      **Lato vero:** «Hai ragione, il vecchio sistema è affidabile sui dati, e il nuovo deve esserlo almeno altrettanto.»
+
+      **Lato non visto, come domanda:** «Quanto tempo ci costa ricopiare gli ordini a mano, e quanti errori nascono lì?»
+
+      La domanda conta: se la risposta la trova lui, sarà più convinto. Accetta però il rischio che la risposta ti sorprenda. Se è solo un trucco per portarlo dove vuoi, se ne accorgerà.
+  - title: La scommessa in azienda
+    situation: |
+      Una copia di sicurezza dei dati costa 600 euro l'anno. Il responsabile dice: «Non è mai successo niente, sono soldi buttati.» Una perdita costerebbe 40.000 euro.
+    question: Imposta il confronto. Quale probabilità annua di perdita rende conveniente la spesa? Che cosa manca al calcolo?
+    answer: |
+      Conviene se la probabilità, moltiplicata per 40.000, supera 600, cioè oltre l'**1,5 per cento** l'anno.
+
+      Mancano due elementi. La copia potrebbe non funzionare al bisogno, quindi va provata. E un'azienda piccola può non sopravvivere a una perdita di quella entità: in quel caso conviene pagare anche per probabilità più basse.
+
+      La frase «non è mai successo» descrive il passato. Non è una stima del rischio.
+  - title: Dieci minuti senza niente
+    situation: |
+      Durante una pausa prendi il telefono senza un motivo preciso. Succede molte volte al giorno.
+    question: Che cosa direbbe Pascal? Proponi una prova e un'obiezione alla sua spiegazione.
+    answer: |
+      Direbbe che la distrazione serve a non restare soli con i propri pensieri.
+
+      **Prova:** per una settimana, una volta al giorno, dieci minuti senza schermi né musica. Annota che cosa ti viene in mente: un fastidio, un'idea, una decisione rimandata?
+
+      **Obiezione:** esistono spiegazioni più semplici, come l'abitudine e applicazioni progettate per attirare attenzione. Le cause possono sommarsi. Una spiegazione affascinante va confrontata con quelle banali prima di essere accettata.

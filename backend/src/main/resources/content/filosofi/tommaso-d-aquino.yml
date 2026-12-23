@@ -1,0 +1,116 @@
+slug: tommaso-d-aquino
+thesis: Prima di rispondere, esponi le obiezioni migliori contro di te.
+born: 1225 circa, nei pressi di Aquino
+died: 7 marzo 1274, Fossanova
+places: Roccasecca, Napoli, Parigi, Colonia, Roma
+language: latino
+sections:
+  - kind: VITA
+    title: Il frate che la famiglia non voleva
+    sources: [sep-tommaso, iep-tommaso]
+    body: |
+      Nasce in una famiglia nobile legata al territorio di Aquino, tra Roma e Napoli. Studia da bambino nell'abbazia di Montecassino, poi a Napoli, dove incontra Aristotele e i domenicani.
+
+      Entra nell'ordine contro il volere dei genitori, che avevano altri piani. I familiari lo fanno trattenere a Roccasecca per circa un anno, ma lui non cambia idea e alla fine cedono.
+
+      Studia a Parigi e a Colonia con Alberto Magno, che stava portando nel pensiero cristiano la filosofia greca e araba. Insegna poi a Parigi, a Roma e a Napoli, e scrive a un ritmo impressionante.
+
+      Alla fine del 1273 smette di scrivere. Dice che tutto ciò che ha scritto gli sembra paglia rispetto a quanto gli è stato rivelato. La *Somma teologica* resta incompiuta. Muore pochi mesi dopo, in viaggio, nell'abbazia di Fossanova.
+  - kind: LOGICA
+    title: La struttura della questione
+    sources: [sep-tommaso, la-somma]
+    body: |
+      Ogni articolo della *Somma* ha la stessa forma. Pone una domanda a cui si può rispondere sì o no. Elenca le **obiezioni** contro la tesi che difenderà. Cita un'autorità in senso opposto. Espone la propria risposta. Infine replica alle obiezioni, una per una.
+
+      Lo schema viene dalle dispute universitarie e obbliga a una disciplina: chi scrive deve conoscere le ragioni contrarie prima di dare le proprie. Molte repliche non dicono «è falso», ma «è vero in un senso e falso in un altro». Distinguere è lo strumento principale.
+
+      Sulle autorità è netto. In ciò che dipende dalla ragione umana, l'argomento «lo ha detto un grande autore» è il più debole di tutti. Fa eccezione, per lui, la rivelazione divina.
+
+      Il limite del formato è evidente: le obiezioni le sceglie l'autore. Per usarlo onestamente bisogna cercare quelle che fanno più male.
+  - kind: PENSIERO
+    title: Ragione e fede, ciascuna al suo posto
+    sources: [sep-tommaso, iep-tommaso, la-somma]
+    body: |
+      Per Tommaso la grazia non elimina la natura, la completa. La ragione può arrivare da sola a molte verità, anche su Dio. Altre, come la Trinità, si possono solo credere. Le due strade non si contraddicono.
+
+      Respinge l'argomento di Anselmo: dalla definizione di Dio non si ricava che esista. Bisogna partire da ciò che vediamo. Le sue cinque vie muovono dal cambiamento, dalle cause, da ciò che può non esistere, dai gradi di perfezione, dall'ordine delle cose. Se funzionino è ancora discusso.
+
+      Nella morale parla di **legge naturale**: la ragione riconosce alcuni beni fondamentali, come la vita e la convivenza, e il principio di fare il bene ed evitare il male. Dai principi generali ai casi concreti, però, la certezza diminuisce.
+
+      Le virtù contano più delle regole prese da sole, perché formano la capacità di giudicare bene quando la situazione è nuova.
+works:
+  - title: Somma teologica
+    originalTitle: Summa theologiae
+    dating: "interrotta alla fine del 1273"
+    summary: >-
+      Pensata per chi inizia lo studio della teologia, copre Dio, la creazione, l'agire umano, le virtù e Cristo. È divisa in tre parti e in centinaia di questioni, ciascuna composta di articoli con obiezioni e risposte. Le pagine su felicità, leggi e virtù interessano anche chi non è credente. Non si legge dall'inizio alla fine: conviene scegliere un articolo e seguirne la struttura. Un buon esempio è l'ottavo della prima questione, sull'uso degli argomenti e delle autorità.
+    sources: [sep-tommaso, iep-tommaso, la-somma]
+  - title: Somma contro i gentili
+    originalTitle: Summa contra gentiles
+    dating: "iniziata intorno al 1259"
+    summary: >-
+      Quattro libri che separano ciò che la ragione può dimostrare da ciò che si accetta per fede. I primi tre trattano Dio, la creazione e il fine dell'uomo con argomenti filosofici, senza presupporre la Bibbia: con chi non la riconosce, osserva Tommaso, bisogna ricorrere alla ragione, che tutti condividono. Il quarto riguarda i misteri della fede. Il discorso è più continuo che nella *Somma teologica*. È istruttivo per l'idea di fondo, cercare con l'interlocutore un terreno comune.
+    sources: [sep-tommaso]
+  - title: L'unità dell'intelletto contro gli averroisti
+    originalTitle: De unitate intellectus contra Averroistas
+    dating: "1270"
+    summary: >-
+      Una polemica scritta a Parigi contro chi, seguendo Averroè, sosteneva che l'intelletto sia uno solo per tutti. Tommaso accetta di discutere sul terreno degli avversari, cioè i testi di Aristotele e la sola ragione. L'obiezione centrale è semplice: se a pensare fosse un unico intelletto, non si potrebbe dire che questa persona, qui e ora, capisce. Il tono è più acceso del solito. Mostra come si critica una tesi usando soltanto fonti che l'altro accetta.
+    sources: [sep-tommaso, sep-averroe]
+excerpts:
+  - locus: Somma teologica, I, q. 1, a. 8, ad 2
+    lang: latino
+    original: licet locus ab auctoritate quae fundatur super ratione humana, sit infirmissimus
+    translation: L'argomento d'autorità, quando si fonda sulla ragione umana, è il più debole di tutti
+    translator: Traduzione del progetto
+    source: la-somma
+  - locus: Somma teologica, I, q. 1, a. 8, ad 2
+    lang: latino
+    original: Cum enim gratia non tollat naturam, sed perficiat, oportet quod naturalis ratio subserviat fidei
+    translation: Poiché la grazia non elimina la natura, ma la porta a compimento, è giusto che la ragione naturale sia al servizio della fede
+    translator: Traduzione del progetto
+    source: la-somma
+relations:
+  - to: aristotele
+    kind: RIPRESA
+    description: Commenta molte sue opere e ne usa i concetti per costruire la propria filosofia, modificandoli dove la fede lo richiede.
+    sources: [sep-tommaso, iep-tommaso]
+  - to: averroe
+    kind: CRITICA
+    description: Ne usa i commenti, ma combatte la tesi di un unico intelletto per tutti gli esseri umani.
+    sources: [sep-tommaso, sep-averroe]
+  - to: anselmo
+    kind: CRITICA
+    description: Nega che dalla sola definizione di Dio si possa dimostrare che esiste. Occorre partire dall'esperienza.
+    sources: [sep-tommaso]
+exercises:
+  - title: Scrivi un articolo della Somma
+    situation: |
+      Tesi: «L'azienda dovrebbe passare alla settimana di quattro giorni.» Tu sei favorevole.
+    question: Scrivi le due obiezioni più forti contro di te, poi rispondi distinguendo.
+    answer: |
+      **Obiezione 1:** i clienti chiamano anche di venerdì. **Obiezione 2:** lo stesso lavoro in meno ore aumenta lo stress.
+
+      **Alla 1:** è vero se tutti riposano lo stesso giorno, non se si fanno turni. **Alla 2:** è vero se nulla cambia nel modo di lavorare, meno se si tagliano riunioni e attività inutili. Va verificato con una prova di tre mesi.
+
+      Se le obiezioni che hai scritto ti sembrano facili da battere, non sono le più forti. Chiedile a chi è contrario.
+  - title: Lo dice l'esperto
+    situation: |
+      «Questo investimento è sicuro, lo consiglia un premio Nobel.»
+    question: Perché per Tommaso l'argomento è debole? Quando un'autorità merita comunque peso?
+    answer: |
+      Il parere non contiene la ragione per cui la tesi sarebbe vera. È un **appello all'autorità**.
+
+      Pesa di più quando l'esperto parla del proprio campo, non ha interessi in gioco, rispecchia l'opinione prevalente tra i colleghi e si possono conoscere i suoi motivi. Un Nobel per la chimica che consiglia un fondo non soddisfa nemmeno la prima condizione.
+
+      Uso corretto: l'autorità ti dice dove guardare. Poi chiedi: su quali dati si basa, e che cosa intende per «sicuro»?
+  - title: In che senso?
+    situation: |
+      Due colleghi litigano. «Il progetto è finito.» «No, non è finito per niente.»
+    question: Usa la distinzione per far emergere che cosa sostiene ciascuno.
+    answer: |
+      Forse è finito **nello sviluppo** e non **nei collaudi**. Oppure è finito ciò che era previsto dal contratto, ma non ciò che il cliente si aspetta.
+
+      La domanda «in che senso?» trasforma uno scontro in due affermazioni compatibili, su cui si può lavorare.
+
+      Attenzione all'abuso: distinguere serve a chiarire, non a evitare una risposta. Dopo la distinzione bisogna dire quale senso conta per la decisione da prendere, qui probabilmente la data di consegna.

@@ -1,0 +1,101 @@
+slug: buddha
+thesis: Non credere a una cosa solo perché è tradizione, è scritta o la dice un maestro.
+born: V secolo a.C. secondo gli studi recenti, area di confine tra India e Nepal
+died: a circa ottant'anni, secondo la tradizione
+places: India settentrionale
+language: insegnamenti orali, poi raccolti in pali e in altre lingue
+sections:
+  - kind: VITA
+    title: Siddhartha, poi il Risvegliato
+    sources: [sep-buddha, iep-buddha]
+    body: |
+      *Buddha* è un titolo e significa «risvegliato». Il nome è Siddhartha Gautama, del clan degli Shakya. La tradizione lo vuole di famiglia nobile e racconta che visse ottant'anni.
+
+      Le date sono incerte. Per molto tempo gli studiosi hanno indicato circa 560-480 a.C. Dopo un convegno tenuto a Gottinga nel 1988 il consenso è caduto, e oggi molti lo collocano circa un secolo più tardi.
+
+      Lascia la vita di casa e si unisce agli asceti itineranti, un movimento molto vario che cercava la liberazione. Rifiuta sia il piacere senza freni sia la mortificazione estrema. Le biografie complete furono scritte secoli dopo: ai primi discepoli premevano gli insegnamenti, più dei dettagli della vita.
+
+      Gli insegnamenti furono trasmessi a voce e fissati per iscritto più tardi. Per la filosofia la fonte principale sono le raccolte in pali, i *Nikaya*. Nessuno può garantire che riportino le parole esatte del Buddha: gli studiosi le considerano il materiale migliore di cui disponiamo, non una registrazione fedele.
+  - kind: LOGICA
+    title: Come valutare chi dice di avere ragione
+    sources: [iep-buddha, sep-buddha, pi-kalama]
+    body: |
+      I Kalama sono confusi: arrivano maestri diversi, ognuno esalta la propria dottrina e disprezza le altre. Il Buddha dice che fanno bene a dubitare. Non basta la tradizione, né un testo sacro, né la coerenza logica, né il rispetto per un maestro. Bisogna riconoscere da sé se una pratica porta danno o beneficio.
+
+      Il testo è spesso letto come un invito a credere solo alla propria esperienza. È una semplificazione. Anche l'esperienza va esaminata, perché è condizionata da desideri e avversioni, e conta il parere delle persone sagge.
+
+      In altri casi il Buddha rifiuta la domanda. A chi chiede dove va il risvegliato dopo la morte, risponde con un paragone: dove va un fuoco quando si spegne?
+
+      L'atteggiamento sta quindi tra due estremi: il dogmatismo di chi dice «solo questo è vero» e lo scetticismo di chi rinuncia a prendere posizione. La stessa dottrina va usata, non adorata. Un'altra immagine la paragona a una zattera: serve ad attraversare il fiume, non a essere portata sulle spalle una volta arrivati.
+  - kind: PENSIERO
+    title: La sofferenza ha una causa
+    sources: [sep-buddha, iep-buddha]
+    body: |
+      L'insegnamento centrale ha quattro punti: c'è la sofferenza, ha un'origine, può cessare, esiste una via per farla cessare. Somiglia al ragionamento di un medico: sintomo, causa, prognosi, cura.
+
+      La sofferenza dipende anche dall'idea di un «io» stabile. Il Buddha esamina gli elementi che compongono la persona, corpo, sensazioni, percezioni, impulsi e coscienza: cambiano tutti, e nessuno è un sé permanente. «Persona» resta un nome utile per un insieme di processi collegati.
+
+      Alcuni studiosi osservano che nega il sé in questi elementi, senza escludere in modo esplicito ogni altra possibilità. La tradizione indiana lo ha però inteso come una negazione completa.
+
+      Ogni cosa nasce in dipendenza da condizioni: se cambiano le condizioni, cambia il risultato. Questa idea spiega la via d'uscita e solleva anche un problema. Se non c'è un io permanente, chi rinasce e chi raccoglie i frutti delle azioni? La risposta è una continuità di cause, non di sostanza. Il dibattito su questo punto ha impegnato la filosofia buddhista per secoli.
+works:
+  - title: Discorso ai Kalama
+    originalTitle: Kesamuttisutta, Anguttara Nikaya, 3.65
+    summary: >-
+      Gli abitanti di Kesamutta chiedono come distinguere tra maestri che si contraddicono. La risposta elenca dieci motivi insufficienti per accettare una dottrina, dal sentito dire al prestigio di chi parla. Poi propone un esame: avidità, odio e illusione portano a fare del male? Gli interlocutori rispondono da soli, passo per passo. È uno dei testi antichi più vicini all'idea di pensiero critico, ma si riferisce a scelte di vita, non a qualunque tipo di conoscenza.
+    sources: [pi-kalama, iep-buddha]
+  - title: Dhammapada
+    originalTitle: Dhammapada
+    summary: >-
+      Raccolta di versi del canone pali, tra i testi buddhisti più letti. Si apre affermando che la mente precede gli stati che viviamo: chi parla o agisce con mente corrotta è seguito dal dolore, come la ruota segue il piede dell'animale che tira il carro. Subito dopo un verso parla dell'odio: chi continua a ripetersi «mi ha insultato, mi ha battuto» non se ne libera. La forma poetica aiuta la memoria, ma gli argomenti vanno cercati nei discorsi.
+    sources: [pi-dhammapada]
+  - title: La parabola della freccia
+    originalTitle: Majjhima Nikaya, 63
+    summary: >-
+      Un discepolo minaccia di andarsene se il Buddha non gli dirà se il mondo è eterno. La risposta è un paragone: un uomo colpito da una freccia rifiuta le cure finché non saprà chi l'ha tirata e di quale legno è fatta. Morirebbe prima. Il punto non è che le domande teoriche siano sciocche, ma che alcune non aiutano a risolvere il problema urgente. In altri casi, quando serve, il Buddha discute anche questioni molto astratte.
+    sources: [sep-buddha]
+excerpts:
+  - locus: Discorso ai Kalama, Anguttara Nikaya, 3.65
+    lang: pali
+    original: Etha tumhe, kālāmā, mā anussavena, mā paramparāya, mā itikirāya
+    translation: Voi, Kalama, non affidatevi a ciò che si tramanda, né a una successione di maestri, né al sentito dire.
+    translator: Traduzione del progetto
+    source: pi-kalama
+  - locus: Dhammapada, 1
+    lang: pali
+    original: Manopubbaṅgamā dhammā, manoseṭṭhā manomayā
+    translation: Gli stati che viviamo sono preceduti dalla mente, guidati dalla mente, fatti di mente.
+    translator: Traduzione del progetto
+    source: pi-dhammapada
+relations:
+  - to: pascal
+    kind: CONFRONTO
+    description: In alcuni discorsi il Buddha invita a valutare i benefici di seguire un'opinione quando non si ha certezza. Gli studiosi vi hanno visto una somiglianza con la scommessa di Pascal, senza alcun contatto storico.
+    sources: [iep-buddha]
+exercises:
+  - title: Lo dicono tutti
+    situation: |
+      «Quel metodo di studio funziona: lo usano da generazioni, c'è scritto in un libro famoso e lo consiglia il mio professore.»
+    question: Quanti motivi elencati nel discorso ai Kalama trovi? Che cosa faresti al loro posto?
+    answer: |
+      Tre: la tradizione, il testo, il rispetto per un maestro. Nessuno prova che il metodo funzioni **per te**.
+
+      Non sono però senza valore: indicano che vale la pena provarlo. Poi usa la verifica: due settimane con quel metodo, due con un altro, stesso tipo di esame. Controlla anche te stesso, perché tendiamo a trovare efficace ciò che ci è piaciuto.
+  - title: Curare o discutere?
+    situation: |
+      Il sito è fermo da un'ora. In riunione si discute di chi è la colpa e se cambiare fornitore.
+    question: Qual è la freccia? E quando sarà giusto riprendere le altre domande?
+    answer: |
+      La freccia è il sito fermo: prima si ripristina il servizio, anche con una soluzione provvisoria.
+
+      Le altre domande non sono inutili, sono **fuori tempo**. Fissa subito quando affrontarle, altrimenti non lo farai: «Domani alle dieci analizziamo la causa». E cerca la causa, non il colpevole, o la prossima volta qualcuno nasconderà il problema.
+  - title: Sono fatto così
+    situation: |
+      In una discussione un amico dice: «Non posso farci niente, sono una persona impulsiva. È il mio carattere.»
+    question: Come risponderesti usando l'idea che la persona è un insieme di processi? Qual è l'obiezione?
+    answer: |
+      **Risposta:** «impulsivo» riassume alcuni comportamenti in certe situazioni, non descrive una sostanza immutabile. Se dipende da condizioni, come stanchezza, fretta o certi argomenti, si può intervenire su quelle. L'etichetta trasforma un'abitudine in un destino.
+
+      **Obiezione:** alcune tendenze sono davvero stabili, e negarlo può far sentire in colpa chi non riesce a cambiare.
+
+      **Sintesi:** chiedi «in quali casi non lo sei stato?». Un'eccezione mostra dove si può lavorare, senza promettere che sia facile.

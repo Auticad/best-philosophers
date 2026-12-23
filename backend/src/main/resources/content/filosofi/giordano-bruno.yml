@@ -1,0 +1,108 @@
+slug: giordano-bruno
+thesis: Quello che non vedi non è per questo inesistente.
+born: 1548, Nola
+died: 17 febbraio 1600, Roma
+places: Nola, Napoli, Ginevra, Parigi, Londra, Wittenberg, Venezia, Roma
+language: italiano e latino
+sections:
+  - kind: VITA
+    title: Sempre in fuga
+    sources: [sep-bruno, iep-bruno]
+    body: |
+      Nasce a Nola, vicino a Napoli, ed entra giovane nel convento domenicano di San Domenico Maggiore. Legge autori proibiti e discute i dogmi. Nel 1576, quando si apre un processo contro di lui, fugge.
+
+      Inizia una vita da errante: Ginevra, la Francia, Londra, la Germania, Praga. Insegna l'arte della memoria e filosofia, e quasi ovunque finisce per litigare. Riesce a farsi scomunicare da cattolici, calvinisti e luterani.
+
+      Nel 1591 accetta l'invito del nobile veneziano Giovanni Mocenigo, che l'anno dopo lo denuncia all'Inquisizione. Trasferito a Roma nel 1593, resta sotto processo per sette anni.
+
+      Alla fine rifiuta di ritrattare. Viene bruciato vivo a Campo de' Fiori il 17 febbraio 1600. L'elenco delle tesi contestate è andato perduto, ma molte accuse note riguardavano la teologia: ridurre la condanna alla sola astronomia sarebbe inesatto.
+  - kind: LOGICA
+    title: Sensi, ragione e immaginazione
+    sources: [iep-bruno, sep-bruno, it-infinito]
+    body: |
+      Chi afferma che l'universo è finito dice, in fondo: «Si vede.» Bruno risponde che l'infinito non può essere oggetto dei sensi. Chiedere di vederlo è come voler guardare con gli occhi l'essenza di una cosa. E negarlo perché non si vede obbligherebbe a negare molto altro.
+
+      I sensi servono, ma con un ruolo preciso: stimolano la ragione, indicano, testimoniano in parte. Il **giudizio** spetta all'intelletto. L'orizzonte ne è la prova: sembra un confine, e si sposta con noi.
+
+      Un altro argomento riguarda il movimento. Lo percepiamo solo in rapporto a qualcosa di fermo. Chi è su una barca in mezzo alla corrente, e non vede le rive, non si accorge di muoversi. Quindi il fatto che la Terra ci sembri immobile non dimostra che lo sia.
+
+      Attenzione: togliere forza a una prova contraria non equivale a dimostrare la propria tesi.
+  - kind: PENSIERO
+    title: Infiniti mondi
+    sources: [sep-bruno, iep-bruno]
+    body: |
+      Copernico aveva messo il Sole al centro. Bruno va oltre e toglie il centro: l'universo è infinito, le stelle sono altri soli, attorno a cui ruotano altri mondi. La Terra non ha un posto speciale e non è fatta di una materia inferiore.
+
+      Cade così la fisica di Aristotele, che separava il cielo perfetto dal mondo che cambia. La stessa materia e le stesse leggi valgono ovunque.
+
+      Dietro c'è una tesi metafisica. A una causa infinita deve corrispondere un effetto infinito. Dio e natura si avvicinano fino quasi a coincidere, e tutto è animato da un principio interno.
+
+      Per lo scienziato di oggi le sue intuizioni colpiscono, ma il metodo no: Bruno non misura e non calcola. Arriva a idee simili alle nostre per ragioni filosofiche. Avere ragione e averne le prove sono due cose diverse.
+works:
+  - title: La cena de le Ceneri
+    originalTitle: La cena de le Ceneri
+    dating: "1584"
+    summary: >-
+      Cinque dialoghi ambientati a Londra, attorno a una cena del mercoledì delle Ceneri. Bruno racconta la discussione con due dottori di Oxford sulla teoria di Copernico e ne ridicolizza la pedanteria. Tra una scena comica e l'altra difende il moto della Terra e un universo senza confini. È il testo più vivace, e mostra anche il suo difetto: chi ha torto viene umiliato più che convinto. Interessante per ragionare su quanto il tono aiuti o danneggi un argomento.
+    sources: [sep-bruno, iep-bruno]
+  - title: De l'infinito, universo e mondi
+    originalTitle: De l'infinito, universo e mondi
+    dating: "1584"
+    summary: >-
+      In cinque dialoghi un portavoce dell'autore discute con amici e avversari se l'universo abbia un limite. Il primo riguarda il valore dei sensi e la potenza infinita della causa, gli altri rispondono agli argomenti di Aristotele uno per uno. Burchio, che difende il senso comune, si indigna più che ragionare. Gli argomenti sono di ordine filosofico, non osservazioni. Il primo dialogo è il punto da cui iniziare, perché contiene le pagine più chiare su che cosa i sensi possono provare.
+    sources: [sep-bruno, iep-bruno, it-infinito]
+  - title: De la causa, principio et uno
+    originalTitle: De la causa, principio et uno
+    dating: "1584"
+    summary: >-
+      È il fondamento teorico delle altre opere. Bruno distingue la causa, che produce le cose dall'esterno, dal principio, che le costituisce dall'interno. Sostiene che materia e forma non siano separate: la materia è viva e contiene in sé le forme. La conclusione è l'unità di tutto ciò che esiste, dietro la varietà di ciò che appare. È la lettura più astratta delle tre e conviene lasciarla per ultima. Il titolo significa «sulla causa, il principio e l'uno».
+    sources: [sep-bruno, iep-bruno]
+excerpts:
+  - locus: De l'infinito, universo e mondi, dialogo primo
+    lang: italiano del Cinquecento
+    original: Non è senso che vegga l’infinito, non è senso da cui si richieda questa conchiusione; perché l’infinito non può essere oggetto del senso
+    translation: Nessun senso vede l'infinito e a nessun senso si può chiedere questa conclusione, perché l'infinito non può essere oggetto dei sensi
+    translator: Resa in italiano di oggi del progetto
+    source: it-infinito
+  - locus: De l'infinito, universo e mondi, dialogo terzo
+    lang: italiano del Cinquecento
+    original: non possiamo apprendere il moto se non per certa comparazione e relazione a qualche cosa fissa
+    translation: possiamo percepire il movimento solo confrontandolo e mettendolo in rapporto con qualcosa di fermo
+    translator: Resa in italiano di oggi del progetto
+    source: it-infinito-3
+relations:
+  - to: aristotele
+    kind: CRITICA
+    description: Attacca l'universo finito, i luoghi naturali e la separazione tra cielo e Terra, cioè i pilastri della fisica aristotelica.
+    sources: [sep-bruno, iep-bruno, it-infinito]
+exercises:
+  - title: Non ne ho mai visto uno
+    situation: |
+      Un responsabile dice: «Qui nessuno si è mai lamentato del rumore. Quindi il problema non esiste.»
+    question: Che cosa può provare il silenzio, e che cosa no? Come faresti emergere il dato?
+    answer: |
+      Trattare l'assenza di segnalazioni come prova di assenza è un **appello all'ignoranza**.
+
+      Il silenzio diventa un indizio solo se, in presenza del problema, ci aspetteremmo di sentirne parlare. C'è un modo semplice e sicuro per segnalare? Chi l'ha fatto in passato ha avuto fastidi?
+
+      Per avere il dato: misura il rumore, fai una domanda anonima, osserva quante persone usano le cuffie. Meglio cercare che aspettare.
+  - title: Rispetto a che cosa?
+    situation: |
+      «Quest'anno siamo cresciuti del 5 per cento!»
+    question: Quali punti fermi mancano per capire se è una buona notizia?
+    answer: |
+      Come il movimento, la crescita si percepisce solo **in rapporto a qualcosa**.
+
+      Rispetto all'anno scorso, che forse era stato pessimo? Rispetto all'inflazione? Se i prezzi sono saliti del 6 per cento, in termini reali sei sceso. Rispetto al mercato? Se gli altri crescono del 12, stai perdendo terreno.
+
+      Un numero isolato non è né buono né cattivo. Prima di festeggiare, scegli il confronto che risponde alla tua domanda e dichiaralo.
+  - title: Ragione con le prove sbagliate
+    situation: |
+      Paolo aveva previsto il calo delle vendite «perché lo sentiva». Il calo c'è stato. Ora chiede che si segua il suo istinto anche sul nuovo prodotto.
+    question: Che cosa dimostra la previsione riuscita? Che cosa chiederesti a Paolo?
+    answer: |
+      Dimostra che la conclusione era giusta, non che il metodo sia affidabile. Una previsione può riuscire per caso.
+
+      Chiedi quante altre volte «lo ha sentito», e come è andata: di solito ricordiamo i successi e dimentichiamo gli errori. È un caso di **selezione dei risultati**.
+
+      L'istinto di un esperto può valere, se nasce da segnali reali. Aiuta Paolo a nominarli: clienti, tempi di risposta, reclami. Da quel momento si possono controllare.

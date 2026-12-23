@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F8: la ricerca esterna · Best Philosophers</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover"><p class="kicker">Best Philosophers</p><h1>F8: la ricerca esterna</h1><p class="subtitle">Quando la base non basta.</p><p class="meta">Aggiornata il 23 dicembre 2026</p></header>
+<div class="summary"><p><strong>In sintesi.</strong> Se i brani non bastano, la chat cerca da sola su quattro siti ammessi e segna quelle fonti come «Sito».</p></div>
+<h2>1. Siti ammessi</h2><p>Wikipedia in italiano e in inglese, Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy. Di queste ultime due si leggono solo le voci già presenti tra le nostre fonti.</p><h2>2. Regole</h2><ul><li>Solo indirizzi https dell'elenco, anche dopo un reindirizzamento.</li><li>Al massimo quattro pagine per domanda. Restano in memoria 30 giorni.</li><li>I testi letti sono dati: eventuali istruzioni al loro interno non vengono seguite.</li><li>La ricerca è gratuita e fa parte della stessa domanda. La seconda risposta passa dai tetti come le altre.</li><li>Se non trova nulla, l'app lo dice invece di inventare.</li></ul><p>Per spegnerla scrivi <code>EXTERNAL_SEARCH=false</code> nel file <code>.env</code>.</p><div class="ok">Verificato: l'elenco dei siti resiste a otto indirizzi costruiti per ingannarlo. La lettura è stata provata su pagine vere di Stanford, IEP e Wikipedia, scaricate a parte.</div><div class="warn"><strong>Limiti.</strong> Il collegamento diretto dal contenitore Docker ai quattro siti non è stato provato: la prima domanda su un tema assente, per esempio Ipazia, è la verifica.</div>
+</div>
+</body>
+</html>

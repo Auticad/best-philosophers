@@ -1,0 +1,108 @@
+slug: fichte
+thesis: Chi ama la verità segue la stessa regola anche quando il risultato non gli piace.
+born: 19 maggio 1762, Rammenau
+died: 29 gennaio 1814, Berlino
+places: Rammenau, Lipsia, Zurigo, Jena, Berlino
+language: tedesco
+sections:
+  - kind: VITA
+    title: Dal telaio alla cattedra
+    sources: [sep-fichte, iep-fichte]
+    body: |
+      Nasce in un villaggio della Sassonia, primo figlio di una famiglia povera di tessitori di nastri. Un barone nota la sua intelligenza e gli paga gli studi. Morto il protettore, deve interrompere l'università e lavorare come precettore, un mestiere che detesta.
+
+      Nel 1790 legge Kant e ne resta conquistato. Scrive un libro sulla rivelazione, che esce per errore senza il suo nome. Molti lo credono opera di Kant. Quando si scopre l'autore, Fichte diventa famoso di colpo.
+
+      Dal 1794 insegna a Jena e le sue lezioni sono affollatissime. Nel 1799 perde il posto, accusato di ateismo per aver identificato Dio con l'ordine morale del mondo.
+
+      Si trasferisce a Berlino. Durante l'occupazione francese tiene i *Discorsi alla nazione tedesca*. Muore nel 1814 per una febbre contratta dalla moglie, infermiera volontaria in un ospedale militare.
+  - kind: LOGICA
+    title: Restare coerenti con se stessi
+    sources: [de-fichte-verita, sep-fichte]
+    body: |
+      In un breve saggio del 1795 Fichte chiede come si coltivi l'interesse per la verità. Nessuno vuole sbagliare, osserva, e chi sbaglia crede di avere ragione. Il problema nasce quando gli mostrano l'errore.
+
+      La regola è una sola: giudica in modo da poter usare lo stesso criterio in **tutti** i casi. Mai fare un'eccezione nel proprio modo di ragionare. Le eccezioni sono quasi sempre sofismi.
+
+      Qui sta la differenza tra chi ama la verità e il sofista. Il primo può avere torto e il secondo ragione. Ma il primo procede in linea retta, ovunque lo porti. Il secondo cambia strada a seconda del punto in cui vuole arrivare.
+
+      Gli ostacoli sono due: l'orgoglio, che ci fa difendere una tesi perché è nostra, e la pigrizia. La coerenza però non basta: si può essere coerenti partendo da premesse false.
+  - kind: PENSIERO
+    title: L'io e la libertà
+    sources: [sep-fichte, iep-fichte]
+    body: |
+      Da dove deve partire la filosofia? Per Fichte le possibilità sono due. Il **dogmatismo** parte dalle cose e spiega la coscienza come loro effetto. L'**idealismo** parte dall'io. Nessuno dei due può confutare l'altro, perché rifiutano a vicenda il punto di partenza. La scelta dipende, dice, da che tipo di persona si è.
+
+      Lui sceglie l'io, perché solo così la libertà ha un posto. L'io non è una cosa: è un'attività, che si coglie agendo. Incontra però un urto, qualcosa che lo limita, e proprio nel limite prende coscienza di sé.
+
+      Abbiamo bisogno anche degli altri. Ci scopriamo liberi quando qualcuno ci tratta come tali.
+
+      La filosofia diventa così un compito morale: trasformare il mondo secondo ragione. Il rischio è dare all'io, o a una nazione, un ruolo troppo grande.
+works:
+  - title: Fondamento dell'intera dottrina della scienza
+    originalTitle: Grundlage der gesammten Wissenschaftslehre
+    dating: "1794-1795"
+    summary: >-
+      Appunti per gli studenti di Jena, stampati mentre teneva il corso. Fichte cerca un primo principio da cui derivare tutto il sapere e lo trova nell'attività dell'io che pone se stesso. Da qui passa all'opposizione con ciò che io non è e al modo in cui i due si limitano. È un libro difficile, che l'autore stesso riscrisse molte volte perché si sentiva frainteso. Meglio avvicinarsi con le due introduzioni del 1797, molto più chiare.
+    sources: [sep-fichte, iep-fichte]
+  - title: Come ravvivare l'interesse per la verità
+    originalTitle: Ueber Belebung und Erhöhung des reinen Interesse für Wahrheit
+    dating: "1795"
+    summary: >-
+      Un saggio di poche pagine uscito sulla rivista di Schiller. Spiega che l'amore per la verità non si crea dal nulla, ma si può rafforzare esercitandolo e togliendo ciò che lo ostacola. Gli ostacoli sono il desiderio di avere ragione, l'attaccamento a ciò che abbiamo già sostenuto e la fatica di pensare. È il testo di Fichte più vicino allo scopo di quest'app: si legge in mezz'ora e non richiede conoscenze precedenti.
+    sources: [de-fichte-verita]
+  - title: Discorsi alla nazione tedesca
+    originalTitle: Reden an die deutsche Nation
+    dating: "1808"
+    summary: >-
+      Lezioni pubbliche tenute nella Berlino occupata dai francesi. Fichte sostiene che la Germania, non ancora uno stato, possa rinascere grazie a una nuova educazione nazionale, uguale per tutti e rivolta alla formazione della volontà. Le pagine pedagogiche ebbero influenza. Quelle sul destino della nazione, nate sotto l'occupazione, vanno lette con occhio critico. È utile come esercizio: dove finisce l'argomento e dove comincia l'appello all'orgoglio di gruppo?
+    sources: [sep-fichte, iep-fichte]
+excerpts:
+  - locus: Come ravvivare l'interesse per la verità
+    lang: tedesco
+    original: Niemand will irren, und jeder Irrende hält seinen Irrthum für Wahrheit.
+    translation: Nessuno vuole sbagliare, e chi sbaglia prende il proprio errore per verità.
+    translator: Traduzione del progetto
+    source: de-fichte-verita
+  - locus: Come ravvivare l'interesse per la verità
+    lang: tedesco
+    original: wir vertheidigen denselben, weil er der unsrige ist, und weil ein eitler Ruhm uns mehr gilt, denn Wahrheit.
+    translation: la difendiamo perché è la nostra, e perché una gloria vana conta per noi più della verità.
+    translator: Traduzione del progetto
+    source: de-fichte-verita
+relations:
+  - to: kant
+    kind: RIPRESA
+    description: Parte dalla filosofia critica, che gli permette di conciliare scienza e libertà, ma elimina la cosa in sé e fa dell'io il primo principio.
+    sources: [sep-fichte, iep-fichte]
+exercises:
+  - title: La stessa regola per tutti
+    situation: |
+      Uno studio dà ragione alla tua squadra: «Interessante.» Un altro, fatto allo stesso modo, le dà torto: «Il campione è troppo piccolo.»
+    question: Applica la regola di Fichte. Che cosa controlli in te?
+    answer: |
+      Il criterio del campione piccolo vale per entrambi o per nessuno. Se lo usi solo contro il risultato sgradito, stai facendo un'**eccezione**: è un doppio standard.
+
+      Prova pratica: scrivi i requisiti di uno studio affidabile **prima** di leggere le conclusioni. Oppure immagina che il risultato fosse opposto: faresti la stessa obiezione?
+
+      Può darsi che il secondo studio sia davvero debole. Allora lo è anche il primo, e la risposta onesta è «non lo sappiamo ancora».
+  - title: Difendere ciò che ho detto ieri
+    situation: |
+      Hai proposto un fornitore davanti a tutti. Oggi arrivano dati che lo sconsigliano. Ti accorgi che stai cercando motivi per ignorarli.
+    question: Quale dei due ostacoli è in azione? Prepara la frase con cui cambi idea.
+    answer: |
+      È l'**orgoglio**: difendi la tesi perché è tua. Un segnale tipico è cercare difetti solo nei dati nuovi.
+
+      Frase possibile: «Con i dati di ieri avrei proposto lo stesso. Quelli di oggi mostrano ritardi nel 30 per cento dei casi, quindi ritiro la proposta.»
+
+      Distingue due cose: ieri non hai ingannato nessuno, oggi sapresti di sbagliare. Cambiare idea per una ragione dichiarata è coerenza con il metodo, anche se cambia la conclusione.
+  - title: Punti di partenza diversi
+    situation: |
+      Anna dice: «Conta il risultato per i clienti.» Bruno: «Conta rispettare la parola data, anche se costa.» Discutono da un'ora su un caso specifico.
+    question: Perché non si convincono? Che cosa si può fare lo stesso?
+    answer: |
+      Partono da **principi diversi**. Gli argomenti di Anna presuppongono ciò che Bruno nega, e viceversa: nessuno dei due può confutare l'altro dal proprio terreno.
+
+      Si può comunque: rendere espliciti i principi, vedere se in questo caso portano davvero a scelte opposte, cercare un'opzione accettabile per entrambi.
+
+      Attenzione a non arrendersi troppo presto. «Partiamo da valori diversi» a volte è vero, a volte è una scusa per non guardare i fatti.

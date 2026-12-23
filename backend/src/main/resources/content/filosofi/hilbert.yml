@@ -1,0 +1,112 @@
+slug: hilbert
+thesis: Dichiara da dove parti, poi controlla che non ti porti a contraddirti.
+born: 23 gennaio 1862, presso Königsberg
+died: 14 febbraio 1943, Gottinga
+places: Königsberg, Gottinga, Parigi
+language: tedesco
+sections:
+  - kind: VITA
+    title: Il matematico dei problemi
+    sources: [mt-hilbert, sep-hilbert]
+    body: |
+      Nasce vicino a Königsberg, la città di Kant. Studia e insegna lì, poi dal 1895 a Gottinga, che grazie a lui diventa la capitale mondiale della matematica. Lavora in campi molto diversi: algebra, geometria, analisi, fisica.
+
+      Nel 1900, al congresso di Parigi, presenta un elenco di problemi irrisolti per il nuovo secolo. In tutto saranno ventitré. Orientano la ricerca per decenni, e alcuni sono ancora aperti.
+
+      Negli anni Venti si dedica ai fondamenti: vuole mettere la matematica al sicuro dalle contraddizioni. Nel 1930 va in pensione e saluta con una frase diventata il suo motto: dobbiamo sapere, sapremo.
+
+      Tre anni dopo il nazismo caccia i docenti ebrei e la scuola di Gottinga viene distrutta in pochi mesi. Hilbert, ormai anziano, vede partire quasi tutti i colleghi e gli allievi. Muore nel 1943.
+  - kind: LOGICA
+    title: Che cosa garantisce un sistema
+    sources: [sep-hilbert, mt-hilbert]
+    body: |
+      Un **assioma** è un punto di partenza dichiarato. Per la tradizione doveva essere evidente. Hilbert cambia prospettiva: conta che gli assiomi siano enunciati tutti, che siano indipendenti l'uno dall'altro e soprattutto che insieme non producano contraddizioni.
+
+      Non importa che cosa siano punti, rette e piani. Importano solo le relazioni che gli assiomi stabiliscono. Così si vede con esattezza da che cosa dipende ogni risultato.
+
+      Il passo successivo è studiare le dimostrazioni come oggetti: sequenze di simboli, che si possono controllare una per una. Nasce la **teoria della dimostrazione**.
+
+      Il metodo vale anche fuori dalla matematica. Molte discussioni migliorano se si scrivono le premesse. Con un'avvertenza: un sistema coerente non è per questo vero. Anche una storia inventata bene può essere priva di contraddizioni.
+  - kind: PENSIERO
+    title: Non c'è un «non sapremo mai»
+    sources: [sep-hilbert, de-problemi, sep-goedel]
+    body: |
+      Nell'Ottocento era celebre un motto pessimista: ignoriamo e ignoreremo. Hilbert lo respinge. Ogni problema matematico ben posto, dice, ammette una risposta: una soluzione, oppure la dimostrazione che con quei mezzi è impossibile. Anche sapere che una strada è chiusa è conoscenza.
+
+      Con il suo **programma** vuole due garanzie. Che la matematica si possa scrivere in un sistema formale, e che si possa dimostrare, con mezzi elementari e sicuri, che quel sistema non si contraddice.
+
+      Nel 1931 Gödel mostra che, in questa forma, l'obiettivo non è raggiungibile. Un sistema abbastanza ricco contiene enunciati che non può decidere e non può dimostrare la propria coerenza.
+
+      Il fallimento è stato tra i più fecondi della storia. Per rispondere a Hilbert sono nati strumenti da cui dipendono la logica moderna e l'informatica.
+works:
+  - title: Fondamenti della geometria
+    originalTitle: Grundlagen der Geometrie
+    dating: "1899"
+    summary: >-
+      Riscrive la geometria di Euclide partendo da un elenco dichiarato di ventuno assiomi. Hilbert colma i passaggi che Euclide dava per scontati guardando la figura. Poi costruisce modelli in cui vale tutto tranne un assioma, per mostrare che quello è davvero indipendente. È un libro breve, diventato il modello del metodo assiomatico. Le prime pagine si seguono con la matematica delle superiori.
+    sources: [sep-hilbert, mt-hilbert]
+  - title: Problemi matematici
+    originalTitle: Mathematische Probleme
+    dating: "1900"
+    summary: >-
+      La conferenza di Parigi. L'introduzione spiega che cosa renda buono un problema: deve essere chiaro, difficile ma non inaccessibile, e capace di guidare la ricerca. Hilbert difende il rigore, che secondo lui porta anche semplicità, e l'idea che ogni questione abbia una risposta. Seguono i problemi veri e propri, molto tecnici. Le prime dieci pagine invece si leggono senza formule, e sono utili a chiunque debba imparare a formulare bene una domanda.
+    sources: [mt-hilbert, de-problemi]
+  - title: Fondamenti della matematica
+    originalTitle: Grundlagen der Mathematik
+    dating: "1934 e 1939"
+    summary: >-
+      Due volumi scritti con Paul Bernays, suo principale collaboratore sui fondamenti. Espongono in modo sistematico la logica formale e la teoria della dimostrazione, cioè lo studio matematico delle dimostrazioni. Escono dopo i teoremi di Gödel e ne tengono conto. È un'opera per specialisti. Interessa qui come esempio di serietà: un programma viene ripensato e documentato anche dopo che un risultato ne ha mostrato i limiti.
+    sources: [sep-hilbert, mt-hilbert]
+excerpts:
+  - locus: Problemi matematici, introduzione
+    lang: tedesco
+    original: "wir hören in uns den steten Zuruf: Da ist das Problem, suche die Lösung. Du kannst sie durch reines Denken finden; denn in der Mathematik giebt es kein Ignorabimus!"
+    translation: "sentiamo in noi il continuo richiamo: ecco il problema, cerca la soluzione. Puoi trovarla con il puro pensiero, perché in matematica non c'è alcun «non sapremo»!"
+    translator: Traduzione del progetto
+    source: de-problemi
+  - locus: Problemi matematici, introduzione, dove cita un matematico francese
+    lang: tedesco
+    original: Eine mathematische Theorie ist nicht eher als vollkommen anzusehen, als bis du sie so klar gemacht hast, daß du sie dem ersten Manne erklären könntest, den du auf der Straße triffst.
+    translation: Una teoria matematica non va considerata perfetta finché non l'hai resa così chiara da poterla spiegare al primo uomo che incontri per strada.
+    translator: Traduzione del progetto
+    source: de-problemi
+relations:
+  - to: kant
+    kind: RIPRESA
+    description: Alla base della matematica mette segni concreti colti in modo intuitivo, un'idea che richiama il ruolo dell'intuizione in Kant.
+    sources: [sep-hilbert]
+  - to: russell
+    kind: RIPRESA
+    description: I Principia Mathematica di Russell e Whitehead gli offrono la base logica per riprendere il lavoro sui fondamenti.
+    sources: [sep-hilbert]
+exercises:
+  - title: Scrivi gli assiomi
+    situation: |
+      «Dobbiamo aprire anche la domenica. I concorrenti lo fanno e noi stiamo perdendo clienti.»
+    question: Elenca le premesse, anche quelle non dette. Quale controlleresti per prima?
+    answer: |
+      1. I concorrenti aprono la domenica. 2. Stiamo perdendo clienti. 3. Li perdiamo **per questo motivo**. 4. Il guadagno supera il costo del personale. 5. Il personale è disponibile.
+
+      Solo le prime due erano dichiarate. La terza regge tutto ed è la meno provata: controllala per prima, per esempio chiedendo a chi non è tornato.
+
+      Scrivere le premesse non risolve il problema. Trasforma però una discussione generica in cinque domande, ognuna con una risposta possibile.
+  - title: Coerente ma falso
+    situation: |
+      Un conoscente spiega una teoria su un piano segreto. Per ogni obiezione ha una risposta, e i pezzi combaciano perfettamente.
+    question: Che cosa dimostra la coerenza? Quale domanda porta fuori dal sistema?
+    answer: |
+      La coerenza mostra solo che la teoria **non si contraddice**. Vale anche per un buon romanzo.
+
+      Il fatto che ogni obiezione venga assorbita dovrebbe insospettire: se nulla può smentirla, non dice niente di controllabile.
+
+      Domande: «Quale fatto ti farebbe cambiare idea?» «Quale previsione fai per il prossimo mese, che io possa verificare?» La coerenza è necessaria, ma per la verità serve un contatto con i fatti.
+  - title: Un problema ben posto
+    situation: |
+      Il capo dice: «Dobbiamo migliorare la comunicazione.»
+    question: Riscrivi la frase come un problema a cui si possa rispondere. Come saprai di averlo risolto?
+    answer: |
+      Versione possibile: «Nell'ultimo mese quattro ordini sono stati spediti in ritardo perché il magazzino non aveva saputo della modifica. Come facciamo ad avvisarlo entro un'ora?»
+
+      Ora è **chiaro**, si può affrontare e si vede quando è risolto: nessun ritardo per quel motivo nei prossimi due mesi.
+
+      Prova anche il test della strada: riesci a spiegarlo in due frasi a chi non lavora con te? Se no, probabilmente non è ancora chiaro neppure a voi.

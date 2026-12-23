@@ -1,0 +1,99 @@
+slug: confucio
+thesis: Riconoscere ciò che sai e ciò che non sai, questo è sapere.
+born: 551 a.C. secondo la tradizione, stato di Lu
+died: 479 a.C. secondo la tradizione
+places: Lu e altri stati cinesi
+language: cinese classico
+sections:
+  - kind: VITA
+    title: Un maestro in cerca di un buon governo
+    sources: [sep-confucio, iep-confucio]
+    body: |
+      Il nome cinese è Kongzi, «maestro Kong». Nasce nello stato di Lu, nell'attuale Shandong, in un'epoca di piccoli stati in guerra. Appartiene al ceto degli *shi*, che stava perdendo il proprio ruolo.
+
+      Secondo il racconto tradizionale ricopre cariche pubbliche a Lu, poi viaggia a lungo cercando un sovrano disposto ad ascoltarlo, senza trovarlo. Attorno a lui si forma un gruppo di discepoli.
+
+      Queste notizie vanno prese con cautela. Le fonti sono successive di decenni o di secoli, e molti episodi nacquero per illustrare un insegnamento. Nei secoli Confucio è stato presentato come maestro, saggio, quasi una divinità, e anche come bersaglio di critiche.
+
+      Sotto la dinastia Han i testi legati al suo nome divennero la base degli esami per entrare nell'amministrazione, dal 136 a.C. L'uso politico cambiò la sua immagine: un maestro che non aveva trovato un sovrano disposto ad ascoltarlo diventò il riferimento ufficiale dell'impero. Distinguere l'uomo dal simbolo resta difficile.
+  - kind: LOGICA
+    title: Studiare e pensare, insieme
+    sources: [zh-dialoghi, sep-confucio]
+    body: |
+      I *Dialoghi* non espongono una teoria della logica: contengono scambi brevi, adattati a chi fa la domanda. Alcuni passi però riguardano il modo di ragionare.
+
+      Uno definisce il sapere come onestà sui propri limiti. Un altro lega studio e riflessione: chi studia senza pensare si smarrisce, chi pensa senza studiare corre un pericolo. Nel primo caso accumuli nozioni, nel secondo costruisci sul vuoto.
+
+      Un terzo parla dei nomi. Se le parole non corrispondono alle cose, i discorsi non reggono e le azioni falliscono. Per questo, alla domanda su che cosa farebbe per prima cosa al governo, Confucio risponde: rettificare i nomi.
+
+      Lo stile stesso insegna qualcosa. Confucio risponde in modo diverso alla stessa domanda, a seconda di chi la pone, perché mira a correggere la persona che ha davanti. Una frase isolata può quindi ingannare: prima di citarla come regola universale bisogna chiedersi a chi era rivolta e in quale situazione. Vale per molte citazioni celebri.
+  - kind: PENSIERO
+    title: Diventare umani nelle relazioni
+    sources: [sep-confucio, iep-confucio]
+    body: |
+      La virtù centrale è *ren*, tradotta come umanità o benevolenza. Non è un sentimento privato: si esercita nei rapporti, tra genitori e figli, tra amici, tra chi governa e chi è governato.
+
+      Si coltiva attraverso *li*, i riti: non solo cerimonie, ma l'insieme delle forme che danno misura ai comportamenti. La forma ripetuta con attenzione educa chi la compie.
+
+      L'ideale è il *junzi*. La parola indicava il figlio di un signore, ma qui indica chi si forma moralmente: per natura gli uomini sono simili, è la pratica a distinguerli. La regola più nota è di non fare agli altri ciò che non vorresti per te.
+
+      Il buon governo comincia dall'esempio: chi guida convince con la propria condotta prima che con le punizioni. La visione ha un lato discusso. Dare tanto peso ai ruoli e ai riti può sostenere legami stabili e responsabilità, ma può anche servire a giustificare gerarchie. I critici, in Cina e altrove, hanno insistito a lungo su questo rischio.
+works:
+  - title: Dialoghi
+    originalTitle: Lunyu
+    summary: >-
+      Raccolta di detti e brevi conversazioni, attribuita ai discepoli di prima e seconda generazione. Non ha un ordine sistematico: temi come lo studio, i riti, il governo e l'amicizia ritornano in contesti diversi. Confucio risponde in modo differente alla stessa domanda, a seconda di chi la pone. Gli studiosi discutono sulla data e sull'unità del testo. Resta la fonte tradizionale per conoscerlo, e va letta come una serie di casi, non come un trattato.
+    sources: [sep-confucio, iep-confucio]
+  - title: La rettifica dei nomi
+    originalTitle: Dialoghi, XIII, 3
+    summary: >-
+      Un discepolo chiede quale sarebbe il primo provvedimento di governo. Confucio risponde che occorre rettificare i nomi, e davanti allo stupore dell'altro spiega la catena: se i nomi non sono corretti, i discorsi non filano; se i discorsi non filano, le azioni non riescono; e così via, fino alle pene ingiuste e alla popolazione disorientata. È uno dei passi più utili per ragionare su definizioni, etichette e responsabilità. Nella stessa risposta c'è un invito a tacere su ciò che non si conosce.
+    sources: [zh-dialoghi]
+  - title: La regola della reciprocità
+    originalTitle: Dialoghi, XV, 24
+    summary: >-
+      A chi chiede una sola parola da seguire per tutta la vita, Confucio propone *shu*, la reciprocità: ciò che non desideri per te, non farlo agli altri. La formula è negativa e indica un limite, più che un programma. Alcuni studiosi ritengono che passi così generali siano aggiunte, perché di solito i *Dialoghi* insegnano con esempi legati a una situazione. Il confronto con le versioni di altre tradizioni è un buon punto di partenza per discuterne i limiti.
+    sources: [zh-dialoghi, sep-confucio]
+excerpts:
+  - locus: Dialoghi, II, 17
+    lang: cinese
+    original: 知之为知之，不知为不知，是知也。
+    translation: Sapere di sapere ciò che si sa, sapere di non sapere ciò che non si sa, questo è sapere.
+    translator: Traduzione del progetto
+    source: zh-dialoghi
+  - locus: Dialoghi, II, 15
+    lang: cinese
+    original: 学而不思则罔，思而不学则殆。
+    translation: Studiare senza riflettere porta a smarrirsi, riflettere senza studiare è pericoloso.
+    translator: Traduzione del progetto
+    source: zh-dialoghi
+relations: []
+exercises:
+  - title: Chiamiamola ottimizzazione
+    situation: |
+      Un comunicato annuncia un «percorso di ottimizzazione delle risorse». Dopo due pagine si capisce che verranno chiusi tre uffici.
+    question: Rettifica i nomi. Che danno produce la parola scelta?
+    answer: |
+      Il nome corretto è «chiusura di tre uffici». L'**eufemismo** non è solo sgradevole: impedisce di discutere. Nessuno può valutare alternative a una «ottimizzazione», molti possono farlo su una chiusura.
+
+      Riscrivi così: che cosa succede, a chi, da quando, perché. Se la frase diventa difficile da firmare, il problema era la decisione o la sua spiegazione, non la parola.
+  - title: Non lo so, ma entro venerdì
+    situation: |
+      Un cliente ti chiede se il prodotto funziona con un sistema che non conosci. Vorresti fare bella figura.
+    question: Quale risposta è onesta e utile insieme?
+    answer: |
+      «Non lo so. Lo verifico e ti rispondo entro venerdì. Nel frattempo so dirti che funziona con questi altri due sistemi.»
+
+      Separa ciò che sai da ciò che non sai e dà un termine. Una risposta inventata può sembrare più competente per un giorno, poi costa la fiducia anche sulle cose che conosci bene.
+
+      Fermarsi a «non lo so», però, è metà del lavoro: l'altra metà è studiare.
+  - title: La regola d'oro basta?
+    situation: |
+      «Io vorrei che mi dicessero gli errori senza giri di parole, davanti a tutti. Quindi faccio lo stesso con i colleghi.»
+    question: La regola della reciprocità giustifica questo comportamento? Difendi le due posizioni.
+    answer: |
+      **Sì:** tratta gli altri come vorrebbe essere trattato, ed è coerente.
+
+      **No:** proietta i propri gusti. Applicata a un livello più generale, la regola dice un'altra cosa: vorresti che qualcuno ignorasse **le tue** preferenze? Allora non ignorare le loro.
+
+      **Che cosa impari:** una regola giusta può essere applicata male se la descrizione della situazione è troppo stretta. In dubbio, chiedi: «Come preferisci che te lo dica?»

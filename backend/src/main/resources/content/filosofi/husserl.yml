@@ -1,0 +1,112 @@
+slug: husserl
+thesis: Prima di spiegare una cosa, impara a descrivere come ti appare davvero.
+born: 8 aprile 1859, Proßnitz (Moravia)
+died: "1938, Friburgo"
+places: Proßnitz, Vienna, Halle, Gottinga, Friburgo
+language: tedesco
+sections:
+  - kind: VITA
+    title: Dalla matematica alla coscienza
+    sources: [sep-husserl, iep-husserl]
+    body: |
+      Nasce in una famiglia ebraica in Moravia, allora parte dell'impero austriaco. Studia matematica, poi a Vienna ascolta le lezioni di Franz Brentano e decide di dedicarsi alla filosofia.
+
+      Il primo libro, sull'aritmetica, viene criticato da Frege, che gli rimprovera di confondere la logica con la psicologia. Husserl ci lavora per anni e nelle *Ricerche logiche* diventa lui stesso il critico più severo di quella confusione. L'opera gli vale una cattedra a Gottinga.
+
+      Dal 1916 insegna a Friburgo fino alla pensione, nel 1928. Attorno a lui nasce un movimento, la fenomenologia, che influenzerà Heidegger, Sartre e molti altri.
+
+      Con il nazismo viene escluso dalla vita accademica per le sue origini. Lavora fino alla fine a *La crisi delle scienze europee*, di cui pubblica all'estero solo le prime parti. Muore nel 1938. Lascia una quantità enorme di manoscritti, messi in salvo a Lovanio.
+  - kind: LOGICA
+    title: Sospendere il giudizio per vedere meglio
+    sources: [sep-husserl, iep-husserl]
+    body: |
+      Le leggi della logica descrivono come pensiamo? Husserl risponde di no. Se fossero abitudini della mente, sarebbero solo probabili e potrebbero cambiare. Invece «se tutti gli A sono B, e C è A, allora C è B» vale anche se nessuno ci pensa. Confondere le due cose si chiama **psicologismo**.
+
+      Il suo metodo parte da una mossa insolita, l'*epoché*. Mettiamo tra parentesi le nostre convinzioni sul mondo. Non le neghiamo e non ne dubitiamo: smettiamo per un momento di usarle, per osservare **come** le cose ci appaiono.
+
+      Il secondo passo è variare. Si immagina un esempio in tutti i modi possibili e si guarda che cosa non può cambiare. Una melodia può essere veloce o lenta, ma non può stare in un solo istante.
+
+      Resta una difficoltà: nessuno riesce a sospendere proprio tutti i presupposti, e alcuni non li vediamo nemmeno.
+  - kind: PENSIERO
+    title: Coscienza e mondo della vita
+    sources: [sep-husserl, iep-husserl]
+    body: |
+      La coscienza è sempre coscienza **di** qualcosa: si vede un albero, si teme un esame, si ricorda un volto. Questo essere rivolti verso altro è l'intenzionalità. La stessa cosa può essere presente in modi diversi, percepita, immaginata, sperata, e descriverli con precisione è il compito della fenomenologia.
+
+      Di un oggetto vediamo sempre un lato alla volta. Eppure percepiamo la casa intera, non una facciata. Ciò che è dato si intreccia con ciò che ci aspettiamo.
+
+      Nelle ultime opere critica la scienza moderna. Non ne discute i risultati, discute una dimenticanza: le formule sono nate dal **mondo della vita**, quello in cui agiamo e ci orientiamo ogni giorno. Se scambiamo il modello per la realtà, perdiamo il senso di ciò che misuriamo.
+
+      Molti allievi non lo seguirono nell'idea che la coscienza sia il punto di partenza ultimo.
+works:
+  - title: Ricerche logiche
+    originalTitle: Logische Untersuchungen
+    dating: "1900-1901"
+    summary: >-
+      Due volumi che danno inizio alla fenomenologia. Il primo, i *Prolegomeni*, demolisce lo psicologismo mostrando le conseguenze assurde di una logica ridotta a fatti mentali. Il secondo contiene sei ricerche su significato, parti e intero, intenzionalità, conoscenza. Lo stile è minuzioso e chiede pazienza. I *Prolegomeni* si possono leggere da soli e sono un ottimo esempio di confutazione: ogni tesi avversaria viene seguita fino al punto in cui si contraddice.
+    sources: [sep-husserl, iep-husserl]
+  - title: Idee per una fenomenologia pura
+    originalTitle: Ideen zu einer reinen Phänomenologie
+    dating: "1913"
+    summary: >-
+      Il manifesto del metodo maturo. Husserl descrive l'atteggiamento naturale, quello in cui diamo il mondo per scontato, e spiega come sospenderlo. Da qui analizza la struttura delle esperienze, distinguendo l'atto con cui ci rivolgiamo a qualcosa e la cosa così come viene intesa. Molti allievi lo considerarono un ritorno all'idealismo e se ne allontanarono. È denso di termini nuovi: conviene cercare un esempio personale per ogni concetto.
+    sources: [sep-husserl, iep-husserl]
+  - title: La crisi delle scienze europee
+    originalTitle: Die Krisis der europäischen Wissenschaften
+    dating: "1936, incompiuta"
+    summary: >-
+      Nasce da conferenze tenute a Vienna e a Praga, mentre in Germania l'autore non può più parlare in pubblico. La crisi non riguarda i successi della scienza, che sono evidenti. Riguarda la perdita del suo significato per la vita: sa calcolare, ma tace sulle domande che contano. Husserl ne cerca l'origine in Galileo, che ha vestito il mondo di formule. È la sua opera più accessibile e più attuale.
+    sources: [sep-husserl]
+excerpts:
+  - locus: Filosofia come scienza rigorosa (1911)
+    lang: tedesco
+    original: Nicht von den Philosophien sondern von den Sachen und Problemen muß der Antrieb zur Forschung ausgehen.
+    translation: La spinta alla ricerca non deve venire dalle filosofie, ma dalle cose e dai problemi.
+    translator: Traduzione del progetto
+    source: de-husserl
+  - locus: La fenomenologia pura, prolusione di Friburgo (1917)
+    lang: tedesco
+    original: bloße Erfahrung ist keine Wissenschaft.
+    translation: la semplice esperienza non è scienza.
+    translator: Traduzione del progetto
+    source: de-husserl
+relations:
+  - to: heidegger
+    kind: CONFRONTO
+    description: Lo ha come assistente dal 1919 e lo considera l'erede. Il distacco arriva con Essere e tempo, che pure è dedicato a lui.
+    sources: [sep-heidegger, iep-heidegger]
+  - to: galileo
+    kind: CRITICA
+    description: Nella Crisi ne fa il simbolo di una scienza che traduce il mondo in formule e rischia di dimenticare l'esperienza da cui è partita.
+    sources: [sep-husserl]
+exercises:
+  - title: Descrivi senza spiegare
+    situation: |
+      Un collega entra in riunione, non saluta, si siede in fondo e guarda il telefono. Tu pensi: «È arrabbiato con me.»
+    question: Metti tra parentesi la spiegazione. Che cosa resta?
+    answer: |
+      Resta: è entrato, non ha salutato, si è seduto in fondo, guarda il telefono. «Arrabbiato» e «con me» sono **aggiunte**.
+
+      Ora prova altre spiegazioni compatibili con gli stessi fatti: un messaggio urgente, mal di testa, timidezza, ritardo.
+
+      La sospensione non dice che la tua ipotesi sia sbagliata. Ti impedisce di trattarla come un dato, e ti lascia una domanda semplice da fare: «Tutto bene?»
+  - title: Che cosa non può cambiare?
+    situation: |
+      Vuoi capire che cos'è una promessa.
+    question: Varia l'esempio con la fantasia. Quali elementi puoi togliere e quali no?
+    answer: |
+      Puoi togliere la forma scritta, i testimoni, il premio, persino le parole: un cenno può bastare. Resta una promessa.
+
+      Non puoi togliere: qualcuno a cui è rivolta, un'azione **futura**, il fatto che dipenda da chi promette, un impegno. «Prometto che ieri pioveva» o «prometto che domani ci sarà il sole» non funzionano.
+
+      Il metodo è utile per chiarire concetti di lavoro. Prova con «cliente», «scadenza» o «errore».
+  - title: Il modello e la cosa
+    situation: |
+      La soddisfazione dei clienti è 4,6 su 5. Il direttore dice: «I clienti sono contenti, non serve ascoltare le telefonate.»
+    question: Che cosa è stato dimenticato?
+    answer: |
+      Che il 4,6 è nato da persone, in momenti concreti: chi ha risposto, a quale domanda, dopo quale esperienza. È un **modello** della soddisfazione, non la soddisfazione.
+
+      Potrebbero mancare quelli che se ne sono andati senza rispondere.
+
+      Il numero resta prezioso per vedere le tendenze. Ma per capire **che cosa** va bene o male bisogna tornare alla fonte: dieci telefonate ascoltate per intero spesso spiegano più di un decimale.

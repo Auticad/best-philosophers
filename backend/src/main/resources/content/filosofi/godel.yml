@@ -1,0 +1,103 @@
+slug: godel
+thesis: Vero e dimostrabile non sono la stessa cosa.
+born: 28 aprile 1906, Brünn
+died: 14 gennaio 1978, Princeton
+places: Brünn, Vienna, Princeton
+language: tedesco e inglese
+sections:
+  - kind: VITA
+    title: Il logico silenzioso
+    sources: [sep-goedel, mt-goedel]
+    body: |
+      Nasce a Brünn, oggi Brno, nella Repubblica Ceca. Va a Vienna per studiare fisica e passa alla matematica. Frequenta il Circolo di Vienna, ascolta molto e parla poco: non condivide l'idea che la matematica sia solo linguaggio.
+
+      A ventitré anni dimostra nella tesi un risultato importante, la completezza della logica elementare. Nel 1931 pubblica i **teoremi di incompletezza**, che cambiano per sempre la logica.
+
+      Con il nazismo la situazione a Vienna diventa pericolosa. Viene aggredito per strada perché scambiato per ebreo. Nel 1940 raggiunge gli Stati Uniti con la moglie Adele e lavora all'Istituto di studi avanzati di Princeton.
+
+      Lì passeggia ogni giorno con Einstein, l'amico più vicino, e contribuisce anche alla teoria della relatività. Dagli anni Quaranta si dedica sempre più alla filosofia, e lascia inediti molti manoscritti. Muore nel 1978.
+  - kind: LOGICA
+    title: Una frase che parla di sé
+    sources: [sep-goedel, mt-goedel]
+    body: |
+      Hilbert sperava in un sistema formale capace di decidere ogni questione matematica. Gödel mostra che per un sistema coerente, abbastanza ricco da contenere l'aritmetica, non è possibile.
+
+      L'idea è ingegnosa. Assegna un numero a ogni formula e a ogni dimostrazione, così che il sistema possa parlare, attraverso i numeri, di se stesso. Poi costruisce una frase che in sostanza dice: «io non sono dimostrabile in questo sistema».
+
+      Se fosse dimostrabile, il sistema proverebbe il falso. Quindi, se il sistema è coerente, non lo è. Ma allora ciò che dice è **vero**. Esistono dunque enunciati veri che il sistema non può dimostrare.
+
+      Il secondo teorema aggiunge che un sistema del genere non può dimostrare la propria coerenza. Per garantirla servono mezzi esterni, che a loro volta andrebbero garantiti.
+  - kind: PENSIERO
+    title: Che cosa segue, e che cosa no
+    sources: [sep-goedel]
+    body: |
+      Gödel era un **realista**: gli oggetti matematici esistono indipendentemente da noi e la matematica li descrive, un po' come la fisica descrive il mondo. L'incompletezza, per lui, non mostra un limite della ragione. Mostra che la verità matematica è più ampia di qualunque sistema di regole.
+
+      Si sentiva vicino a Leibniz e al suo razionalismo. Pensava che i problemi ben posti abbiano una soluzione, e che nuovi assiomi si possano trovare riflettendo meglio sui concetti.
+
+      I teoremi vengono citati spesso a sproposito. Non dicono che tutto è relativo, che la verità non esiste o che la scienza è incerta. Riguardano sistemi formali con requisiti precisi.
+
+      Fuori da quel campo possono offrire al massimo un'immagine, mai una prova.
+works:
+  - title: La completezza degli assiomi del calcolo logico
+    originalTitle: Die Vollständigkeit der Axiome des logischen Funktionenkalküls
+    dating: "1929-1930"
+    summary: >-
+      La tesi di dottorato, poi pubblicata in forma breve. Risponde a una domanda lasciata aperta da Hilbert e Ackermann: le regole della logica elementare bastano a dimostrare tutte le verità puramente logiche? La risposta è sì. Il risultato sembra opposto a quello di due anni dopo, ma non lo è: qui si parla delle verità valide in ogni situazione, là delle verità sui numeri. Tenere distinti i due sensi di «completezza» è già un ottimo esercizio.
+    sources: [sep-goedel]
+  - title: Sulle proposizioni formalmente indecidibili
+    originalTitle: Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I
+    dating: "1931"
+    summary: >-
+      Circa venticinque pagine che contengono i due teoremi di incompletezza. L'introduzione spiega l'idea in modo quasi discorsivo. Segue la costruzione rigorosa, con la numerazione delle formule. Il titolo cita l'opera di Russell e Whitehead, ma il risultato vale per ogni sistema con requisiti simili: aggiungere assiomi non basta, perché il nuovo sistema avrà a sua volta frasi che non decide. Conviene leggerlo con una guida divulgativa accanto.
+    sources: [sep-goedel, mt-goedel]
+  - title: Che cos'è il problema del continuo di Cantor?
+    originalTitle: What is Cantor's Continuum Problem?
+    dating: "1947, ampliato nel 1964"
+    summary: >-
+      Un saggio in cui la filosofia entra apertamente. Il problema chiede se esista un infinito intermedio tra quello dei numeri interi e quello dei punti di una retta. Gödel aveva già dimostrato che gli assiomi usuali non possono smentire la risposta negativa. Qui sostiene che la domanda ha comunque una risposta, perché gli insiemi esistono, e che la troveremo con assiomi nuovi e meglio fondati. È la sua difesa più nota del realismo matematico.
+    sources: [sep-goedel]
+relations:
+  - to: hilbert
+    kind: CRITICA
+    description: Parte dalle sue domande e dimostra che il programma, nella forma originale, non si può realizzare.
+    sources: [sep-goedel, sep-hilbert]
+  - to: carnap
+    kind: ALLIEVO
+    description: Segue le sue lezioni a Vienna. In seguito ne respinge l'idea che la matematica dipenda da convenzioni di linguaggio.
+    sources: [sep-carnap, sep-goedel]
+  - to: leibniz
+    kind: RIPRESA
+    description: Lo studia intensamente dal 1943 al 1946 e ne riprende la fiducia nella ragione.
+    sources: [sep-goedel]
+exercises:
+  - title: Non dimostrato, quindi falso?
+    situation: |
+      «Non puoi dimostrare che il nuovo collega ha copiato il codice. Quindi non lo ha fatto.»
+    question: Usa la distinzione di Gödel. Che cosa si può concludere?
+    answer: |
+      **Non dimostrabile** e **falso** sono cose diverse. Con i mezzi a disposizione potresti non riuscire a provare un fatto vero.
+
+      Non segue però il contrario: l'assenza di prove non rende l'accusa vera, e nemmeno probabile.
+
+      Conclusione corretta: «Non lo sappiamo.» In pratica, quando si tratta di accusare qualcuno, senza prove ci si comporta come se non fosse colpevole. È una regola di giustizia, scelta perché l'errore opposto è più grave. Non è una prova di innocenza.
+  - title: Il regolamento che non basta
+    situation: |
+      Dopo ogni caso imprevisto l'azienda aggiunge un articolo al regolamento. Sono arrivati a 140, e la settimana scorsa ne è capitato uno nuovo.
+    question: È una prova del teorema di Gödel? Che cosa suggerisce comunque l'esempio?
+    answer: |
+      No. Il teorema riguarda **sistemi formali** che contengono l'aritmetica. Un regolamento aziendale non lo è: usarlo come prova sarebbe un abuso, molto frequente.
+
+      Come immagine può aiutare: nessun elenco finito di casi copre tutto. Per questo servono principi generali e una persona incaricata di decidere nei casi non previsti.
+
+      Lezione doppia: attento a chi cita un teorema famoso per dare autorità a un'idea. Chiedi sempre quali siano le condizioni in cui vale.
+  - title: Chi controlla il controllore?
+    situation: |
+      Un sito di recensioni pubblica: «Le nostre recensioni sono affidabili. Lo confermano le recensioni dei nostri utenti.»
+    question: Dov'è il problema? Come lo risolveresti, sapendo che ogni controllo esterno può essere a sua volta messo in dubbio?
+    answer: |
+      Il sistema garantisce se stesso: è un **ragionamento circolare**. Se fosse inaffidabile, direbbe la stessa cosa.
+
+      Serve un controllo **esterno**: un ente indipendente, un campione di acquisti verificati, un confronto con i reclami.
+
+      È vero che anche quello può sbagliare. La catena non finisce mai del tutto, ma non è un motivo per rinunciare: controlli indipendenti che danno lo stesso esito rendono l'errore sempre meno probabile. Cerchiamo fiducia ragionevole, non garanzia assoluta.

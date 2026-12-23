@@ -1,0 +1,112 @@
+slug: averroe
+thesis: La verità non può contraddire la verità. Se due fonti sembrano scontrarsi, una va interpretata meglio.
+born: 1126, Cordova
+died: "1198"
+places: Cordova, Marrakech, Lucena
+language: arabo
+sections:
+  - kind: VITA
+    title: Giudice, medico, commentatore
+    sources: [sep-averroe, iep-averroe]
+    body: |
+      Il suo nome è Ibn Rushd. Averroè è la forma latina, poco fedele, con cui l'Europa lo ha conosciuto. Nasce a Cordova in una famiglia di giuristi: il nonno era stato giudice capo della città.
+
+      Studia diritto, medicina e filosofia. A Marrakech viene presentato al califfo Abu Yaqub Yusuf, interessato alla filosofia. Da quel rapporto nasce il grande progetto della sua vita, spiegare le opere di Aristotele.
+
+      È giudice e medico di corte. Nel 1195 il clima politico cambia: viene esiliato a Lucena, i suoi scritti sono vietati e i libri bruciati. La disgrazia dura circa due anni. Muore nel 1198.
+
+      La sua fortuna prende una strada inattesa. Le traduzioni in ebraico e in latino ne fanno un'autorità in Europa, dove per secoli Aristotele viene letto con il suo commento accanto.
+  - kind: LOGICA
+    title: Tre modi di convincere
+    sources: [sep-averroe, iep-averroe, ar-trattato]
+    body: |
+      Averroè distingue tre tipi di discorso, seguendo Aristotele. La **dimostrazione** parte da premesse certe e arriva a conclusioni necessarie. La **dialettica** parte da opinioni diffuse. La **retorica** persuade con immagini ed esempi.
+
+      Le persone, dice, accolgono la verità per vie diverse, secondo la preparazione. Un buon insegnamento usa la via adatta a chi ascolta. L'errore è scambiare un tipo per l'altro, per esempio presentare come dimostrato ciò che è solo opinione comune.
+
+      Difende anche l'uso delle fonti straniere. Se altri hanno già studiato il ragionamento, conviene partire da loro, qualunque sia la loro religione: accettare ciò che è corretto, segnalare ciò che è sbagliato.
+
+      C'è un aspetto discutibile. Averroè ritiene che certe interpretazioni vadano riservate agli esperti, perché confonderebbero gli altri. Protegge dalla confusione, ma affida a pochi il potere di decidere che cosa gli altri possono sapere.
+  - kind: PENSIERO
+    title: Filosofia e religione d'accordo
+    sources: [sep-averroe, iep-averroe, ar-trattato]
+    body: |
+      La domanda del *Trattato decisivo* è giuridica: la Legge religiosa permette lo studio della filosofia, lo vieta o lo impone? Averroè risponde che, per chi ne è capace, è un dovere, perché il Corano invita a riflettere sulle cose create.
+
+      E se una dimostrazione contrasta con il testo sacro? Poiché la verità non contraddice la verità, il testo va letto in senso allegorico. Non si sceglie tra le due: si cerca dove l'interpretazione ha sbagliato.
+
+      Più difficile è la sua teoria dell'intelletto. Negli scritti maturi sostiene che la facoltà con cui comprendiamo gli universali sia unica per tutti gli esseri umani. In Europa la tesi fece scandalo, perché sembrava negare l'immortalità individuale.
+
+      Colpisce, infine, il commento alla *Repubblica* di Platone: osserva che le donne hanno la stessa natura degli uomini e che le loro capacità restano nascoste perché nessuno le coltiva.
+works:
+  - title: Trattato decisivo
+    originalTitle: Fasl al-maqal
+    dating: "prima dell'esilio del 1195"
+    summary: >-
+      Un testo breve, in forma di parere giuridico. Chiede se lo studio della filosofia sia permesso dalla Legge religiosa e conclude che per chi ne ha le capacità è obbligatorio. Poi affronta i contrasti apparenti tra dimostrazione e testo sacro e fissa i criteri per l'interpretazione allegorica. Difende i filosofi dall'accusa di miscredenza. È il miglior punto di partenza: poche pagine, un ragionamento ordinato e una domanda che riguarda ogni conflitto tra fonti autorevoli.
+    sources: [sep-averroe, iep-averroe, ar-trattato]
+  - title: L'incoerenza dell'incoerenza
+    originalTitle: Tahafut al-tahafut
+    dating: "XII secolo"
+    summary: >-
+      È la risposta ad al-Ghazali, che nell'*Incoerenza dei filosofi* aveva attaccato le tesi dei pensatori ispirati ad Aristotele. Averroè riporta il testo dell'avversario passo per passo e lo commenta, su temi come l'eternità del mondo e il rapporto tra causa ed effetto. A volte dà ragione alla critica, e attribuisce l'errore ad Avicenna più che ad Aristotele. È lungo e tecnico, ma esemplare per il metodo: l'altro parla sempre per primo, con le proprie parole.
+    sources: [sep-averroe, iep-averroe]
+  - title: Commento grande al trattato Sull'anima
+    originalTitle: Sharh kabir li-kitab al-nafs
+    dating: "opera della maturità"
+    summary: >-
+      Spiega frase per frase il trattato di Aristotele sull'anima. Contiene la tesi più controversa, l'unicità dell'intelletto materiale, cioè della capacità di ricevere i concetti universali. Averroè ci arriva dopo aver cambiato posizione più volte, e lo si vede dal confronto con i commenti precedenti. Il testo completo ci è giunto in latino. È una lettura per specialisti, ma la domanda è chiara: se capiamo la stessa cosa, che cosa abbiamo in comune mentre la capiamo?
+    sources: [sep-averroe, iep-averroe]
+excerpts:
+  - locus: Trattato decisivo, sull'accordo tra dimostrazione e Legge
+    lang: arabo
+    original: فإن الحق لا يضاد الحق، بل يوافقه ويشهد له.
+    translation: La verità, infatti, non contraddice la verità, anzi concorda con essa e ne dà testimonianza.
+    translator: Traduzione del progetto
+    source: ar-trattato
+  - locus: Trattato decisivo, sull'uso dei libri antichi
+    lang: arabo
+    original: فإن كان كله صواباً قبلناه منهم، وإن كان فيه ما ليس بصواب، نبهنا عليه.
+    translation: Se è tutto corretto, lo accettiamo da loro; se contiene qualcosa di non corretto, lo segnaliamo.
+    translator: Traduzione del progetto
+    source: ar-trattato
+relations:
+  - to: aristotele
+    kind: RIPRESA
+    description: Lo considera la guida più alta in filosofia e dedica la vita a commentarne le opere, alcune fino a tre volte con diversa ampiezza.
+    sources: [sep-averroe, iep-averroe]
+  - to: platone
+    kind: RIPRESA
+    description: Commenta la Repubblica e ne sviluppa le pagine sulle donne, criticando la condizione in cui vivono nelle città del suo tempo.
+    sources: [sep-averroe]
+exercises:
+  - title: I numeri non tornano
+    situation: |
+      Il gestionale dice che a novembre hai venduto 1.240 pezzi, il magazzino ne ha spediti 1.180. Entrambi i sistemi sono affidabili.
+    question: Che cosa suggerisce l'idea che una verità non contraddice l'altra?
+    answer: |
+      Se entrambi i dati sono corretti, il contrasto è nell'**interpretazione**. Forse «venduto» significa ordinato e «spedito» uscito dal magazzino, o le due date di chiusura sono diverse.
+
+      Prima di accusare un sistema, scrivi la definizione esatta di ciascun numero e il periodo che copre.
+
+      Il principio ha un limite: vale tra verità, non tra dati qualsiasi. Se dopo il controllo la differenza resta, almeno uno dei due contiene un errore e va cercato.
+  - title: La fonte che non mi piace
+    situation: |
+      Un concorrente che non stimi pubblica una guida tecnica molto utile. Un collega dice: «Da quelli non prendiamo niente.»
+    question: Rispondi seguendo Averroè, e nomina l'errore del collega.
+    answer: |
+      Il collega giudica il contenuto dalla provenienza: è la **fallacia genetica**.
+
+      La regola di Averroè è più produttiva: si accetta ciò che è corretto e si segnala ciò che non lo è, chiunque lo abbia scritto.
+
+      La provenienza conta comunque per decidere **quanto controllare**. Un concorrente può avere interesse a far apparire migliori le proprie scelte: verifica quei punti con più cura, e cita la fonte se la usi.
+  - title: Lo spiego, ma a chi?
+    situation: |
+      Hai scoperto un rischio serio, ma con probabilità bassa. Devi dirlo al reparto tecnico, alla direzione e ai clienti.
+    question: Come cambi il discorso senza cambiare la verità? Dov'è il confine da non superare?
+    answer: |
+      **Tecnici:** dati, ipotesi, margini di errore. **Direzione:** probabilità, costo, alternative. **Clienti:** che cosa può succedere, che cosa fare, a chi rivolgersi.
+
+      Cambiano parole, dettagli ed esempi. Non deve cambiare la sostanza: nessun gruppo deve ricavarne un'idea falsa.
+
+      Il confine è questo. Semplificare è lecito, nascondere che il rischio esiste no. Prova utile: se i tre messaggi fossero letti uno accanto all'altro, qualcuno si sentirebbe ingannato?

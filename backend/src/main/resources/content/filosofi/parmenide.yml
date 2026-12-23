@@ -1,0 +1,101 @@
+slug: parmenide
+thesis: Segui il ragionamento anche quando l'abitudine e i sensi dicono altro.
+born: tra il 540 e il 515 a.C., Elea
+died: V secolo a.C.
+places: Elea
+language: greco
+sections:
+  - kind: VITA
+    title: Due date di nascita per un solo filosofo
+    sources: [sep-parmenide, iep-parmenide]
+    body: |
+      Nasce a Elea, colonia greca sulla costa tirrenica, oggi nel comune di Ascea, da una famiglia aristocratica.
+
+      Sulla data le fonti non concordano. Platone lo mostra anziano mentre discute ad Atene con un Socrate molto giovane, e da lì si ricava circa il 515 a.C. Diogene Laerzio, che segue un cronografo più antico, porta invece verso il 540. La prima fonte è una scena letteraria, la seconda è tarda: nessuna delle due è decisiva.
+
+      Secondo la tradizione diede leggi alla sua città. Fu maestro di Zenone di Elea, autore dei celebri paradossi contro la molteplicità e il movimento.
+
+      Per gli antichi scrisse una sola opera, un poema in versi epici. La scelta della poesia non è un ornamento: gli permette di presentare un ragionamento severo come il racconto di un viaggio e di una rivelazione. L'autorità della dea, però, non chiude il discorso, perché è lei a chiedere di giudicare con la ragione.
+  - kind: LOGICA
+    title: Una catena di deduzioni
+    sources: [sep-parmenide, iep-parmenide]
+    body: |
+      Nel suo poema una dea presenta le vie della ricerca. La prima dice che *è* e che non può non essere. La seconda dice che *non è*, e viene subito esclusa: ciò che non è non si può conoscere né indicare.
+
+      Da questo punto di partenza Parmenide ricava una serie di conseguenze: ciò che è non nasce, non muore, non cambia ed è uniforme. Infatti nascere vorrebbe dire venire da ciò che non è.
+
+      Il metodo conta quanto il risultato. Una conclusione sorprendente non viene accettata o respinta a intuito: va seguita passo per passo. Se non convince, bisogna trovare **quale premessa** o quale passaggio cede.
+
+      L'allievo Zenone userà lo stesso stile in forma rovesciata: accetta l'ipotesi dell'avversario e ne ricava conseguenze assurde. È la **riduzione all'assurdo**, ancora oggi tra gli strumenti più efficaci in un dibattito. Funziona solo se ogni passaggio è corretto e se l'ipotesi è davvero quella dell'altro.
+  - kind: PENSIERO
+    title: Verità e opinioni
+    sources: [sep-parmenide, iep-parmenide]
+    body: |
+      Il poema ha una seconda parte, spesso dimenticata. Dopo la verità, la dea espone le opinioni dei mortali: una descrizione del cosmo, con cielo, astri e origine delle cose. Avverte però che in esse non c'è vera affidabilità.
+
+      Perché spiegare a lungo qualcosa di inaffidabile? Gli studiosi sono divisi. Per alcuni Parmenide ammette una sola realtà e il resto è illusione. Per altri distingue tra ciò che deve essere, stabile e pienamente conoscibile, e ciò che esiste ma cambia.
+
+      È un buon promemoria: anche un testo famoso può non avere un'interpretazione unica, e conviene sapere quale si sta usando.
+
+      L'effetto sulla filosofia fu enorme. Chi venne dopo dovette spiegare come sia possibile il cambiamento senza far nascere qualcosa dal nulla. Una risposta fu pensare elementi o atomi che non cambiano, ma si combinano in modi diversi. Una tesi quasi inaccettabile può dunque essere molto feconda, se costringe gli altri a ragionare meglio.
+works:
+  - title: Sulla natura
+    originalTitle: Peri physeos
+    dating: V secolo a.C.
+    summary: >-
+      È la sua unica opera, un poema in esametri che contava forse ottocento versi: ne restano circa centosessanta. Si apre con il viaggio di un giovane su un carro fino alla dimora di una dea, che promette di insegnargli sia la verità sia le opinioni dei mortali. Il titolo probabilmente non è suo. Lo leggiamo solo perché autori successivi ne copiarono dei passi, a volte per criticarli.
+    sources: [sep-parmenide, iep-parmenide]
+  - title: La via della verità
+    originalTitle: Aletheia
+    summary: >-
+      È la sezione centrale e la meglio conservata. La dea distingue le vie della ricerca ed esclude quella di ciò che non è. Poi, nel frammento 8, deduce uno dopo l'altro i caratteri di ciò che è: non generato, imperituro, intero, immobile, uniforme. È uno dei primi esempi di argomentazione continua nella filosofia greca. Il punto più discusso è che cosa significhi quel verbo *è*, usato senza un soggetto chiaro.
+    sources: [sep-parmenide, iep-parmenide]
+  - title: L'opinione dei mortali
+    originalTitle: Doxa
+    summary: >-
+      La parte finale contiene una spiegazione del mondo visibile, di cui restano pochi versi. In origine era probabilmente molto ampia e trattava astri, nascita e natura umana. La dea la introduce come un discorso privo di vera affidabilità. Resta quindi un problema aperto: se sia un esempio di errore, la migliore spiegazione possibile di ciò che cambia, o un confronto con le teorie rivali.
+    sources: [sep-parmenide, iep-parmenide]
+excerpts:
+  - locus: Frammento B7, in Diogene Laerzio, IX, 22
+    lang: greco
+    original: μηδέ σʼ ἔθος πολύπειρον ὁδὸν κατὰ τήνδε βιάσθω
+    translation: Né l'abitudine nata da molte esperienze ti costringa lungo questa via.
+    translator: Traduzione del progetto
+    source: gr-laerzio
+  - locus: Frammento B7, in Diogene Laerzio, IX, 22
+    lang: greco
+    original: κρῖναι δὲ λόγῳ πολύδηριν ἔλεγχον
+    translation: Giudica invece con il ragionamento la prova molto discussa.
+    translator: Traduzione del progetto
+    source: gr-laerzio
+relations:
+  - to: platone
+    kind: RIPRESA
+    description: Platone gli dedica un dialogo, il Parmenide, in cui lo fa discutere con il giovane Socrate. È una scena immaginaria, ma mostra quanto lo considerasse importante.
+    sources: [sep-parmenide, iep-platone]
+exercises:
+  - title: Si è sempre fatto così
+    situation: |
+      «Il magazzino va controllato a mano ogni sera. Lo facciamo da quindici anni e ha sempre funzionato.»
+    question: Che valore ha l'argomento? Che cosa direbbe la dea di Parmenide?
+    answer: |
+      L'abitudine spiega perché lo facciamo, non dimostra che sia il modo giusto. È un **appello alla tradizione**.
+
+      Però quindici anni sono anche un'informazione: forse il controllo evita errori che nessuno ricorda più. La mossa corretta è chiedere la ragione, non scartare la pratica. Quali errori ha trovato nell'ultimo anno? Che cosa succederebbe senza?
+  - title: La conclusione assurda
+    situation: |
+      Un ragionamento sembra corretto in ogni passaggio, ma porta a dire che l'azienda dovrebbe chiudere il suo negozio più redditizio.
+    question: Quali sono le tue due uscite legittime?
+    answer: |
+      1. **Accettare la conclusione**, per quanto scomoda.
+      2. **Respingere una premessa o un passaggio**, e dire quale.
+
+      Non è legittimo dire «è assurdo» e fermarsi. L'assurdità è un segnale che invita a cercare: forse il margine è calcolato senza i costi condivisi, forse «redditizio» cambia senso a metà. Se dopo la ricerca non trovi nulla, devi prendere sul serio il risultato.
+  - title: Dal nulla non viene nulla
+    situation: |
+      In un dibattito: «Il progetto è nato dal nulla e in un mese è diventato un successo.»
+    question: Che cosa nasconde l'espressione «dal nulla»? Prepara la domanda da fare.
+    answer: |
+      Quasi nulla nasce davvero dal nulla. La frase cancella le condizioni di partenza: competenze, contatti, denaro, tentativi falliti. Chi la prende alla lettera può copiare il risultato sperato senza averne le basi.
+
+      Domanda utile: «Che cosa c'era già il giorno prima dell'inizio?» Serve anche a chi parla: spesso la risposta contiene la vera ragione del successo.

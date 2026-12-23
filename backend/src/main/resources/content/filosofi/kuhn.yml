@@ -1,0 +1,103 @@
+slug: kuhn
+thesis: Quando i conti non tornano più, forse non serve un'altra risposta. Serve un'altra domanda.
+born: "1922, Cincinnati"
+died: "1996, Cambridge (Massachusetts)"
+places: Harvard, Berkeley, Princeton, Boston
+language: inglese
+sections:
+  - kind: VITA
+    title: Un fisico tra i libri antichi
+    sources: [sep-kuhn, iep-kuhn]
+    body: |
+      Si laurea in fisica a Harvard e durante la guerra lavora ai radar. Mentre prepara il dottorato gli chiedono di insegnare storia della scienza a studenti di materie umanistiche. Legge la fisica di Aristotele e resta sconcertato: sembra piena di errori assurdi.
+
+      Poi capisce. Le parole avevano un altro significato e le domande erano diverse. Dentro il suo modo di vedere, Aristotele era un ottimo osservatore. Questa scoperta orienta tutta la sua vita.
+
+      Passa dalla fisica alla storia e insegna a Berkeley, a Princeton e al Massachusetts Institute of Technology. Nel 1962 pubblica *La struttura delle rivoluzioni scientifiche*, uno dei libri più citati del secolo.
+
+      Passa i decenni successivi a chiarire che cosa non aveva detto. Lo infastidivano soprattutto quelli che lo usavano per sostenere che la scienza è solo un'opinione tra le altre. Muore nel 1996.
+  - kind: LOGICA
+    title: Quando una prova contraria non basta
+    sources: [sep-kuhn, iep-kuhn]
+    body: |
+      Secondo Popper una teoria va abbandonata quando un'osservazione la smentisce. Kuhn guarda la storia e vede altro. Ogni teoria convive con fatti che non quadrano, le **anomalie**. Gli scienziati di solito le mettono da parte, e spesso fanno bene: molte si risolvono da sole.
+
+      Un'anomalia diventa grave quando resiste a lungo, tocca il cuore della teoria o ostacola applicazioni importanti. E anche allora non si abbandona una teoria finché non ce n'è una migliore.
+
+      Come si sceglie? Kuhn elenca cinque valori: accuratezza, coerenza, ampiezza, semplicità, fecondità. Tutti li condividono, ma si possono pesare in modo diverso. Due esperti ragionevoli possono quindi non essere d'accordo.
+
+      Questo non rende la scelta arbitraria. Significa che non esiste un calcolo che decida al posto del **giudizio**.
+  - kind: PENSIERO
+    title: Paradigmi e rivoluzioni
+    sources: [sep-kuhn, iep-kuhn]
+    body: |
+      Per la maggior parte del tempo gli scienziati fanno **scienza normale**: risolvono rompicapi dentro un quadro condiviso, il paradigma. È fatto di teorie, strumenti, esempi esemplari imparati da studenti. Il quadro dice quali domande hanno senso e che aspetto ha una buona risposta.
+
+      Se le anomalie si accumulano nasce una crisi, e può arrivare una rivoluzione: un nuovo paradigma sostituisce il vecchio. Il passaggio somiglia a quando in un disegno ambiguo si smette di vedere un'anatra e si vede un coniglio.
+
+      I due quadri sono in parte **incommensurabili**: le stesse parole cambiano significato, e manca un metro neutro. Per questo i sostenitori del vecchio e del nuovo faticano a capirsi.
+
+      Molti lo accusarono di relativismo. Lui rispose che la scienza progredisce davvero, nel risolvere problemi. Non si può dire, però, che si avvicini a una verità finale.
+works:
+  - title: La struttura delle rivoluzioni scientifiche
+    originalTitle: The Structure of Scientific Revolutions
+    dating: "1962, con un poscritto del 1970"
+    summary: >-
+      Un libro breve che ha cambiato il modo di parlare della scienza e ha diffuso la parola paradigma. Alterna esempi storici, da Copernico a Einstein, e tesi generali sul ciclo tra scienza normale, crisi e rivoluzione. Si legge senza formule. Alcuni termini sono usati in molti sensi, e il poscritto cerca di rimediare: va letto insieme al testo. Attenzione a trasferire le sue idee ad altri campi, perché l'autore parlava di scienze mature.
+    sources: [sep-kuhn, iep-kuhn]
+  - title: La rivoluzione copernicana
+    originalTitle: The Copernican Revolution
+    dating: "1957"
+    summary: >-
+      Racconta come si passò dalla Terra ferma al centro del mondo a un pianeta tra gli altri. Kuhn spiega con chiarezza l'astronomia antica e mostra quanto funzionasse bene. Copernico stesso era ancora in gran parte un uomo del vecchio sistema, e i suoi calcoli non erano molto più precisi. Il cambiamento coinvolse fisica, religione e senso comune. È il modo migliore per vedere in un caso concreto ciò che la *Struttura* espone in teoria.
+    sources: [sep-kuhn]
+  - title: La tensione essenziale
+    originalTitle: The Essential Tension
+    dating: "1977"
+    summary: >-
+      Raccolta di saggi di storia e filosofia della scienza. Quello che dà il titolo sostiene che un buon ricercatore deve essere insieme tradizionalista e innovatore: chi non conosce a fondo le regole non si accorge di quando falliscono. Un altro presenta i cinque valori con cui si sceglie tra teorie, e risponde alle accuse di irrazionalismo. È utile a chi vuole il Kuhn più preciso, dopo aver letto quello più famoso.
+    sources: [sep-kuhn, iep-kuhn]
+relations:
+  - to: popper
+    kind: CRITICA
+    description: Sostiene che un singolo controesempio non basta a far cadere una teoria, e che la ricerca quotidiana non cerca di smentire il proprio quadro.
+    sources: [sep-kuhn, iep-kuhn]
+  - to: wittgenstein
+    kind: RIPRESA
+    description: Usa l'idea delle somiglianze di famiglia per spiegare come si impara un paradigma, attraverso esempi e non definizioni.
+    sources: [iep-kuhn, sep-kuhn]
+  - to: aristotele
+    kind: CONFRONTO
+    description: Leggendone la fisica capisce che un pensiero del passato va ricostruito dall'interno prima di essere giudicato.
+    sources: [sep-kuhn, iep-kuhn]
+exercises:
+  - title: Errore o crisi?
+    situation: |
+      Il metodo di previsione delle vendite ha sbagliato tre mesi su dodici. Un collega vuole buttarlo via, un altro dice che sono casi particolari.
+    question: Quali domande distinguono un'anomalia tollerabile da una grave?
+    answer: |
+      Gli errori hanno qualcosa in **comune**? Se riguardano tutti i nuovi prodotti, c'è un difetto preciso. Crescono nel tempo? Toccano le decisioni che contano di più? Quante eccezioni avete già aggiunto per salvare il metodo?
+
+      E la domanda che si dimentica: esiste un'**alternativa migliore**, provata sugli stessi mesi?
+
+      Se non c'è, conviene tenere il metodo, segnare dove sbaglia e lavorare a uno nuovo in parallelo. Buttarlo subito significherebbe decidere senza nessuna previsione.
+  - title: Anatra o coniglio
+    situation: |
+      Vendite: «I clienti chiamano troppo, dobbiamo ridurre le telefonate.» Assistenza: «I clienti chiamano, è il momento in cui possiamo capire che cosa non va.»
+    question: Gli stessi dati, due quadri. Quale risultato cercherebbe ciascuno? Come metterli a confronto?
+    answer: |
+      Per le vendite la telefonata è un **costo**, e il successo è averne meno. Per l'assistenza è un'**informazione**, e il successo è usarla.
+
+      Discutere solo di «quante telefonate» è inutile, perché il numero significa cose diverse.
+
+      Un terreno comune: quali chiamate nascono da un difetto evitabile? Eliminando la causa si accontentano entrambi. A volte serve questo, trovare una domanda che i due quadri possano condividere.
+  - title: È un nuovo paradigma!
+    situation: |
+      «Il nostro servizio è un cambio di paradigma.»
+    question: Che cosa dovrebbe essere vero, nel senso di Kuhn? Come traduci la frase se non lo è?
+    answer: |
+      Dovrebbero cambiare le **domande** e i criteri con cui si giudica una buona soluzione, tanto che i vecchi confronti non funzionano più. È rarissimo.
+
+      Di solito la frase significa: «È nuovo e più comodo.» Può essere un ottimo servizio, ma è un miglioramento dentro lo stesso quadro.
+
+      Chi invoca il cambio di paradigma talvolta cerca di **evitare il confronto**: «non potete misurarci con i vecchi criteri». Risposta: «Bene, quali criteri proponi, e come li verifichiamo?»

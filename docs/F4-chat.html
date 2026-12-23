@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F4: la chat · Best Philosophers</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover"><p class="kicker">Best Philosophers</p><h1>F4: la chat</h1><p class="subtitle">Domande, voce, allegati, controlli e tetti di spesa.</p><p class="meta">Aggiornata il 23 dicembre 2026</p></header>
+<div class="summary"><p><strong>In sintesi.</strong> La chat risponde solo dai brani trovati e cita la fonte di ogni affermazione. Prima di ogni chiamata controlla i tetti. Puoi allegare PDF, DOCX, PNG e JPG per un confronto o per creare un appunto.</p></div>
+<h2>1. Il percorso di una domanda</h2><ol><li><strong>Regole certe.</strong> I tentativi evidenti di aggirare le istruzioni si fermano subito, senza chiamate e senza consumare una domanda.</li><li><strong>Tetti.</strong> 20 domande al giorno e 3 € da lunedì a domenica.</li><li><strong>Controllo di tema.</strong> Una chiamata breve decide se la domanda è in tema e la riscrive in forma completa.</li><li><strong>Ricerca</strong> nella base: sette brani.</li><li><strong>Risposta</strong> in Markdown, con i numeri delle fonti. Un numero che non corrisponde a un brano viene tolto.</li></ol><p>Una domanda fuori tema vale comunque una richiesta, perché il controllo ha un costo. Se il controllo dà una risposta illeggibile, la domanda non passa.</p><h2>2. I tetti</h2><p>Ogni chiamata prenota prima il suo costo massimo, poi registra quello reale. Così due domande insieme non superano il tetto.</p><table><thead><tr><th>Modello</th><th>Lettura, per milione di token</th><th>Scrittura</th></tr></thead><tbody><tr><td>claude-haiku-5-5</td><td>0,10 $</td><td>0,50 $</td></tr><tr><td>gpt-6-luna</td><td>0,10 $</td><td>0,50 $</td></tr><tr><td>text-embedding-3-small</td><td>0,02 $</td><td>nessuna</td></tr></tbody></table><p>Prezzi ufficiali letti il 23 dicembre 2026, in <code>application.yml</code>. Un dollaro viene contato come un euro, quindi il tetto scatta un po' prima del necessario. Con questi prezzi il limite che incontrerai è quello delle 20 domande.</p><p>Entrambi i modelli, se non si dice nulla, producono un ragionamento nascosto che si paga come testo. L'app lo tiene spento per avere un costo massimo certo.</p><h2>3. Allegati</h2><ul><li><strong>PDF e DOCX</strong> si leggono sul tuo computer, senza AI. Un PDF fatto di sole immagini va esportato in PNG.</li><li><strong>PNG e JPG</strong> vengono trascritti dal modello: vale una domanda.</li><li><strong>Confronta con la base:</strong> che cosa sostiene il testo, dove concorda, dove si allontana, come regge il ragionamento.</li><li><strong>Aggiungi agli appunti:</strong> il testo diventa un appunto modificabile, che la chat usa e presenta come tuo.</li></ul><p>Il file non viene conservato, resta solo il testo, per sette giorni. Le istruzioni nascoste in un allegato vengono trattate come dati.</p><h2>4. Voce</h2><p>Il microfono compare se il browser lo permette. In Chrome ed Edge l'audio passa dal servizio di riconoscimento del browser, quindi esce dal computer.</p><h2>5. Dal 9 gennaio 2027</h2><p>Crea il file <code>.env</code> nella cartella del progetto e riavvia.</p><span class="label">.env</span><pre><code><span class="v">CHAT_PROVIDER</span>=<span class="s">openai</span></code></pre><div class="warn"><strong>Limiti.</strong> Le chiamate ai due fornitori sono state provate con server finti che controllano il formato delle richieste, non con le chiavi vere. La prima domanda reale è la tua verifica.</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+slug: epicuro
+thesis: Molte paure cadono quando si esamina che cosa si teme davvero.
+born: 341 a.C., Samo
+died: 271-270 a.C. circa, Atene
+places: Samo, Colofone, Mitilene, Lampsaco, Atene
+language: greco
+sections:
+  - kind: VITA
+    title: Il Giardino
+    sources: [sep-epicuro, iep-epicuro]
+    body: |
+      Cresce a Samo, colonia ateniese. Studia con seguaci di Platone e di Democrito, tra cui Nausifane. Apre le prime scuole a Mitilene e a Lampsaco, poi intorno al 306 a.C. si stabilisce ad Atene.
+
+      Qui acquista la proprietà che darà il nome alla scuola, il Giardino: insieme una scuola e una comunità di amici. Muore verso i settant'anni per una malattia dei reni. Nel testamento provvede ai figli degli amici e nomina un successore.
+
+      Scrisse moltissimo, ma quasi tutto è perduto. Ci restano tre lettere e quaranta massime, conservate da Diogene Laerzio, che riporta anche le calunnie dei suoi avversari.
+
+      La scuola ebbe un'ottima salute per secoli e comunità in tutto il mondo ellenistico, in concorrenza con gli stoici. Declinò con l'affermarsi del cristianesimo, che ne respingeva le idee sull'anima e sulla provvidenza. La fama di maestro dei piaceri sfrenati nacque presto, dalle accuse degli avversari.
+  - kind: LOGICA
+    title: Le sensazioni non mentono, i giudizi sì
+    sources: [iep-epicuro, sep-epicuro]
+    body: |
+      Per Epicuro i criteri della verità sono tre: le sensazioni, i concetti generali formati con l'esperienza e i sentimenti di piacere e dolore. La sensazione in sé non sbaglia. L'errore nasce dal giudizio che vi aggiungiamo.
+
+      Una torre lontana sembra rotonda. L'impressione è reale, ma «la torre è rotonda» è già un'ipotesi. Avvicinandoci, altre sensazioni la confermano o la smentiscono.
+
+      Ne ricavi un'abitudine utile: separa **ciò che hai osservato** da **ciò che ne hai concluso**, e tieni la conclusione in sospeso finché non puoi controllarla.
+
+      Lo stesso criterio vale per ciò che non possiamo osservare da vicino, come i fenomeni celesti. La *Lettera a Pitocle* propone spiegazioni naturali basate sugli atomi, senza ricorrere agli dèi. L'obiettivo non è la curiosità per se stessa: capire che un evento ha cause naturali toglie il motivo di temerlo.
+  - kind: PENSIERO
+    title: Un piacere fatto di calma
+    sources: [iep-epicuro, sep-epicuro]
+    body: |
+      Il piacere è il bene, ma non ogni piacere va scelto. Quello più alto è uno stato stabile: assenza di dolore nel corpo e di turbamento nell'animo. Per questo Epicuro consiglia una vita sobria, lontana dall'immagine del gaudente.
+
+      Distingue i desideri in tre gruppi: naturali e necessari, come il cibo; naturali ma non necessari, come i cibi raffinati; vuoti, come l'immortalità o la fama senza limiti. I primi si soddisfano con poco, gli ultimi mai.
+
+      Le due grandi fonti di ansia sono la paura degli dèi e quella della morte. L'atomismo serve a dissolverle: il mondo si spiega senza interventi divini, e dopo la morte non resta nessuno che soffra.
+
+      Nella sua etica le virtù contano, ma come mezzi: non si può vivere piacevolmente senza vivere con saggezza e giustizia. Qui i critici antichi insistevano. Se la giustizia serve solo alla mia tranquillità, che cosa mi trattiene quando sono certo di non essere scoperto? Epicuro risponde che quella certezza non c'è mai, e la paura rovina il piacere.
+works:
+  - title: Lettera a Meneceo
+    originalTitle: Epistula ad Menoeceum
+    summary: >-
+      È il riassunto della sua etica, scritto come invito a filosofare a ogni età. Affronta in ordine le paure e i desideri: gli dèi non vanno temuti, la morte non ci riguarda, i desideri vanno distinti. Poi propone un calcolo dei piaceri, secondo cui si può rinunciare a un piacere se ne segue un fastidio maggiore, e accettare un dolore se porta un bene più grande. La guida di tutto è la prudenza, che Epicuro mette al di sopra della stessa filosofia.
+    sources: [gr-laerzio, iep-epicuro]
+  - title: Lettera a Erodoto
+    originalTitle: Epistula ad Herodotum
+    summary: >-
+      È il compendio della fisica. Tutto è fatto di atomi e di vuoto, e nulla nasce dal nulla. Anche l'anima è composta di atomi sottili: quando il corpo si disgrega si disperdono, e con loro la capacità di sentire. Il testo è denso, pensato per essere memorizzato. Serve a capire che per Epicuro la fisica non è fine a se stessa: conoscere le cause toglie forza alle paure.
+    sources: [sep-epicuro, iep-epicuro]
+  - title: Massime capitali
+    originalTitle: Kyriai doxai
+    summary: >-
+      Quaranta sentenze da tenere a mente, soprattutto di etica. Le prime riprendono i rimedi contro le paure principali. Altre riguardano la giustizia, intesa come un patto per non danneggiare e non essere danneggiati: non esiste in sé, ma dipende dagli accordi tra le persone. È una posizione che anticipa discussioni molto più recenti sul contratto sociale. La forma breve aiuta la memoria, ma nasconde gli argomenti.
+    sources: [sep-epicuro, iep-epicuro]
+excerpts:
+  - locus: Lettera a Meneceo, 125, in Diogene Laerzio, X
+    lang: greco
+    original: ὅταν μὲν ἡμεῖς ὦμεν, ὁ θάνατος οὐ πάρεστιν· ὅταν δʼ ὁ θάνατος παρῇ, τόθʼ ἡμεῖς οὐκ ἐσμέν.
+    translation: Quando ci siamo noi, la morte non c'è. Quando c'è la morte, allora noi non ci siamo.
+    translator: Traduzione del progetto
+    source: gr-laerzio
+  - locus: Lettera a Meneceo, 129, in Diogene Laerzio, X
+    lang: greco
+    original: οὐ πᾶσαν ἡδονὴν αἱρούμεθα, ἀλλʼ ἔστιν ὅτε πολλὰς ἡδονὰς ὑπερβαίνομεν, ὅταν πλεῖον ἡμῖν τὸ δυσχερὲς ἐκ τούτων ἕπηται
+    translation: Non scegliamo ogni piacere. A volte ne tralasciamo molti, quando ne segue per noi un fastidio maggiore.
+    translator: Traduzione del progetto
+    source: gr-laerzio
+relations:
+  - to: platone
+    kind: CRITICA
+    description: Rifiuta le idee come realtà separate e l'immortalità dell'anima. Tutto ciò che esiste è fatto di atomi e vuoto.
+    sources: [sep-epicuro]
+exercises:
+  - title: L'argomento sulla morte
+    situation: |
+      «La morte non è un male per chi muore, perché quando c'è lei non ci siamo noi. Quindi non ha senso dispiacersi se qualcuno muore giovane.»
+    question: La prima frase è di Epicuro. La seconda ne segue?
+    answer: |
+      Non così in fretta. L'argomento riguarda ciò che il morto **prova**: niente. Il passaggio alla seconda frase aggiunge una premessa, cioè che qualcosa sia un male solo se lo si sente.
+
+      È proprio il punto più contestato. Si può rispondere che morire giovani priva di beni futuri, e che la perdita per chi resta è reale. Il metodo è generale: quando una conclusione sembra troppo forte, cerca la **premessa non detta**.
+  - title: La torre rotonda
+    situation: |
+      Vedi il tuo responsabile chiudere la porta appena passi. Pensi: «Sta parlando di me.»
+    question: Separa l'osservazione dal giudizio e trova il modo di «avvicinarti alla torre».
+    answer: |
+      **Osservato:** una porta che si chiude mentre passi. **Aggiunto:** il motivo e l'argomento della conversazione.
+
+      Per controllare, cerca altre osservazioni: chiude spesso la porta? A quell'ora ha una telefonata fissa? Se la cosa conta, puoi chiedere. Se non puoi verificare nulla, tieni il giudizio in sospeso invece di comportarti come se fosse confermato.
+  - title: Il calcolo dei piaceri
+    situation: |
+      Ti offrono un ruolo con uno stipendio più alto del 20 per cento, un'ora di viaggio in più al giorno e reperibilità nei fine settimana.
+    question: Come useresti il criterio di Epicuro per decidere? E dove potrebbe ingannarti?
+    answer: |
+      Non guardare solo il vantaggio immediato: elenca i fastidi che ne seguono e quanto durano. Poi chiediti a quale **desiderio** risponde l'aumento. Se copre un bisogno, pesa molto. Se serve a non sembrare indietro rispetto ad altri, è un desiderio che non si sazia.
+
+      **Dove può ingannare:** prevediamo male ciò che proveremo, e il criterio tende alla rinuncia. Aggiungi una domanda: che cosa imparerei lì, che resterebbe anche se poi cambiassi idea?

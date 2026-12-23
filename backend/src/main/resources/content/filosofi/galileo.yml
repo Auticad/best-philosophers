@@ -1,0 +1,108 @@
+slug: galileo
+thesis: Non conta chi lo ha scritto, conta se le cose stanno così.
+born: 15 febbraio 1564, Pisa
+died: 8 gennaio 1642, Arcetri
+places: Pisa, Padova, Firenze, Roma, Arcetri
+language: italiano e latino
+sections:
+  - kind: VITA
+    title: Il cannocchiale e il processo
+    sources: [sep-galileo, mt-galileo]
+    body: |
+      Nasce a Pisa e insegna matematica prima lì, poi per diciotto anni a Padova. Studia il moto con i piani inclinati e trova la legge della caduta dei corpi, che pubblicherà molto più tardi.
+
+      Nel 1609 sente parlare di uno strumento che ingrandisce gli oggetti lontani, lo perfeziona e lo punta verso il cielo. Vede montagne sulla Luna e quattro satelliti attorno a Giove. La scoperta lo rende famoso e gli vale un posto alla corte dei Medici.
+
+      La difesa di Copernico lo porta allo scontro con la Chiesa. Nel 1616 l'opera di Copernico viene sospesa e Galileo è ammonito. Nel 1632 pubblica il *Dialogo*, l'anno dopo è processato a Roma e costretto ad abiurare.
+
+      Passa gli ultimi anni agli arresti domiciliari ad Arcetri. Proprio lì completa il suo libro più importante per la fisica, pubblicato in Olanda.
+  - kind: LOGICA
+    title: Mettere alla prova un'idea
+    sources: [sep-galileo, it-saggiatore]
+    body: |
+      Per Galileo un'affermazione sulla natura si controlla con «sensate esperienze» e dimostrazioni matematiche. Non basta che stia nei libri di un autore illustre. L'*Iliade* è un grande libro, scrive, ma lì importa poco che i fatti narrati siano veri.
+
+      Usa con maestria l'**esperimento mentale**. Secondo la tradizione, un corpo pesante cade più in fretta di uno leggero. Leghiamoli insieme. Il leggero dovrebbe frenare il pesante, quindi il gruppo cadrà più piano. Ma insieme pesano di più, quindi cadrà più in fretta. La stessa ipotesi porta a due conclusioni opposte: va abbandonata.
+
+      Costruisce anche condizioni semplificate. Un piano inclinato rallenta la caduta e permette di misurarla.
+
+      Sbagliava anche lui. Considerava le maree una prova del moto della Terra, e l'argomento era errato. Una tesi vera può essere sostenuta con un cattivo argomento, e il cattivo argomento resta tale.
+  - kind: PENSIERO
+    title: Il libro dell'universo
+    sources: [sep-galileo, mt-galileo, it-saggiatore]
+    body: |
+      L'universo, dice Galileo, è un libro sempre aperto davanti ai nostri occhi, ma è scritto in lingua matematica. Per leggerlo bisogna conoscerne i caratteri: triangoli, cerchi e altre figure.
+
+      Ne segue una scelta: la scienza si occupa di ciò che si può misurare, come forma, numero e movimento. Colori, odori e sapori dipendono anche da chi li percepisce. È una mossa molto potente, che lascia una domanda aperta: dove collocare l'esperienza vissuta?
+
+      Sul rapporto con la religione propone una divisione dei compiti. La Scrittura insegna la salvezza, non l'astronomia. Se un fatto naturale è dimostrato, è l'interpretazione del testo a dover essere rivista.
+
+      Il processo non fu solo uno scontro tra scienza e fede. Contarono anche la politica, i rapporti personali e il fatto che le prove del moto della Terra non fossero ancora decisive.
+works:
+  - title: Il Saggiatore
+    originalTitle: Il Saggiatore
+    dating: "1623"
+    summary: >-
+      Nasce da una polemica sulle comete con il gesuita Orazio Grassi, che si firmava Lotario Sarsi. Il titolo indica la bilancia di precisione degli orefici, contrapposta a quella grossolana dell'avversario. Galileo smonta gli argomenti altrui frase per frase e intanto espone le proprie idee sul metodo, compresa la celebre pagina sul libro dell'universo. Sulle comete aveva torto. È quindi una lettura doppiamente istruttiva: grande lezione di metodo, con un errore di sostanza.
+    sources: [sep-galileo, mt-galileo, it-saggiatore]
+  - title: Dialogo sopra i due massimi sistemi del mondo
+    originalTitle: Dialogo sopra i due massimi sistemi del mondo
+    dating: "1632"
+    summary: >-
+      Tre personaggi discutono per quattro giornate se sia la Terra o il Sole a stare al centro. Salviati parla per Copernico, Simplicio per Aristotele e Tolomeo, Sagredo è la persona colta che ascolta e chiede. Formalmente il libro non decide, ma la simpatia dell'autore è evidente, e gli costò il processo. La quarta giornata contiene l'argomento sbagliato delle maree. È scritto in italiano, per arrivare oltre gli specialisti, e resta una lettura piacevole.
+    sources: [sep-galileo, mt-galileo]
+  - title: Discorsi e dimostrazioni matematiche intorno a due nuove scienze
+    originalTitle: Discorsi e dimostrazioni matematiche intorno a due nuove scienze
+    dating: "1638"
+    summary: >-
+      Con gli stessi tre personaggi, raccoglie le ricerche di una vita su due temi: la resistenza dei materiali e il movimento. Contiene la legge della caduta dei corpi, lo studio dei proiettili e l'esperimento mentale dei due corpi legati insieme. Di astronomia non parla, dopo la condanna sarebbe stato troppo rischioso. Il manoscritto uscì di nascosto dall'Italia e fu stampato a Leida. È il più tecnico dei tre, ma i dialoghi iniziali si seguono senza matematica avanzata.
+    sources: [sep-galileo, mt-galileo]
+excerpts:
+  - locus: Il Saggiatore, 6
+    lang: italiano del Seicento
+    original: La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l'universo), ma non si può intendere se prima non s'impara a intender la lingua
+    translation: La filosofia è scritta in questo grandissimo libro, sempre aperto davanti ai nostri occhi, cioè l'universo. Non si può capire, però, se prima non se ne impara la lingua
+    translator: Resa in italiano di oggi del progetto
+    source: it-saggiatore
+  - locus: Il Saggiatore, 6
+    lang: italiano del Seicento
+    original: ne’ quali la meno importante cosa è che quello che vi è scritto sia vero.
+    translation: nei quali la cosa meno importante è che quello che c'è scritto sia vero. (Parla dei poemi, come l'Iliade e l'Orlando furioso.)
+    translator: Resa in italiano di oggi del progetto
+    source: it-saggiatore
+relations:
+  - to: aristotele
+    kind: CRITICA
+    description: Respinge la teoria aristotelica della caduta e la separazione tra fisica celeste e terrestre, con esperimenti, misure e argomenti logici.
+    sources: [sep-galileo, mt-galileo]
+exercises:
+  - title: Costruisci l'esperimento mentale
+    situation: |
+      «Più persone lavorano a un progetto, prima finisce.»
+    question: Porta la regola all'estremo, come farebbe Galileo. Dove si rompe?
+    answer: |
+      Se fosse sempre vera, con mille persone una relazione di dieci pagine sarebbe pronta in pochi secondi. È assurdo, quindi la regola non vale in generale.
+
+      Il caso estremo mostra **che cosa manca**: il tempo per coordinarsi, le parti che si possono fare solo una dopo l'altra.
+
+      Versione corretta: più persone aiutano finché il lavoro è divisibile e il costo di coordinarsi resta minore del tempo risparmiato. L'esperimento mentale non dà il numero giusto, ma indica che cosa misurare.
+  - title: Argomento cattivo, tesi vera
+    situation: |
+      Un amico dice: «Bisogna fare attività fisica, lo diceva già mio nonno che è vissuto cent'anni.» Tu sai che l'argomento è debole.
+    question: Puoi concludere che la tesi è falsa? Come rispondi?
+    answer: |
+      No. Respingere una conclusione perché l'argomento è cattivo è la **fallacia della fallacia**. È il caso di Galileo con le maree: prova sbagliata, tesi giusta.
+
+      Il nonno è un caso singolo, e non sappiamo se sia vissuto a lungo per quel motivo.
+
+      Risposta utile: «Sono d'accordo sulla conclusione, ma per altre ragioni, cioè gli studi su molte persone.» Così correggi l'argomento senza perdere la tesi.
+  - title: Semplifica per misurare
+    situation: |
+      Vuoi capire se il nuovo modulo del sito fa perdere clienti. Nello stesso mese sono cambiati anche prezzi e pubblicità.
+    question: Qual è il tuo «piano inclinato»? Progetta una prova.
+    answer: |
+      Serve una situazione in cui cambi **una cosa sola**. Mostra a metà dei visitatori, scelti a caso, il vecchio modulo e all'altra metà il nuovo, nello stesso periodo e con gli stessi prezzi.
+
+      Decidi prima che cosa misuri, per esempio quante persone completano l'invio, e per quanto tempo.
+
+      Se non puoi dividere i visitatori, confronta almeno settimane con prezzi e pubblicità uguali, e dichiara che la prova è più debole.

@@ -1,0 +1,99 @@
+slug: aristotele
+thesis: Un buon ragionamento si riconosce dalla forma, e ogni materia ammette solo la precisione che le è propria.
+born: 384 a.C., Stagira
+died: 322 a.C., Calcide
+places: Atene, Asso, Lesbo, Pella
+language: greco
+sections:
+  - kind: VITA
+    title: Dall'Accademia al Liceo
+    sources: [sep-aristotele, iep-aristotele]
+    body: |
+      Nasce a Stagira, nel nord-est della Grecia. A circa diciassette anni entra nell'Accademia di Platone, ad Atene, e ci resta fino alla morte del maestro, nel 347 a.C. Seguono gli anni ad Asso e a Lesbo, dove studia anche la vita marina e lavora con Teofrasto.
+
+      Nel 343 Filippo di Macedonia lo chiama a Pella come maestro del figlio Alessandro, che ha tredici anni. Su quanto abbia davvero influenzato il futuro conquistatore si sa poco.
+
+      Torna ad Atene nel 335 e fonda la sua scuola, il Liceo, che raccoglie manoscritti e ricerche dalla botanica alla politica. Nel 323, morto Alessandro, il sentimento antimacedone lo spinge a lasciare la città. Muore l'anno dopo a Calcide.
+
+      Chi frequenta il Liceo prende il nome di *peripatetico*, probabilmente dal camminamento vicino al ginnasio. Secondo alcune fonti antiche lì nacque la prima grande biblioteca dell'antichità. Un aneddoto molto ripetuto gli attribuisce il motivo dell'ultima partenza: non voleva permettere ad Atene di peccare due volte contro la filosofia. Il riferimento è alla condanna di Socrate.
+  - kind: LOGICA
+    title: Il sillogismo, ovvero la forma che regge
+    sources: [sep-aristotele, sep-aristotele-logica]
+    body: |
+      Aristotele costruisce il primo sistema formalizzato di logica. Il centro è la deduzione: date certe premesse, una conclusione diversa da esse segue **per necessità**. L'esempio scolastico è noto: ogni uomo è mortale, Socrate è un uomo, dunque Socrate è mortale.
+
+      La novità sta nel separare la forma dal contenuto. Aristotele esamina in modo sistematico le combinazioni di due premesse, divise in tre figure, e per ciascuna dimostra se una conclusione segue oppure no.
+
+      Riconosce anche un secondo tipo di argomento, l'induzione, che va dai casi particolari all'universale. E dedica un'opera, le *Confutazioni sofistiche*, ai ragionamenti che sembrano validi e non lo sono.
+
+      Distingue poi i sillogismi *perfetti*, in cui la necessità si vede subito, da quelli *imperfetti*, che richiedono passaggi in più. I secondi si dimostrano riportandoli ai primi, in modo diretto oppure per assurdo. È un procedimento vicino a quello di un sistema di assiomi.
+
+      Un limite va detto: dopo Frege e Russell quasi nessuno ritiene che questa logica basti a descrivere la matematica, la scienza o i ragionamenti di ogni giorno.
+  - kind: PENSIERO
+    title: Spiegare significa rispondere a quattro domande
+    sources: [sep-aristotele]
+    body: |
+      Per capire una cosa bisogna chiedersi di che cosa è fatta, che forma ha, chi o che cosa l'ha prodotta e a quale scopo. Sono le quattro cause: materiale, formale, efficiente e finale. Una statua è bronzo, ha una figura, viene da uno scultore e serve a onorare qualcuno.
+
+      Il suo metodo parte spesso dalle opinioni autorevoli e dai problemi che fanno nascere. Le mette a confronto, cerca dove si contraddicono e conserva ciò che resiste all'esame.
+
+      Il punto di svolta è l'*aporia*: argomenti plausibili, presi uno per uno, che insieme portano a conclusioni incompatibili. Un esempio riguarda il tempo. Se il presente resta sempre lo stesso, quello di oggi coincide con quello di diecimila anni fa. Se cambia di continuo, non si capisce quando il precedente smetta di esistere.
+
+      Aristotele non sposa per forza una delle due parti. Usa il conflitto per capire dove il problema va analizzato meglio.
+works:
+  - title: Analitici primi
+    originalTitle: Analytica priora
+    summary: >-
+      È il testo fondatore della logica formale. Definisce premessa, termine e sillogismo, poi esamina in modo sistematico le coppie di premesse nelle tre figure: per ognuna dimostra che una conclusione segue, oppure trova un caso che la esclude. Usa lettere al posto dei termini, così l'attenzione resta sulla forma. I sillogismi meno evidenti vengono ricondotti a quelli evidenti, anche per assurdo. È una lettura tecnica: conviene affrontarla con esempi concreti accanto.
+    sources: [sep-aristotele-logica]
+  - title: Confutazioni sofistiche
+    originalTitle: De sophisticis elenchis
+    summary: >-
+      Studia gli argomenti che sembrano confutare e non lo fanno. Aristotele li divide in due famiglie: quelli che dipendono dal linguaggio, per esempio una parola usata in due sensi, e quelli che dipendono da altro, come dare per dimostrato ciò che si deve dimostrare o scambiare una conseguenza per la causa. Spiega anche come rispondere a chi li usa. Molti nomi di fallacie che impariamo oggi vengono da qui, ed è l'opera più vicina allo scopo di quest'app.
+    sources: [sep-aristotele, sep-aristotele-logica]
+  - title: Etica Nicomachea
+    originalTitle: Ethica Nicomachea
+    summary: >-
+      Qual è il bene a cui tende la vita umana? Aristotele risponde con la felicità, intesa come attività svolta bene e non come stato d'animo. Le virtù si acquistano con la pratica e stanno in una misura tra eccesso e difetto, da trovare caso per caso. L'opera tratta poi la scelta, la giustizia, l'amicizia e la debolezza di volontà. Avverte da subito che in questo campo non si può pretendere l'esattezza della matematica. Il titolo richiama probabilmente il figlio Nicomaco.
+    sources: [sep-aristotele, gr-etica]
+excerpts:
+  - locus: Analitici primi, I, 24b18-20
+    lang: greco
+    original: συλλογισμὸς δέ ἐστι λόγος ἐν ᾧ τεθέντων τινῶν ἕτερόν τι τῶν κειμένων ἐξ ἀνάγκης συμβαίνει τῷ ταῦτα εἶναι.
+    translation: Il sillogismo è un discorso in cui, poste certe cose, qualcosa di diverso da quelle poste segue di necessità, per il fatto che esse sono.
+    translator: Traduzione del progetto
+    source: gr-analitici
+  - locus: Etica Nicomachea, I, 1094b23-25
+    lang: greco
+    original: πεπαιδευμένου γάρ ἐστιν ἐπὶ τοσοῦτον τἀκριβὲς ἐπιζητεῖν καθʼ ἕκαστον γένος, ἐφʼ ὅσον ἡ τοῦ πράγματος φύσις ἐπιδέχεται
+    translation: È proprio di chi ha una buona formazione cercare in ciascun genere tanta esattezza quanta ne ammette la natura della cosa.
+    translator: Traduzione del progetto
+    source: gr-etica
+relations:
+  - to: platone
+    kind: ALLIEVO
+    description: Studia nell'Accademia fino alla morte di Platone. Nell'Etica Nicomachea critica la teoria delle Forme e dichiara che la verità viene prima degli amici che l'hanno proposta.
+    sources: [sep-aristotele]
+exercises:
+  - title: Forma valida o conclusione gradita?
+    situation: |
+      Tutti i progetti ben gestiti rispettano le scadenze. Il nostro progetto ha rispettato le scadenze. Dunque il nostro progetto è ben gestito.
+    question: La conclusione segue di necessità dalle premesse?
+    answer: |
+      No. Le premesse dicono che la buona gestione porta a rispettare le scadenze, non che sia l'unico modo per riuscirci. Il progetto potrebbe averle rispettate per fortuna o perché erano larghe. È la fallacia dell'**affermazione del conseguente**.
+
+      Prova di Aristotele: tieni la forma e cambia il contenuto. «Tutti i gatti sono animali, il mio cane è un animale, dunque il mio cane è un gatto» ha la stessa struttura.
+  - title: Troppa precisione
+    situation: |
+      Un consulente presenta la previsione delle vendite di un prodotto mai lanciato: 14.382 pezzi nel primo anno.
+    question: Quale avvertimento dell'Etica Nicomachea ti aiuta a valutarla?
+    answer: |
+      Va chiesta solo l'esattezza che la materia consente. Una stima senza dati storici ammette un intervallo, non un numero alla singola unità. La precisione qui segnala sicurezza, non conoscenza. Chiedi quali ipotesi producono quel numero e quanto cambia se una è sbagliata.
+  - title: Due ragioni che si scontrano
+    situation: |
+      Riunione sul nuovo servizio. Anna: «Va lanciato subito, i concorrenti si muovono.» Bruno: «Va lanciato quando è affidabile, un errore ci costa la reputazione.» Entrambi portano buoni argomenti.
+    question: Come useresti il metodo delle aporie, invece di votare?
+    answer: |
+      Non chiederti chi ha ragione, ma quale premessa rende incompatibili le due posizioni. Qui è nascosta: il lancio è **tutto o niente**.
+
+      Se la togli, si apre una terza strada, per esempio un lancio limitato a pochi clienti. Risponde alla fretta di Anna e alla cautela di Bruno. Quando invece la premessa regge, il conflitto è reale: allora servono dati su quale rischio pesa di più.
