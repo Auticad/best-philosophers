@@ -17,7 +17,8 @@ Testi scritti con l'aiuto dell'AI e non rivisti da uno specialista. Decisioni e 
 
 Serve Docker Desktop.
 
-- **Windows:** doppio clic su `Best-Philosophers.bat`.
+- **Windows, consigliato:** doppio clic su `Crea icona sul Desktop.bat`, una volta sola. L'icona accende Docker, avvia l'app e la ferma quando chiudi la finestra.
+- **Windows, con finestra di comando:** doppio clic su `Best-Philosophers.bat`.
 - **A mano (PowerShell):**
 
 ```powershell
@@ -45,7 +46,7 @@ Le schede sono file YAML in `backend/src/main/resources/content/filosofi/`, le f
 
 ## Dimostrazione
 
-`npm run build:demo` in `frontend/` produce un sito statico con schede, fallacie, quiz e mappa, pubblicato su GitHub Pages da `pages.yml`. I dati si aggiornano con `python scripts/esporta-demo.py`.
+`npm run build:demo` in `frontend/` produce un sito statico con schede, fallacie, quiz e mappa, pubblicato su GitHub Pages da `pages.yml`. I dati si aggiornano con `python scripts/esporta-demo.py`. Si installa sul telefono come app e funziona senza rete.
 
 ## Test
 

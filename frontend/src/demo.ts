@@ -11,7 +11,27 @@ interface DemoData {
 }
 
 let data: Promise<DemoData> | null = null
-const attempts = new Map<string, boolean>()
+const KEY = 'bp-quiz'
+const attempts = new Map<string, boolean>(stored())
+
+/** I progressi del quiz restano sul telefono. Se il browser vieta la memoria locale, valgono finche' la pagina e' aperta. */
+function stored(): [string, boolean][] {
+  try {
+    const v: unknown = JSON.parse(localStorage.getItem('bp-quiz') ?? '[]')
+    return Array.isArray(v) ? v.filter((x): x is [string, boolean] => Array.isArray(x) && typeof x[0] === 'string' && typeof x[1] === 'boolean') : []
+  } catch {
+    return []
+  }
+}
+
+function remember(id: string, correct: boolean) {
+  attempts.set(id, correct)
+  try {
+    localStorage.setItem(KEY, JSON.stringify([...attempts]))
+  } catch {
+    // memoria non disponibile: si continua senza salvare
+  }
+}
 
 function shuffle<T>(a: T[]): T[] {
   const l = [...a]
@@ -29,7 +49,11 @@ function found<T>(v: T | undefined): T {
 
 /** Risponde alle stesse richieste del backend, per la sola parte che si legge e per il quiz. */
 export async function demoApi<T>(path: string, body: unknown): Promise<T> {
-  data ??= fetch('data.json').then((r) => r.json() as Promise<DemoData>)
+  data ??= fetch('data.json').then((r) => {
+    if (!r.ok) throw new Error('Dati non disponibili. Controlla la connessione e riprova.')
+    return r.json() as Promise<DemoData>
+  })
+  data.catch(() => { data = null })
   const d = await data
   const url = new URL(path, 'http://demo')
   const [, , name, id] = url.pathname.split('/')
@@ -48,7 +72,7 @@ export async function demoApi<T>(path: string, body: unknown): Promise<T> {
     if (name === 'quiz' && id) {
       const { outcome } = found(d.quiz.find((x) => x.id === id))
       const correct = (body as { option: string }).option === outcome.right
-      attempts.set(id, correct)
+      remember(id, correct)
       return { correct, ...outcome }
     }
     if (name === 'quiz') {

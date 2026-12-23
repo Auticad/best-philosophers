@@ -4,6 +4,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { DEMO } from '../api'
 import { useAuth } from '../auth'
 import Logo from './Logo'
+import Update from './Update'
 
 const PAGES = [
   { to: '/', label: 'Filosofi', icon: IconUsers, demo: true },
@@ -44,6 +45,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           )}
         </div>
       </header>
+      {DEMO && <Update />}
       <main className="page-wrapper">
         <div className="page-body mt-3">
           <div className="container-xl">{children}</div>

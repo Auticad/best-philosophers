@@ -56,6 +56,7 @@ Qdrant è escluso: per qualche migliaio di frammenti pgvector basta.
 | F8 | Ricerca esterna automatica | usa solo i siti ammessi e rispetta i tetti |
 | F9 | Mappa 3D con 5-8 collegamenti | legami storici e somiglianze sono distinti |
 | F10 | Prove finali, demo su Pages | il push è di Pietro |
+| F11 | Icona che avvia tutto, demo installabile sul telefono | un clic apre l'app; la demo funziona senza rete |
 
 ## Le 100 domande
 
@@ -63,4 +64,4 @@ Qdrant è escluso: per qualche migliaio di frammenti pgvector basta.
 
 ## Stato
 
-Tutte le fasi sono scritte e provate senza chiavi vere. Da misurare con le chiavi: ricerca (F3, obiettivo 85%), controllo di tema (90%) e analisi delle fallacie (80%), dalla pagina Stato. Una guida per fase è in questa cartella, da `F0-fondamenta.html` a `F10-verifica.html`.
+Tutte le fasi sono scritte e provate senza chiavi vere. Da misurare con le chiavi: ricerca (F3, obiettivo 85%), controllo di tema (90%) e analisi delle fallacie (80%), dalla pagina Stato. Una guida per fase è in questa cartella, da `F0-fondamenta.html` a `F11-icona-e-telefono.html`.

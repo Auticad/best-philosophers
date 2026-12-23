@@ -208,3 +208,8 @@ body { background: #f6f8fb; }
   .map-box > div:first-child { height: 58vh !important; }
   .map-legend { position: static; padding: .6rem .9rem; border-top: 1px solid var(--tblr-border-color); }
 }
+
+/* demo installata sul telefono */
+.update { display: flex; justify-content: center; align-items: center; gap: .75rem; padding: .5rem 1rem; background: var(--tblr-primary-lt); }
+.page { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+@media print { .page { padding: 0; } }
