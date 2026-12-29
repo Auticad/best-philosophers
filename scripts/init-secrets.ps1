@@ -1,5 +1,6 @@
 # Crea i file in .\secrets (ignorati da git). Non sovrascrive mai un valore gia' presente.
-# Le chiavi vengono copiate dalle variabili d'ambiente ANTHROPIC_API_KEY e OPENAI_API_KEY; non vengono mostrate.
+# Le chiavi API non passano da qui: docker compose le legge dalle variabili d'ambiente OPENAI_API_KEY e APP_ANTHROPIC_API_KEY.
+# Si impostano con C:\dev\chiavi-api\gestisci-chiavi.ps1.
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 $dir = Join-Path $root "secrets"
@@ -18,7 +19,7 @@ function Set-SecretFile($name, $value) {
     [System.IO.File]::WriteAllText($path, [string]$value)   # senza BOM e senza a capo finale
 }
 function Get-Key($name) {
-    foreach ($scope in "Process", "User", "Machine") {
+    foreach ($scope in "User", "Process", "Machine") {   # prima il valore salvato: quello del terminale puo' essere vecchio
         $v = [Environment]::GetEnvironmentVariable($name, $scope)
         if ($v) { return $v.Trim() }
     }
@@ -27,14 +28,15 @@ function Get-Key($name) {
 Set-SecretFile "db_password" (New-Secret)
 Set-SecretFile "admin_password" (New-Secret)
 Set-SecretFile "pgadmin_password" (New-Secret)
-Set-SecretFile "anthropic_api_key" (Get-Key "ANTHROPIC_API_KEY")
-Set-SecretFile "openai_api_key" (Get-Key "OPENAI_API_KEY")
 
-foreach ($k in "anthropic_api_key", "openai_api_key") {
-    if ((Get-Item (Join-Path $dir $k)).Length -eq 0) {
-        Write-Host "Chiave mancante: secrets\$k e' vuoto. L'app si avvia lo stesso."
+foreach ($k in "OPENAI_API_KEY", "APP_ANTHROPIC_API_KEY") {
+    $v = Get-Key $k
+    if ($v) {
+        [Environment]::SetEnvironmentVariable($k, $v, "Process")   # cosi' docker compose, lanciato subito dopo, la trova
+        Write-Host "Chiave presente: $k"
     } else {
-        Write-Host "Chiave presente: secrets\$k"
+        Write-Host "Chiave mancante: $k. L'app si avvia lo stesso."
     }
 }
+$v = $null
 Write-Host "La password di 'admin' e' nel file secrets\admin_password"

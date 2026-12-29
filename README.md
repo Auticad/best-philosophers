@@ -28,7 +28,7 @@ docker compose up -d --build
 
 Poi apri <http://localhost:8095>. Utente `admin`, password nel file `secrets\admin_password`.
 
-Lo script copia le chiavi dalle variabili d'ambiente `ANTHROPIC_API_KEY` e `OPENAI_API_KEY` nella cartella `secrets\`, esclusa da Git. Senza chiavi funzionano schede, fallacie, quiz e legami storici. La chat usa quella di Anthropic, oppure di OpenAI con `CHAT_PROVIDER=openai` nel file `.env`. La ricerca per significato usa quella di OpenAI.
+Le chiavi si leggono dalle variabili d'ambiente `OPENAI_API_KEY` e `APP_ANTHROPIC_API_KEY`; nella cartella `secrets\`, esclusa da Git, restano solo le password. Senza chiavi funzionano schede, fallacie, quiz e legami storici. La chat usa quella di Anthropic, oppure di OpenAI con `CHAT_PROVIDER=openai` nel file `.env`. La ricerca per significato usa quella di OpenAI.
 
 ## Struttura
 

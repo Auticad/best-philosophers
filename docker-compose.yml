@@ -31,6 +31,9 @@ services:
     environment:
       DB_URL: jdbc:postgresql://postgres:5432/bestphilosophers
       DB_USER: bestphilosophers
+      # chiavi API dalle variabili d'ambiente di Windows (C:\dev\chiavi-api\gestisci-chiavi.ps1); vuote = AI spenta
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      APP_ANTHROPIC_API_KEY: ${APP_ANTHROPIC_API_KEY:-}
       CHAT_PROVIDER: ${CHAT_PROVIDER:-anthropic}
       ANTHROPIC_CHAT_MODEL: ${ANTHROPIC_CHAT_MODEL:-claude-haiku-5-5}
       OPENAI_CHAT_MODEL: ${OPENAI_CHAT_MODEL:-gpt-6-luna}
@@ -45,10 +48,6 @@ services:
         target: spring.datasource.password
       - source: admin_password
         target: app.bootstrap.admin-password
-      - source: anthropic_api_key
-        target: app.ai.anthropic-api-key
-      - source: openai_api_key
-        target: app.ai.openai-api-key
     depends_on:
       postgres:
         condition: service_healthy
@@ -103,9 +102,5 @@ secrets:
     file: ./secrets/db_password
   admin_password:
     file: ./secrets/admin_password
-  anthropic_api_key:
-    file: ./secrets/anthropic_api_key
-  openai_api_key:
-    file: ./secrets/openai_api_key
   pgadmin_password:
     file: ./secrets/pgadmin_password
